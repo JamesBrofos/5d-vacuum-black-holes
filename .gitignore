@@ -1,0 +1,7 @@
+.lake/
+.venv/
+__pycache__/
+
+# Downloaded papers; references/README.md explains how to fetch them.
+references/*
+!references/README.md

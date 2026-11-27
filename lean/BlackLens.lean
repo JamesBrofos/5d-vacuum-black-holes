@@ -1,0 +1,22 @@
+import BlackLens.System
+import BlackLens.Residues
+import BlackLens.Statement
+import BlackLens.Static
+import BlackLens.FirstSinglySpinning
+import BlackLens.SecondSinglySpinning
+import BlackLens.NOneCoordinates
+import BlackLens.NOneGeneric
+import BlackLens.NOneExceptional
+import BlackLens.DoublySpinningOne
+import BlackLens.Reflection
+import BlackLens.LensCoordinates
+import BlackLens.LensCertificate
+import BlackLens.LensNormalization
+import BlackLens.Nonexistence
+
+/-!
+# Black lens study
+
+This root module imports every module in `lean/BlackLens/`, so `lake build` checks all of
+them. `check.sh` fails if a module is missing from this list.
+-/

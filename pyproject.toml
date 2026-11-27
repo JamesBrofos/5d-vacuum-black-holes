@@ -1,0 +1,15 @@
+[project]
+name = "black-lens-scripts"
+version = "0.1.0"
+description = "Computer algebra for the black lens study"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "mpmath",
+    "numpy",
+    "python-flint",
+    "scipy",
+    "sympy",
+]
+
+[tool.uv]
+package = false
