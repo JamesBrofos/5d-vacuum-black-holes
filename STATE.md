@@ -1,35 +1,25 @@
 # Study state
 
-**Updated 10:58 UTC on 28 November 2026.** The original four-rod study and the [overnight brief](briefs/2026-11-27-overnight.md) are complete. The joint-balance run is active on `joint-balance-2026-11-28` until 20:58:05 UTC or the budget threshold. The overnight work is on `overnight-2026-11-27`, based on `main` at `5797d98`. [Morning report](REPORT-2026-11-28-overnight.md) · [Result register](RESULTS.md)
+**Updated 11:45 UTC on 28 November 2026.** Research stopped at the 135M-token cutoff. The 3,206-job Lean build passed. Branch `joint-balance-2026-11-28` starts at `2341649`. The previous four-rod study is recorded in the [overnight report](REPORT-2026-11-28-overnight.md). [Joint-balance report](REPORT-2026-11-28.md) · [Result register](RESULTS.md) · [Run brief](briefs/2026-11-28-joint-balance.md)
 
 ## Four rods
 
-**Lean.** For each integer \(n\ne0\), the moduli equations (26)–(27), positive lengths, and \(r_L^+<0,r_D^->0,r_R^->0\) imply \(C>0\) for unrestricted spins. The geometric corollary excludes a regular, asymptotically flat, stationary, biaxisymmetric vacuum solution with the specified four rods and a nondegenerate horizon. Smooth-corner derivative matching and the general rod solution are geometric inputs from Lucietti and Tomlinson. [Nonexistence.lean](lean/BlackLens/Nonexistence.lean) · [Geometric scope](notes/statement.md)
-
-**Lean, provisional: awaiting user review.** The common-endpoint matrices give all six residues. Finite gauge matching and the asymptotic charge limits give (27) and (26). Open-rod signature and degeneration of the endpoint determinants imply all six strict residue signs. Lean checks the static \(n=1,t=2\) example and the balanced \(n=0\) ring, including the open semi-infinite rods. The asymptotic substitution (25) is derived by exact matrix arithmetic. [Reduction](notes/four-rod-reduction.md) · [Endpoint signs](notes/four-rod-endpoint-signs.md)
-
-**Lean, provisional: awaiting user review.** For \(\rho=C/[\lambda_D(\lambda_H+\lambda_D)]\) and \(|n|\ge3\), the strict bound \(\rho>2\) now covers both charts. The infima \(3/2,8/3,2\) for \(|n|=1,2,\ge3\) follow using exact limiting families outside Lean. The exceptional \(n=3\) rational witness meets the algebraic signs and fails matrix symmetry. At the ring \(F=0\) and \(\rho=0\). [Exceptional bound](notes/exceptional-bound.md) · [Main-chart identity](notes/identity.md)
-
-Earlier steps established the static and singly spinning cases, the \(n=1\) certificate and reflection, and the general certificate. The \(n=1\) scan minimum was \(1.21657221825\times10^{-5}\) at \((j_1,j_2,\lambda_D)=(1,0,0.002)\). The literature review screened 12 citing records. [Scan](notes/exploration-n1.md) · [Literature](notes/literature-four-rods.md)
+For every integer \(n\ne0\), the 2021 moduli equations, positive lengths and three strict axis signs imply \(C>0\) for unrestricted spins. The geometric exclusion uses the paper’s smooth-corner matching law and general rod solution. The matrix reduction, endpoint signs and \(\rho>2\) for \(|n|\ge3\) are in Lean, provisional: awaiting user review. The reference balanced ring has \(n=0,F=0\) and \(C=0\). [Scope](notes/statement.md) · [Reduction](notes/four-rod-reduction.md)
 
 ## Five rods
 
-**Exact computation.** For finite vectors \((n,1),(n-1,1)\), both single-rod collapses recover a four-rod system. Distinct static and rotating solutions of the five-rod boundary equations satisfy full signature and balance one corner. The other gap is strictly positive in each case. **Lean, provisional: awaiting user review.** Positive-length static gauge data cannot satisfy both corner conditions at \(n=1,2\). [System](notes/five-rod-system.md) · [Static proof](notes/five-rod-static.md) · [Rotating certificate](notes/five-rod-rotating-corner.md)
+The order is \(L,H,D,E,R\) with finite vectors \((n,1),(n-1,1)\). **Exact computation:** no simultaneous balance exists at any integer winding on \(j_2=0\). The winding-one theorem starts from the original spectral matrix in Lean, provisional: awaiting user review. There \(X,X+t>0\) on signed data, but fully admissible data can have \(N<0\). [Winding one](notes/five-rod-singly-spinning.md) · [Nonpositive winding](notes/five-rod-nonpositive-winding.md) · [Positive winding](notes/five-rod-positive-winding.md)
 
-**Numerical.** No joint-balance candidate passed the length and endpoint tests in 432 targeted solves. General rotating five-rod nonexistence is open. The next mathematical target is to use the full matrix equations in the conditional corner identity. [Scan](notes/five-rod-search.md) · [Identity](notes/five-rod-corners.md)
+**Unrestricted spins remain open.** Both corners can balance individually on analytic families with both spins nonzero. For winding one, the complementary relative infimum on either surface is zero. The same holds on the inner-balanced surface at winding zero. On the certified extremal approaches the remaining raw gap tends to \(5/2\) and 2, respectively. All other winding minima are finite-sample values. [Extremal families](notes/five-rod-extremal-surfaces.md) · [Zero winding](notes/five-rod-zero-extremal.md) · [Two-spin perturbations](notes/five-rod-two-spin-branches.md) · [Surface map](notes/five-rod-surface-map.md)
 
-## Verification and budget
+The general matrix reduction covers all eight residues, both-end gauge limits and the charges. The two coupled residue products, two-spin discriminant, finite E-collapse bound and nonextremal Myers–Perry double-collapse theorem are in Lean, provisional: awaiting user review. Exact arguments exclude accumulation at every admissible finite single-rod limit. An opposite-side five-rod survey and the matching literature search are complete. [Discriminant](notes/five-rod-discriminant.md) · [Single collapse](notes/five-rod-d-collapse.md) · [Double collapse](notes/five-rod-double-collapse.md) · [Opposite order](notes/five-rod-split.md) · [Literature](notes/five-rod-literature.md)
 
-The complete build passed. New main statements use only `propext`, `Classical.choice` and `Quot.sound`. The earlier approved steps used 17,602,006, 16,679,812, 36,631,857 and 15,538,894 recorded tokens respectively (86,452,569 total). The three-residue follow-up snapshot reached 91,353,100. Historic allocations totalled $50k, with no billed charges available. The overnight per-task counters and charges were unavailable from the permitted workspace and session interfaces. The four task allocations were 10M, 10M, 50M and 70M tokens under the 150M overall ceiling.
+## Next assignments
 
-## Assignments
-
-| Task | Assignment |
-| --- | --- |
-| A | Exact eliminant and negative-N example complete; fresh review before Lean |
-| B | Both surfaces at n = −3 through 4; following n=1 near-candidates toward an extremal collapse |
-| D | Completed, primary rod comparisons in [literature note](notes/five-rod-literature.md) |
-| C | Exact general corner products, finite E-collapse separation; fresh review |
-| E | E1 reduction awaiting review; E2 split system and cubic-field examples complete; E3 other single-spin windings |
-
-[Active brief](briefs/2026-11-28-joint-balance.md) · [Current report](REPORT-2026-11-28.md)
+| Task | Status and next action |
+|---|---|
+| A | Complete. For formal coverage at every winding, port the nonpositive resultant and positive integer coefficient certificates to Lean. |
+| B | Complete. Target two-spin continuation at the remaining projected parameter values, especially outer-balanced data away from winding one. Preserve raw gaps and full signature checks at every threshold. |
+| C | The all-spin product identities and discriminant are complete. On the remaining two-spin region, combine the lower D gauge and time skew entries with the projected inequality. |
+| D | Complete. No matching published regular construction identified in the review. |
+| E | Matrix reduction and opposite-order survey complete. The single-spin obstruction covers all windings. The interior and extremal boundary with two spins remain the principal open cases. |
