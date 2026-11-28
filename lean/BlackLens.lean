@@ -194,6 +194,18 @@ import BlackLens.GeneralGramMixedEntries
 import BlackLens.GeneralGramAxialLimits
 import BlackLens.GeneralGramPhysicalRows
 import BlackLens.GeneralGramOriginal
+import BlackLens.GeneralCommonNorm
+import BlackLens.GeneralHorizonNativeAlgebra
+import BlackLens.GeneralHorizonNativeFractions
+import BlackLens.GeneralHorizonNativePolynomial
+import BlackLens.GeneralHorizonNativeInfinity
+import BlackLens.GeneralHorizonNativeLimits
+import BlackLens.GeneralHorizonNativeEndpointGram
+import BlackLens.GeneralHorizonNativeEndpointLimit
+import BlackLens.GeneralHorizonNativeJunction
+import BlackLens.GeneralHorizonNativeEndpoints
+import BlackLens.GeneralHorizonNativePoles
+import BlackLens.GeneralHorizonNative
 
 /-!
 # Black lens study
