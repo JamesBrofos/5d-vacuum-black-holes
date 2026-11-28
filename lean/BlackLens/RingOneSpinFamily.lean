@@ -33,6 +33,14 @@ theorem NormalizedMomenta.zeros {M : PositiveMass} {d : Data} {J : ℝ × ℝ}
 
 inductive RingAxisSide | left | right
 
+/-- Mark the finite shrinking circle in the common asymptotic angular basis. -/
+@[simp] def RingAxisSide.generator (side : RingAxisSide) (reversed : Bool) : PrimitiveAxis :=
+  match side,reversed with
+  | .right,false => leftExterior
+  | .right,true => ⟨0,-1,by decide⟩
+  | .left,false => rightExterior
+  | .left,true => ⟨-1,0,by decide⟩
+
 /-- The sign of ω includes both spin orientations. The sign of the finite
 primitive generator is an independent choice of marked representative.
 The side records whether the finite axis is to the left or right. -/
@@ -53,11 +61,7 @@ def angular (p : EmparanReallParameter) (M : PositiveMass) : ℝ × ℝ :=
   | .left => (0,p.spin/momentumScale M)
 
 def generator (p : EmparanReallParameter) : PrimitiveAxis :=
-  match p.side,p.reversedGenerator with
-  | .right,false => leftExterior
-  | .right,true => ⟨0,-1,by decide⟩
-  | .left,false => rightExterior
-  | .left,true => ⟨-1,0,by decide⟩
+  p.side.generator p.reversedGenerator
 
 /-- LT §5.6.1 (256)–(259) with the two possible orderings and generator
 orientations in the common asymptotic basis. -/

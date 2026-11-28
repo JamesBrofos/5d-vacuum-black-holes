@@ -1,38 +1,36 @@
 \documentclass[11pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,amsmath,amssymb,microtype}
-\usepackage[letterpaper,margin=0.9in]{geometry}
+\usepackage[letterpaper,margin=0.82in]{geometry}
 \usepackage{xcolor}
 \definecolor{ink}{HTML}{20364D}
 \usepackage[colorlinks=true,urlcolor=ink,pdftitle={Balanced rod diagrams for five-dimensional vacuum black holes}]{hyperref}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{6pt}
+\setlength{\parskip}{4pt}
 \pagestyle{empty}
 \newcommand{\head}[1]{\par\smallskip{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
 \begin{document}
-{\LARGE\sffamily\bfseries Balanced rod diagrams for five-dimensional\par
-vacuum black holes\par}
+{\LARGE\sffamily\bfseries Which five-dimensional vacuum black holes\\
+can have one nondegenerate horizon?\par}
 \smallskip
-{\sffamily Technical summary \enspace $\cdot$ \enspace 28 November 2026}
+{\sffamily Proof sketch \enspace $\cdot$ \enspace 28 November 2026}
 
-\head{Classification of the signed data}
-Let $d$ be the mass-normalized stationary biaxial vacuum rod datum with one horizon of length $\lambda_H>0$. Assume positive finite lengths, normalized rod frames, spectral symmetry and the endpoint residue signs. The axial generators are primitive in the asymptotic $\mathbb Z^2$ lattice, consecutive axes have determinant $\pm1$, and the two incident residues at each ordinary corner satisfy $r_a^+ + r_{a+1}^-=0$. Let $N$ count all finite axes and let $p=|\det(v_-,v_+)|$ for the two horizon neighbors. Lean proves that the only possibilities are
-\[
- (N,p)=(0,1)\quad\text{(three-rod sphere)},\qquad
- (N,p)=(1,0)\quad\text{(four-rod ring)} .
-\]
-In the ring case the finite primitive generator agrees up to sign with the axial generator across the horizon. Both Weyl orders, both signed spins and arbitrary integer windings are covered. Lens-space horizons $L(p,q)$ of order $p\ge 2$ are excluded under the geometric reduction.
+\textbf{Result.} A balanced, signed, mass-normalized rod diagram with admissible axial lattice has exactly one of two shapes, a three-rod sphere or a four-rod ring. Given the geometric reduction, physical data of the explicit metrics and exterior uniqueness this identifies the domain of outer communication (DOC) with Myers--Perry or Pomeransky--Sen'kov, including Tangherlini and Emparan--Reall.
 
-\head{Why additional rods cannot balance}
-The horizon-index estimate and a strict exterior estimate reduce every diagram with finite axes to $p=0$. A one-sided balanced ring has one finite axis. In a split ring order the sides by their outer doubled residues. The projected horizon-spin bound excludes a singleton on the smaller side. For two or more axes on that side, the first interior shifted time row gives $|\tau|<1$. Weighted residue identities retain the contributions of all intervening ordinary rods. At large first pressure two estimates for the same physical spin conflict. At small first pressure the second finite generator requires more spin than the exterior time budget permits. These comparisons hold for every nonempty opposite list.
+\head{From the metric to an integer bound}
+Take an analytic, stationary, asymptotically flat five-dimensional vacuum exterior in the globally hyperbolic Hollands--Yazadjiev class with two axial symmetries, positive ADM mass $M$ and one connected nondegenerate horizon. The orbit-space theorem orders the rods and supplies primitive axial generators in a common $\mathbb Z^2$ basis, with determinant $\pm1$ at ordinary corners. The Lucietti--Tomlinson (LT) spectral and boundary metric laws give real symmetric residue forms and endpoint signs. Smoothness gives $r_a^++r_{a+1}^-=0$ at each ordinary corner. For the axial rod vectors $v_\pm$ on either side of the horizon, bounds on the angular Gram columns give $p=|\det(v_-,v_+)|\le1$. With a finite axis the exterior column at a smooth outer junction is nonzero and the bound is strict. Thus finite axes force $p=0$, excluding every lens $L(p,q)$ with $p\ge2$. Without finite axes the exterior generators give $p=1$ and a spherical horizon.
 
-\head{Physical interpretation and external inputs}
-In the positive-mass, asymptotically flat analytic stationary vacuum class with two axial symmetries and a connected nondegenerate horizon, the conditional corollary identifies the domain of outer communication with Myers--Perry or Pomeransky--Sen'kov, including Emparan--Reall. The application uses a common primitive angular frame, the orbit theorem, Lucietti--Tomlinson's spectral regularity and boundary-metric laws, smooth corners, four-rod family realization and exterior uniqueness. The physical Weyl length is $\alpha\lambda/2$ with $\alpha=8M/(3\pi)$. The comparison exteriors must belong to the uniqueness class, including global hyperbolicity. The cited two-spin result establishes stable causality. Global hyperbolicity of that comparison family remains an input here.
+\head{Why a ring has exactly one finite axis}
+For $p=0$ the horizon neighbors are parallel. If all finite axes lie on one side, the terminal balance and the angular and time residue bounds force a singleton. If both sides are populated, reflect the diagram to place the smaller outer doubled residue on the left. A singleton there would identify the projected horizon spin with an exterior spin, contradicting a strict bound. With at least two axes there, the first interior time reading satisfies $|\tau|<1$. The first two corner balances and the opposite terminal balance bound the same spin through weighted sums over all intervening rods. At large first pressure the two spin estimates conflict. At small pressure the second generator exceeds the available time residue bound. Thus no split balances. Primitivity fixes the remaining ring generator up to sign.
 
-\head{Exact controls and verification}
-Boundary models for Tangherlini and a balanced singly spinning ring instantiate all four geometric inputs in Lean. The one- and two-spin ring controls give $(\lambda_H,\lambda_D,j_1,j_2)=(3/7,9/7,8/7,0)$ and $(5/28,15/28,13/14,1/7)$. At equal mass, $j_1^2=8/9$ and $j_2=0$, Myers--Perry, the thin ring and the fat ring have distinct $\lambda_H=1/9,\ 1/3,\ (4-\sqrt{13})/3$, respectively. The balanced real-frame example with generator entry $22/91$ fails the lattice condition. The diagram and exterior theorems use only the three standard Lean axioms. Independent human review is pending.
+\head{From four rods to the comparison metric}
+In order $L,H,D,R$, reduce the finite frame to the identity using its physical jump. Spectral symmetry gives LT (251)--(252), the lower residue gives $D=2\lambda_H\lambda_D r_D^->0$, and the ordinary corner gives $C=0$. Elimination yields $\omega_1^2(1+2\lambda_D+\lambda_H)=1$. With $t=2-\omega_1^2+\lambda_H/\lambda_D$, the two signed spins and positive lengths satisfy (266)--(270) in the open branch. At $j_2=0$ one obtains (256)--(259) directly. LT (272)--(276) identifies the positive chamber with the explicit ring. Independent angular reflections transport both signed pairs $(\omega_i,j_i)$ and Weyl reversal exchanges the two axes. Multiplication by $4M/(3\pi)$ restores each physical length.
 
-{\small\href{https://arxiv.org/abs/2008.12761}{Lucietti--Tomlinson, Prop.~1, Thm.~4 and \S\S5.5--5.6}
+\head{From equal data to isometry}
+For the explicit open two-spin ring, $dt$ is timelike. At the outer horizon a uniform bound on $|d\log(y-y_h)/dt|$ follows from the inverse metric, and asymptotic flatness bounds $|dr/dt|$ at infinity. A future or past causal curve with a finite time endpoint stays in a compact spatial region and extends, so each $t$-level is Cauchy. This geometric argument is outside Lean. In the common marking, the comparison member has equal physical intervals and momenta. Rotating exterior uniqueness gives the isometry. Staticity and static uniqueness fix Tangherlini at zero spins. Lean checks the algebraic chain and the implication from the geometric inputs. At fixed mass and spins the two ring branches can have different horizon lengths, consistent with uniqueness at fixed interval data. Independent human review is pending.
+
+{\footnotesize\href{https://arxiv.org/abs/2008.12761}{Lucietti--Tomlinson, Thm.~4 and \S\S5.5--5.6}
 \enspace$\cdot$\enspace\href{https://arxiv.org/abs/0812.3036}{Hollands--Yazadjiev, Thms.~4--5}
-\enspace$\cdot$\enspace\href{https://arxiv.org/abs/1010.0213}{Chru\'sciel--Szybka}}
+\enspace$\cdot$\enspace\href{https://arxiv.org/abs/1010.0213}{Chru\'sciel--Szybka}
+\enspace$\cdot$\enspace\href{https://arxiv.org/abs/0911.0802}{Chru\'sciel et al.}}
 \end{document}

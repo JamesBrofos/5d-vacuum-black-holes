@@ -169,6 +169,33 @@ def check_ring_invariants():
     print("At j1²=8/9, j2=0: MP, thin ER, fat ER have h=1/9, 1/3, (4-sqrt(13))/3.")
 
 
+def check_ps_horizon_collar():
+    # CCG, arXiv:0911.0802v2 (5.10). The inner root uses D = a-b.
+    # Interchanging the two roots after polynomial simplification gives the
+    # outer-horizon value of the very same polynomial in x,y,lambda,nu.
+    a, b, k = sp.symbols("a b k", positive=True)
+    x = sp.Symbol("x", real=True)
+    lam, n, disc = a+b, a*b, a-b
+    qx = 1 + lam*x + n*x**2
+    bracket = (lam*n*(x**2*n*(disc-1) - 2*x*(disc+3*n) - 2*disc + 3)
+               + lam**2*(n*(x*(x*n+2*disc-2)-4) - disc)
+               + n*(disc - n*(x*(x*disc+2*x*n+2*disc-4)-2))
+               + lam**3*(2*x*n+disc-1) + lam**4)
+    equal(bracket, 2*a**3*(a-1)*(1+b*x)**2)
+    theta_inner = lam**2*(lam+n+1)**2*qx*bracket/n**3
+    minus_theta = (2*(1-b)*(1+a)**2*(1+b)**2*(a+b)**2
+                   * (1+a*x)**3*(1+b*x)/a**3)
+    equal(-theta_inner.xreplace({a:b, b:a}), minus_theta)
+
+    # lim g^yy / [-g^tt (y-y_h)^2] in the horizon collar, using CS (2.1).
+    yh = -1/a
+    prefactor = ((1-n)**2*(1-lam+n)*(x-yh)**2*(yh**2-1)*(1-yh)*qx
+                 / (2*k**2*minus_theta))
+    sigma = 2*k*a*(1+b)*(a+b) / ((1-a*b)*(1-a)*(a-b))
+    equal(prefactor * (a-b)**2, 1/sigma**2)
+    print("PS outer horizon: exact negative temporal numerator and uniform causal-speed limit.")
+
+
 def ps_metric(x, y, lam, n, alpha):
     # PS (1)–(3), ordered (t,phi,psi). Change to mostly plus and normalize
     # each angular field by 1/sqrt(alpha); t is unit at infinity.
@@ -236,5 +263,6 @@ def check_ps_grams(mu, nu):
 if __name__ == "__main__":
     check_spheres()
     check_ring_invariants()
+    check_ps_horizon_collar()
     check_ps_grams(Q(1, 7), Q(0))
     check_ps_grams(Q(7, 32), Q(1, 14))

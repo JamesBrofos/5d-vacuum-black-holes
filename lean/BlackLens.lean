@@ -415,6 +415,10 @@ import BlackLens.RingPomeranskySenkovFamily
 
 import BlackLens.RingFullClassification
 import BlackLens.RingFullExteriorClassification
+import BlackLens.RingFourRodNativeMatrices
+import BlackLens.RingFourRodNativeEquations
+import BlackLens.RingFourRodChartInverse
+import BlackLens.RingFourRodPhysicalData
 
 /-!
 # Black lens study
