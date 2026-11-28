@@ -1,14 +1,12 @@
 # Study state
 
-**Updated 15:55 UTC on 28 November 2026.** The first spacetime formalization step and the original single-horizon index study are on local `main`. [Outer spacetime statement](notes/spacetime-target.md) · [General report](REPORT-2026-11-28-general.md) · [Results](RESULTS.md)
+**Updated 16:11 UTC on 28 November 2026.** The referee manuscript and the conditional geometric corollary are on `referee-geometric-inputs`, branched from local `main` at `343ff34`. [Manuscript](black-lens-summary.pdf) · [Published inputs](notes/trust-boundary.md) · [General report](REPORT-2026-11-28-general.md)
 
-## Full spacetime formalization
+## Current scope
 
-The first step defines a five-dimensional smooth Lorentzian vacuum metric, a flat end and stationary biaxial action, causal reachability, and a candidate embedded section on the regular future boundary. Minkowski space realizes the vacuum equation and the end/action definitions. [Vacuum proof](notes/spacetime-vacuum.md) · [Causal definitions](lean/BlackLens/SpacetimeCausality.lean) · [Physical structures](lean/BlackLens/SpacetimeHorizonSection.lean)
+The four fields of `PublishedGeometricInputs` specify the ordered Weyl rods, spectral boundary solution, smooth ordinary corners and horizon-topology dictionary for one section and one Gram matrix. The checked implication excludes all coprime lens presentations of that section with index at least two. It assumes the regular, positive-mass, asymptotically flat stationary biaxial vacuum class with one connected nondegenerate horizon. [Lean interface and corollary](lean/BlackLens/PublishedGeometricInputs.lean)
 
-The same intrinsic section predicate admits the sphere, ring and every coprime lens quotient. At index at least two the quotient is not simply connected and fails the no-lens conclusion. These controls test topology before taking the field equations and boundary conditions into account. [Lens model and tests](notes/horizon-lens-quotient.md)
-
-Next step: formalize the exterior slice, its manifold boundary, the once-per-generator condition on the regular future portion, and nondegeneracy. Check the scope against the published hypotheses and known spacetime examples. The global orbit-space theorem, mass normalization, spectral reduction and identification of the actual section topology remain open in Lean.
+The global spacetime-to-rod reduction is a published input. Work on the spacetime formalization stopped after the initial [metric and section definitions](notes/spacetime-target.md) and [lens-space controls](notes/horizon-lens-quotient.md) on `main`. There is no active assignment to extend those modules.
 
 ## Section 2 boundary metric
 
@@ -20,6 +18,4 @@ From the original signed, symmetric, normalized rod data and ordinary balance, L
 
 ## Handoff
 
-The study commits are merged into local `main`. A [review manuscript](black-lens-summary.pdf) replaces the one-page abstract and presents the two estimates, geometric hypotheses, examples, and a map to the Lean declarations. Its [LaTeX source](black-lens-summary.tex) includes all four figures.
-
-The result excludes regular lens-space horizons of index at least two in the stated framework. Degenerate horizons and the topology of the domain of outer communication at indices zero and one remain outside the conclusion. For independent review, start with the exterior principal-minor bounds and the horizon determinant bound in the integrated proof, then check the source-to-data implications in the statement. The four-rod exclusion and all five-rod orderings remain in the earlier report. Fixed-family six-rod work ended at the redirect.
+For review, start with the left and right exterior principal minors in Section 3 and the horizon determinant comparison in Section 4. Section 5 explains the stronger four-rod and five-rod estimates. Appendix B gives the replay commands, the four geometric inputs and the AI-use disclosure. Independent human review of the argument and of the correspondence with the published results is pending. The spherical and ring examples give balanced controls at indices one and zero. Degenerate and multiple horizons are outside this result.

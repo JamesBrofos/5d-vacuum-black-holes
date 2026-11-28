@@ -223,6 +223,7 @@ import BlackLens.SpacetimeMinkowskiEnd
 import BlackLens.HorizonLensQuotient
 import BlackLens.HorizonSectionTopology
 import BlackLens.SpacetimeHorizonSection
+import BlackLens.PublishedGeometricInputs
 
 /-!
 # Black lens study
