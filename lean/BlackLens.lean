@@ -380,6 +380,10 @@ import BlackLens.RingMeasuredSpinDifferences
 import BlackLens.RingReflectedTimeMeasures
 import BlackLens.RingDoubletonWitness
 import BlackLens.RingTerminalShiftedReading
+import BlackLens.RingExteriorShiftedBounds
+import BlackLens.RingSmallerExteriorOrdering
+import BlackLens.RingExteriorSpinEstimates
+import BlackLens.RingSmallerSideReflection
 import BlackLens.RingFiveRodClassification
 import BlackLens.RingSplitLongWitness
 import BlackLens.RingSixPressureReadings
