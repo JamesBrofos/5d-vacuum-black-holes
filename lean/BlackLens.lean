@@ -327,6 +327,11 @@ import BlackLens.RingWeightedTerminalSources
 import BlackLens.RingWeightedTerminalCauchy
 import BlackLens.RingTerminalLengthEnvelope
 import BlackLens.RingFirstTerminalBudget
+import BlackLens.RingNativeTerminalSites
+import BlackLens.RingOneSidedOriented
+import BlackLens.RingAxialOrientation
+import BlackLens.RingAxialOrientationData
+import BlackLens.RingOneSidedAllSpins
 import BlackLens.RingSixPressureReadings
 import BlackLens.RingSixJumpBound
 import BlackLens.RingTerminalPressureSeparation
