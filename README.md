@@ -1,45 +1,48 @@
-# Black lens study
+# A horizon-index bound for five-dimensional vacuum black holes
 
-The [review manuscript](black-lens-summary.pdf) presents a Lean-checked horizon-index bound for a five-dimensional, asymptotically flat, stationary, biaxisymmetric vacuum black hole with a single nondegenerate horizon. For arbitrary finite axial rod lists and unrestricted angular momenta, the original signed spectral data and balance at every axis corner imply that the index is at most one. Published geometric results give the exclusion of regular lens-space horizons of index at least two under the stated global hypotheses. [Source and figures](black-lens-summary.tex) · [Precise assumptions](notes/general-conjecture.md) · [Lean theorem](lean/BlackLens/GeneralSingleHorizon.lean)
+For a single nondegenerate horizon, let $p$ be the absolute determinant of the two primitive axial rod vectors immediately adjacent to it. **Balance at every ordinary axis corner forces $p\leq 1$.** The theorem allows any finite number of axis rods on each side and both angular momenta. Its geometric corollary excludes a regular lens horizon $L(p,q)$ with $p\geq 2$ in the five-dimensional, positive-mass, asymptotically flat stationary biaxial vacuum class specified in §2. [Review manuscript (PDF)](black-lens-summary.pdf) · [LaTeX source and figures](black-lens-summary.tex) · [Precise assumptions](notes/trust-boundary.md)
 
-The study began with the simplest four-rod structure. In that case the moduli equations, positive rod lengths and three axis residue signs imply strict positivity of the balance function for every nonzero winding. [Four-rod problem](notes/problem.md) · [Four-rod theorem](lean/BlackLens/Nonexistence.lean)
+## Results to review
 
-## Starting, pausing and restarting
-
-- **To start or restart,** open a new agent session in this folder and say: "Read AGENTS.md and STATE.md, then execute." Start a new session rather than resuming an old one.
-- **To pause,** tell the director "Pause the study." It stops the specialists, rewrites `STATE.md`, and updates `RESULTS.md` and the log.
-- **To see where things stand,** read `STATE.md` (one page) and `RESULTS.md`.
-
-The general single-horizon study is complete. The [general report](REPORT-2026-11-28-general.md) records the milestones and exact checks. The [review manuscript](black-lens-summary.pdf) develops the proof from the original rod data.
-
-## Layout
-
-| Path | Contents |
+| Result | Where to check it |
 | --- | --- |
-| `README.md` | This guide |
-| `AGENTS.md` | Instructions for the agents: roles, research rules, tools, pausing |
-| `STATE.md` | Goal, route, open lemmas, status and assignments |
-| `RESULTS.md` | Results that later work may rely on, with their status |
-| `notes/problem.md` | The precise problem, known results, and what is taken on trust |
-| `references/` | The 2021 and 2020 Lucietti–Tomlinson papers: PDF, LaTeX source and extracted text. They are not in git; `references/README.md` explains how to download them. |
-| `lean/BlackLens/` | Lean sources; `lean/BlackLens.lean` imports them all |
-| `scripts/` | Python computations. `lens_system.py` defines the system and `check_special_cases.py` checks it. |
-| `drafts/` | Lean files that did not build when the study paused |
-| `log/` | Research log, one file per day |
-| `check.sh` | Lean build |
-| `lakefile.toml`, `lean-toolchain` | Lean project: Lean 4.34.1 and a pinned Mathlib revision |
-| `pyproject.toml`, `uv.lock` | Python environment |
+| For signed, symmetric data, $p^2\leq\rho_R/\rho_L$, where each product measures the residue mismatch at ordinary corners on that side. At full balance both products are one. | [General Lean theorem](lean/BlackLens/GeneralSingleHorizon.lean) · [Hand proof](notes/general-index-theorem.md) |
+| The left and right normalized exterior bounds agree exactly. In the signed, unbalanced four-rod example of index two, both margins are $1/4$, and the horizon estimate reads $4\leq 21/4$. | [Identity and worked examples](notes/general-exterior-equality.md) · [Lean equality](lean/BlackLens/GeneralExteriorEquality.lean) |
+| The four-rod balance function is strictly positive for every nonzero winding on the stated residue domain. With five rods the location of the two finite axes gives sharper estimates. | [Four-rod proof](lean/BlackLens/Nonexistence.lean) · [Five-rod results](REPORT-2026-11-28-general.md) · manuscript §5 |
+| Four published geometric inputs for the same orbit space, section and Gram matrix imply the horizon exclusion. The global orbit-space and integrability reductions enter as hypotheses. | [Lean interface and corollary](lean/BlackLens/PublishedGeometricInputs.lean) · [Trust boundary](notes/trust-boundary.md) · [Citation audit](notes/citation-audit.md) |
+| All four geometric inputs have explicit inhabitants for the static spherical hole (index one) and the balanced rotating ring (index zero). Their Gram matrices satisfy the boundary laws on every open rod. The ring also tests the smooth-corner condition at an actual junction. | [Lean instances](lean/BlackLens/PublishedExampleWitnesses.lean) · [Tangherlini calculation](notes/published-sphere-example.md) · [Ring calculation](notes/published-ring-example.md) · [Section and topology proofs](notes/published-example-sections.md) |
 
-## Building and running
+## Verify a checkout
 
-- `latexmk -pdf black-lens-summary.tex` builds the manuscript and its four vector figures.
-- `./check.sh` builds the Lean library, treating warnings (including `sorry`) as errors. It also fails if a module is not imported by `lean/BlackLens.lean` or if a file declares an `axiom`.
-- `uv run python scripts/check_special_cases.py` checks the transcribed equations against the paper.
-- `uv run python scripts/residues.py` checks all six residue formulas against the rod matrices and the published special cases.
-- After changing the Mathlib revision, run `lake exe cache get` (with `~/.elan/bin` on the PATH) to download prebuilt Mathlib files.
+From the repository root, with [Elan](https://github.com/leanprover/elan) and [uv](https://docs.astral.sh/uv/) installed, run
 
-## Trust
+```sh
+export PATH="$HOME/.elan/bin:$PATH"
+lake exe cache get
+./check.sh
+uv sync --locked
+```
 
-The [published geometric inputs](notes/trust-boundary.md) specify the physical hypotheses and the four results used for a single nondegenerate horizon. The [Lean corollary](lean/BlackLens/PublishedGeometricInputs.lean) applies them to the same orbit space, horizon section and Killing Gram matrix. Its conclusion excludes a homeomorphism from the section to any coprime lens quotient of index at least two.
+Elan uses the version in `lean-toolchain`. Lake and uv use the checked-in manifests. The build treats Lean warnings as errors, checks that every study module is imported and rejects new axiom declarations. Inspect the printed axioms of the main theorems. The geometric inputs appear as parameters in the corollary's type.
 
-Lean derives the endpoint residue signs, corner balance and index bound from the normalized rod data, boundary determinant formulas and regular corner metric. The geometric corollary uses Lucietti and Tomlinson’s spacetime-to-boundary reduction and the orbit-space and horizon topology results of Hollands and Yazadjiev. [Boundary metric theorem](lean/BlackLens/RegularMetricIndex.lean) · [General hypotheses and sources](notes/general-conjecture.md) · [Four-rod assumptions](notes/problem.md)
+For the worked inequalities and the direct comparison against the published rotating ring metric, run
+
+```sh
+uv run python scripts/general_exterior_examples.py
+uv run python scripts/published_ring_metric.py
+```
+
+For the exterior principal minors, the horizon interpolation, the five-rod reconstruction and the larger exact examples, run
+
+```sh
+uv run python scripts/general_index_form.py
+uv run python scripts/general_horizon_form.py
+uv run python scripts/independent_five_rod_check.py
+uv run python scripts/general_balanced_corner_controls.py
+uv run python scripts/general_mixed_controls.py
+uv run python scripts/general_rod_search.py --check
+```
+
+The last command checks the search implementation on stored inputs. Appendix A distinguishes exact controls from numerical searches. To rebuild the manuscript and its four vector figures, run `latexmk -pdf black-lens-summary.tex` with a TeX installation that includes TikZ and PGFPlots.
+
+The [results register](RESULTS.md) and [study state](STATE.md) track individual proofs and review status. The [reference guide](references/README.md) identifies the source texts. Appendix B of the manuscript records verification details and AI contributions.

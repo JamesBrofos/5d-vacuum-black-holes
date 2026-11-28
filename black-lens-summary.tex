@@ -10,7 +10,7 @@
 \usepackage{url}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={A horizon-index bound for five-dimensional vacuum black holes},
-  pdfauthor={Black Lens Study},pdfsubject={Single-horizon rod structures and axis balance}}
+  pdfauthor={[Author name]},pdfsubject={Single-horizon rod structures and axis balance}}
 \definecolor{axisink}{HTML}{1D506B}
 \definecolor{horizonc}{HTML}{9A471A}
 \definecolor{thirdink}{HTML}{486449}
@@ -34,7 +34,7 @@
 \renewcommand{\floatpagefraction}{.80}
 \setlength{\emergencystretch}{1.5em}
 \title{A horizon-index bound for five-dimensional\\vacuum black holes}
-\author{Black Lens Study}
+\author{[Author name]}
 \date{Manuscript for review \quad 28 November 2026}
 
 \begin{document}
@@ -64,7 +64,7 @@ Which horizon topologies occur for a regular vacuum black hole in five
 dimensions? For a stationary spacetime with two axial symmetries, the
 topological possibilities for a connected horizon are a sphere, a ring
 and a lens space \cite{HY,HYorbit}. The Myers--Perry solution and the
-rotating black ring realize the first two possibilities \cite{MP,ER}.
+rotating black ring realize the first two possibilities \cite{MP,Myers,ER}.
 Khuri, Weinstein and Yamada give admissible, compatible rod diagrams for every
 lens topology \(L(p,q)\). For rod data satisfying their compatibility
 condition, they construct a harmonic map with prescribed singularities.
@@ -259,9 +259,11 @@ are \(S^1\times S^2\) for \(p=0\), \(S^3\) for \(p=1\), and
 \(L(p,q)\) for \(p\ge2\), with \(p=\lvert\det(v_d,v_{d+1})\rvert\)
 and \(\gcd(p,q)=1\)~\cite[Proposition~2, Remarks~1--2, eq.~(35)
 and \S4]{HY}. This description uses the invariant horizon section in
-the proof of the orbit-space theorem. Projection along the null
-generators identifies it with any other spacelike cross-section
-meeting each generator once \cite[proof of Theorem~4]{HYorbit}.
+the proof of the orbit-space theorem \cite[proof of Theorem~4]{HYorbit}.
+For a different full transverse section, follow its generators to the
+invariant section. Smooth flow and transversality give a local
+diffeomorphism, with inverse obtained by following the same generators
+back. Each section meets every generator once, so these maps are global.
 
 \subsection{Frames, potentials and units}
 
@@ -472,6 +474,16 @@ their endpoints. It derives both the native residue signs and ordinary
 balance for the same rod lists used in Theorem~\ref{thm:index}.
 \section{The exterior Gram estimates}\label{sec:exterior}
 
+The matrix on a single rod in \eqref{geo-native} records pairings of
+Killing fields in that rod's adapted frame. To compare residues on
+different rods we need a pairing with one row transported from each
+end. For example, consider the vanishing circle on \(A_i\) and the
+time translation on the right exterior. Keep the prefix ending just
+before \(A_i\), and use the empty suffix beyond the right exterior.
+An intervening corner is absent from both products. Thus it contributes
+no pole to that mixed entry. This observation will give a zero pattern
+whose size can grow with the number of rods while its diagonal stays known.
+
 Write \(v_i=(m_i,n_i)\) in the exterior angular basis, so that
 \(v_1=(0,1)\) and \(v_N=(1,0)\). Take one row from each axis, the last
 row \(s=(0,m_i,n_i)\) of its inverse frame, and take the time row
@@ -595,6 +607,11 @@ other side gives
  \label{ext-gram}
 \end{align}
 In particular the two sides are Gram matrices with positive weights.
+The indefinite asymptotic form has entered through its two angular
+signs. To obtain \(\mathcal G\) we equated the \(1/y\) coefficient
+at infinity to the sum of the finite residues and moved each negative
+square to the other side. Positivity now refers to squares of real
+columns with the positive weights in \eqref{eq:weights}.
 
 \paragraph{The two time entries.}
 Set \(u=(g_+)_{t_L}\), \(v=(g_-)_{t_R}\). Every axis--axis
@@ -657,6 +674,46 @@ product. In the physical left-to-right convention the two bounds are
        D_+ H_+\le 1/\rho_L,\qquad R_- H_-\le\rho_R .
  \label{eq:exterior}
 \end{equation}
+
+\paragraph{Why the two normalized margins agree.}
+Retain \emph{all} the slots of \(\mathcal G\). Its first factor in
+\eqref{ext-gram}, with weights absorbed, has columns
+\(e_L,\sqrt{U_1}\mathbf a_1,\ldots,\sqrt{U_{N-1}}\mathbf a_{N-1},
+m,\sqrt{H_-}g_-\). It is square and upper triangular in physical
+order. The last two diagonal entries are \(m_N=1\) and \(1/\sqrt{H_-}\).
+In reverse physical order the second factor has the same triangular
+shape with columns \(e_R,\sqrt{L_N}\mathbf b_N,\ldots,
+\sqrt{L_2}\mathbf b_2,n,\sqrt{H_+}g_+\), ending in \(n_1=1\) and
+\(-1/\sqrt{H_+}\). The determinant of a square Gram matrix is the
+squared determinant of its factor. Hence
+\[
+  \det\mathcal G=\frac{\prod_{i<N}U_i}{H_-}
+                =\frac{\prod_{1<i}L_i}{H_+}.
+\]
+Multiply through by \(H_-H_+\), and divide by
+\((\prod_{2\le i\le d}L_i)(\prod_{d<i<N}U_i)\). This gives
+\begin{equation}\label{eq:exterior-equality}
+       D_+H_+\,\rho_L=R_-H_-/\rho_R .
+\end{equation}
+Thus the margins measured from one agree pointwise, before ordinary
+balance is imposed. The two principal determinants themselves can differ.
+The Lean declaration is \path{GeneralGram.Indexed.principal_equality}
+in \path{GeneralExteriorEquality.lean}.
+
+\paragraph{Four rods, left and right estimates.}
+Use the static \(n=2,\ t=3\) solution of \cite[\S3.1, eqs.~(42)--(46)]{LTlens}.
+In order \(L,H,D,R\) take \(h=1,\ \lambda_D=7/5,\ f_1^D=-2/5\);
+the time potential, spins and angular velocities vanish. In the order
+\((r_L^+,r_H^-,r_H^+,r_D^-,r_D^+,r_R^-)\), the native residues are
+\[
+                 (-3/8,-1/2,1/2,7/2,-2,3/14).
+\]
+The left has no ordinary corner, so \(\rho_L=1\). On the right
+\(\rho_R=4/(3/7)=28/3\). The left estimate reads \(3/4\le1\).
+The right reads \(7\le28/3\), with normalized left side
+\(7/(28/3)=3/4\). Both margins are \(1/4\), even though the principal
+determinants are \(1\) on the left and \(4\) on the right. The full
+determinant is \(3\) in either factorization.
 \section{Interpolation on the horizon}\label{sec:horizon}
 
 Write \(v_-=v_H^-=v_d\) and \(v_+=v_H^+=v_{d+1}\) for the directions of the axes
@@ -681,6 +738,15 @@ one in the asymptotic angular basis such that
 \end{proposition}
 
 \subsection{The endpoint forms}
+
+The axis residues gave scalar weights. To recover the integer \(p\)
+we need the directions of the collapsing circles, which those weights
+alone do not contain. The angular block on the horizon retains both
+directions. Its unshifted spectral matrix has a pole at either end,
+so the first step is to project out the pole in a way that works at
+both ends. A linear interpolation of the two horizon twist potentials
+does this because the polar columns are determined by the endpoint gauges.
+We can then read the two circles from finite rank-one matrices.
 
 To compare \(v_-\) and \(v_+\), we need two angular test rows in the
 same basis along the whole horizon interval. Subtracting a multiple
@@ -907,6 +973,30 @@ For dependent directions, primitivity gives \(v_+=\pm v_-\). Complete
 has determinant \(\pm1\), and both squared norms are \(\varepsilon\).
 Any \(0<\varepsilon\le\sqrt{ab}\) gives the asserted form.
 \end{proof}
+\paragraph{The horizon inequality on the same four rods.}
+For the \(n=2\) datum above, \(v_-=(0,1)\) and \(v_+=(2,1)\).
+Their absolute determinant is \(2\). The endpoint factors are
+\(a=(3/4)\cdot1=3/4\) and \(b=7\cdot1=7\).
+The two endpoint matrices have halfway average
+\[
+ \frac{G(A)+G(B)}2
+    =\frac12\left[
+       \frac{4}{3}\begin{pmatrix}1&0\\0&0\end{pmatrix}
+       +\frac{1}{7}\begin{pmatrix}1&-2\\-2&4\end{pmatrix}\right],
+ \qquad
+ G(1/2)=\frac{1}{38}\begin{pmatrix}29&-4\\-4&13\end{pmatrix}.
+\]
+Subtracting the first matrix from the second gives
+\((5/798)(2,3)^\T(2,3)\). Their determinants are \(4/21\) and \(1/4\),
+respectively. The midpoint cap is attained, and the horizon estimate
+reads \(4\le21/4\). Together the three estimates give
+\(4\le21/4\le28/3\). The single ordinary corner has ratio \(28/3\),
+so these signed data cannot be regular. For comparison, the four-rod
+balanced ring in Table~\ref{tab:witnesses} has both normalized exterior
+terms \(1/4\), with \(0\le1/16\le1\) across the two estimates.
+These calculations can be replayed with
+\texttt{uv run python}\ \path{scripts/general_exterior_examples.py}.
+
 \paragraph{An exact interpolation.}
 The split index-two datum in Section~\ref{sec:examples} has \(h=1\) and
 \(a=b=15/4\). Write \(G_{\rm lin}(t)=(1-t)G(A)+tG(B)\) for the
@@ -920,8 +1010,8 @@ gives the two quantities plotted in Figure~\ref{fig:interpolation},
  \det G_{\rm lin}&=\frac{64}{225}\,t(1-t).
 \end{align*}
 The normalized horizon determinant can attain its upper bound on
-unbalanced data. The lower bound from the endpoint directions and the
-two exterior estimates remain essential.
+unbalanced data. The comparison still needs the lower bound from the endpoint directions
+and the common normalized exterior bound.
 
 \begin{figure}[htbp]
 \centering
@@ -1308,7 +1398,8 @@ Mathematical step & File or declaration\\\midrule
 Original data, signed residues & \path{GeneralTransferData.lean},
 \path{GeneralRegularSymmetry.lean}\\
 Exterior principal estimates & \path{GeneralGramOriginal.lean},
-\texttt{principal\_bounds}\\
+\texttt{principal\_bounds}, and \path{GeneralExteriorEquality.lean},
+\texttt{principal\_equality}\\
 Horizon interpolation & \path{GeneralHorizonNative.lean},
 \texttt{native\_expansion} and \texttt{native\_index\_sq\_le}\\
 Unbalanced bound and mismatch & \path{GeneralSingleHorizon.lean},
@@ -1345,6 +1436,8 @@ To reproduce the exact examples and independent five-rod reconstruction, run
 uv run python scripts/independent\_five\_rod\_check.py\\
 uv run python scripts/general\_rod\_system.py\\
 uv run python scripts/general\_index\_form.py\\
+uv run python scripts/general\_exterior\_examples.py\\
+uv run python scripts/published\_ring\_metric.py\\
 uv run python scripts/general\_horizon\_form.py\\
 uv run python scripts/general\_balanced\_corner\_controls.py\\
 uv run python scripts/general\_mixed\_controls.py\\
@@ -1390,9 +1483,42 @@ quotient \(L(p,q)\) with \(p\ge2\) and \(\gcd(p,q)=1\).
 The global spacetime reduction in this application is taken from the
 papers cited above.
 
+\paragraph{Two explicit instances.}
+The declarations \path{tangherliniInputs} and \path{balancedRingInputs}
+in \path{PublishedExampleWitnesses.lean} inhabit the four-field
+structure. The first uses the static five-dimensional
+Schwarzschild--Tangherlini metric \cite[\S1.1]{Myers}. Its angular
+kernel switches from \((0,1)\) to \((1,0)\) across the horizon,
+and its three adapted determinants are \(y,\ y(1-y),\ 1-y\).
+There is no ordinary corner. The second uses a balanced singly
+spinning ring \cite[\S3.2, after eq.~(64)]{LTlens}. At
+\(j_1=8/7,\ \omega_1=1/2\) its horizon has length \(3/7\) and its
+finite axis has length \(9/7\). Where the finite axis meets the right exterior, at
+\(y=12/7\), the two one-sided slopes are \(3/2\) and \(-3/2\);
+both squares equal \(-4g_{00}=9/4\). Substitution of the balanced
+parameters into the explicit ring metric reproduces all entries on
+each of the four rods \cite[eqs.~(6.1), (6.6), (6.20)--(6.26)]{Harmark}.
+For the ring the Lean Gram function extends this boundary table
+constantly in the radial coordinate. The interface evaluates it only
+on the boundary. The physical metric comparison is the separate exact
+calculation in \path{published_ring_metric.py}.
+
+The section maps have images equal to the closed horizon intervals.
+For the topology field, lifting maps from \(S^3\) along the lens
+covering forces a lens presentation of \(S^3\) to have one sheet.
+For \(S^1\times S^2\), a lens presentation would give a continuous
+open map from \(S^3\) onto the circle. Its lift to the real line has
+nonempty compact open image, which is impossible. These independent
+checks identify the section topology without invoking the index
+bound. The example derivations and source extracts are in
+\path{notes/published-sphere-example.md}, \path{notes/published-ring-example.md}
+and \path{notes/citation-audit.md}.
+
 \paragraph{AI-use disclosure.}
-Claude Code set up the study, transcribed the initial equations and
-wrote an independent five-rod reconstruction. OpenAI Codex agents
+\emph{Human author's contribution: [to be completed by the author].}
+Claude Code set up the study, transcribed the initial equations,
+wrote an independent five-rod reconstruction and independently checked
+the general theorem numerically. OpenAI Codex agents
 worked on the mathematical arguments, checked derivations, wrote
 Lean proofs and exact-arithmetic scripts, and drafted the text and
 figures. Independent human review of the mathematical argument and
@@ -1412,10 +1538,17 @@ Commun. Math. Phys. \textbf{302} (2011), 631--674.
 \emph{Black holes in higher dimensional space-times},
 Ann. Phys. \textbf{172} (1986), 304--347.
 \href{https://doi.org/10.1016/0003-4916(86)90186-7}{doi:10.1016/0003-4916(86)90186-7}.
+\bibitem{Myers} R.~C. Myers, \emph{Myers--Perry black holes},
+\S1.1, in \emph{Black Holes in Higher Dimensions}.
+\href{https://arxiv.org/abs/1111.1903v1}{arXiv:1111.1903v1}.
 \bibitem{ER} R.~Emparan and H.~S. Reall,
 \emph{A rotating black ring solution in five dimensions},
 Phys. Rev. Lett. \textbf{88} (2002), 101101.
-\href{https://arxiv.org/abs/hep-th/0110260}{arXiv:hep-th/0110260}.
+\href{https://arxiv.org/abs/hep-th/0110260v2}{arXiv:hep-th/0110260v2}.
+\bibitem{Harmark} T.~Harmark,
+\emph{Stationary and axisymmetric solutions of higher-dimensional general relativity},
+Phys. Rev. D \textbf{70} (2004), 124002.
+\href{https://arxiv.org/abs/hep-th/0408141v2}{arXiv:hep-th/0408141v2}.
 \bibitem{KWY} M.~Khuri, G.~Weinstein and S.~Yamada,
 \emph{Stationary vacuum black holes in 5 dimensions},
 Commun. Partial Differ. Equ. \textbf{43} (2018), 1205--1241.
