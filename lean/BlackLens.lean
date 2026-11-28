@@ -259,6 +259,10 @@ import BlackLens.RingExteriorRayleigh
 import BlackLens.RingExteriorNative
 import BlackLens.RingExteriorTerminal
 import BlackLens.RingOneSidedBridge
+import BlackLens.RingTimeJumpFactor
+import BlackLens.RingTimeJumpRows
+import BlackLens.RingTimeJumpInduction
+import BlackLens.RingTimeJumpNative
 import BlackLens.RingRetainedTimePole
 import BlackLens.RingPenultimateHorizon
 import BlackLens.RingOneSidedHorizon
