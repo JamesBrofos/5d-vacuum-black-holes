@@ -235,6 +235,10 @@ import BlackLens.SphereClassification
 import BlackLens.RingRealFrameWitness
 import BlackLens.OneAxisRing
 import BlackLens.RingAdmissibleData
+import BlackLens.RingExteriorGram
+import BlackLens.RingExteriorRayleigh
+import BlackLens.RingExteriorNative
+import BlackLens.RingExteriorTerminal
 import BlackLens.RingOneSidedBridge
 import BlackLens.PrimitiveRingChainWitness
 import BlackLens.TwoSpinRingWitness
