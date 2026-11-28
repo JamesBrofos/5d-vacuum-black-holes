@@ -1,0 +1,21 @@
+# Sharp terminal pressure on static unimodular five-rod chains
+
+**Exact original-matrix family, independently reviewed.** For every positive integer \(m\), the terminal ratio bound \(q/u\ge(m+\sqrt h)^2\) has sharp infimum at h=1 on signed symmetric data whose two axis junctions are unimodular. There is a sequence with \(h=1\), both angular momenta zero and terminal vector \((m,1)\) such that \(q/u=(m+1)^2+(m+1)/t\) for all positive integers \(t\). The horizon lens index \(mt+1\) and both finite lengths grow along the sequence. The infimum concerns the union of these rod diagrams. The inner conical ratio is t²+t/m, strictly greater than one. [Primitive-vector obstruction](axis-corner-unimodular.md) · [Exact polynomial checks](../scripts/five_rod_primitive_sharpness.py)
+
+In left-to-right order the rods are \(L,H,D,E,R\). Put \(p=mt+1\), \(v_D=(p,t)\), \(u_D=(m,1)\), \(v_E=(m,1)\) and \(u_E=(1,0)\), where \(u_a\) denotes the complementary row in the adapted axis frame. Then \(\det(u_D,v_D)=-1\), \(\det(u_E,v_E)=1\), \(\det(v_D,v_E)=1\) and \(\det(v_E,R)=-1\). The determinant of the two axes incident to \(H\) has magnitude \(p>1\).
+
+Use the mass normalization \(8M/(3\pi)=1\), set \(\lambda_H=1,\ d=\lambda_D=mt,\ e=\lambda_E=t\), and take the angular momenta, horizon angular velocities and all time potentials to vanish. The lower finite endpoint potentials are zero. The upper spatial potentials are \(f_1^D=-m d/p,\ f_1^E=0\). The spatial columns in the collected reverse axis jumps of (143)–(147) are respectively \((-d/p,0)^T,(0,-e)^T\), as follows by multiplying each column by the two rows of its adapted frame. Equations (212) and (214) then give \(f_1^L=td/p,\ f_1^R=-me\). These specify the complete original transfer chain. [Original construction](https://arxiv.org/abs/2008.12761)
+
+Substitution into (106), (119) gives a symmetric spectral matrix at every spectral parameter and zero lower gauges. The eight doubled physical residues in increasing endpoint order are
+\[
+ \left(-\frac{d+1}{d+e+1},\ -1,\ 1,\
+ \frac{p^2(d+e)}d,\ -\frac{ep}{d},\ \frac{d+1}{pe},\
+ -\frac{d+e+1}{e},\ \frac e{d+e}\right).
+\]
+Thus all endpoint inequalities are strict. Both ordinary products are \(1+1/d\) and \(1+1/(d+e)\), as in the general corner formula. The terminal residues give \(q=m+1+1/t,\ u=1/(m+1)\), proving sharpness. The case \(m=1,t=2\) has horizon index three, lengths \(2,2\) and \(q/u=5\). At zero winding the reduced balanced ring has terminal slope zero and \(q/u=1\); it is the control with one surviving finite axis. [Ring control](six-rod-corner-products.md)
+
+The checker tests all independent skew residues, all six lower gauges, the full polynomial spectral symmetry and the full adapted symmetry on every rod. It also verifies (17)–(18) along every open rod. For each adapted matrix with common denominator \(\prod_i(y-Y_i)\), take its bottom-right numerator and multiply by the sign of this denominator and the required diagonal sign. On a finite interval \((A,B)\) substitute \(y=(A+Bx)/(1+x)\) and multiply by \((1+x)^{\deg}\). On the left exterior use \(y=-x\), and on the right exterior use \(y=1+d+e+x\). After cancellation the resulting rational functions have numerator and denominator with strictly positive coefficients in \(m,t,x\). The numerator term counts in rod order are \(9,11,32,25,10\). This proves the open-rod signs for every \(m,t>0\). The nonzero terminal imbalance persists for all these parameters.
+
+An independent inverse-transfer calculation gives shorter open-rod checks. Put \(Z=p+t, T=(y-1)(y-p)(y-Z)\). The physical spectral diagonals on \(L,H,R\) are \((p-y)/[y(y-Z)],1/[y(y-1)],(y-p)/[(y-1)(y-Z)]\), respectively. For the finite axis with vector \((a,b)\), the diagonal is \([a^2(Z-y)^2-b^2y(y-1)]/T\). On D, \(1<y<p\) implies \(p(Z-y)>pt>t\sqrt{y(y-1)}\). On E, \(p<y<Z\) implies \(m(Z-y)<mt<y-1<\sqrt{y(y-1)}\). Both exterior spatial potentials are \(-mt^2/(y-p)\) and vanish at infinity. The time potentials vanish identically.
+
+Lean checks the complete index-three example m=1,t=2 in the original primitive-frame matrices. Its terminal ratio is five, its eight residues have the required signs, and the gauge, spectral and five open-rod conditions hold. [Lean witness](../lean/BlackLens/SameSidePrimitiveWitness.lean)

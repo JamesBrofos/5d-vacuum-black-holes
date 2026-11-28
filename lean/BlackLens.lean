@@ -128,6 +128,7 @@ import BlackLens.SameSidePairMoments
 import BlackLens.SameSidePairPoles
 import BlackLens.SameSidePairTerminalTime
 import BlackLens.SameSideTimeSign
+import BlackLens.SameSidePrimitiveWitness
 
 /-!
 # Black lens study
