@@ -1,21 +1,25 @@
 # Study state
 
-**Updated 16:38 UTC on 28 November 2026.** Completed the first bubble investigation on the local branch bubbles from main at e85e771. [Results and remaining cases](REPORT-2026-11-28-bubbles.md). The notation, signed spectral system, smooth-corner conditions and discovery rule are those of the [general study](REPORT-2026-11-28-general.md). The existing [manuscript](black-lens-summary.pdf) and [geometric trust boundary](notes/trust-boundary.md) are the starting point.
+**Updated 16:52 UTC on 28 November 2026.** Working branch `bubbles`, based on local main at `e85e771`. The sphere write-up was delivered separately. [Study report](REPORT-2026-11-28-bubbles.md) · [Signed rod system](notes/general-conjecture.md) · [Geometric inputs](notes/trust-boundary.md)
 
-| Assignment | Scope |
+| Assignment | Completed in this step |
 | --- | --- |
-| Five-rod same-side equations | Windings zero and one, both spins, separate and simultaneous balance, positive-length extremal approach. |
-| General obstruction | Examine equality and strictness of the exterior principal Gram estimates on arbitrary rod lists. |
-| Independent numerical search | Seek simultaneous balance away from degeneracy with positive finite lengths on both five-rod layouts. Stop immediately on a new signed all-balanced candidate and verify using intervals and complete open-rod checks. |
-| Director | Investigate the remaining split ring, coordinate independent proof review and assemble the results. |
+| Sphere | Reviewed strictness, equality and controls. Identified the physical comparison data and separated rotating and static uniqueness. |
+| Five-rod ring | Closed the remaining unequal-length split case with arbitrary spins, at every positive horizon length. |
+| General ring | Derived exterior-corner restrictions for arbitrary split lists, the horizon-length exclusion for every placement with two or more axes, and the remote angular residue identity. |
+| Numerical search | Continued unequal two-spin split rings down to \(h=1/256000\), monitoring both absolute and relative balance. Two saved controls have interval enclosures. |
+| Director | Independent proof reviews complete. Full Lean build passed in 3,627 jobs. |
 
-The ordinary four-rod balanced ring is the index-zero control. The three-rod Myers–Perry family is the index-one control. A finite rod incident to the horizon can lift to a disc; an axis between ordinary corners can lift to a closed two-sphere. Vanishing of a single corner mismatch can coexist with another nonzero mismatch. The target for a regular spacetime is balance at every ordinary corner.
+## Results
 
+A spherical horizon has only the two exterior axes, and its exterior in the published uniqueness class is Myers–Perry. The conditional Lean corollary matches the physical horizon interval and both signed momenta. Its axiom report contains only `propext`, `Classical.choice` and `Quot.sound`. [Sphere classification](notes/sphere-classification.md) · [Lean statement](lean/BlackLens/SphereClassification.lean)
 
-## Findings and open case
+All five-rod rings fail simultaneous balance. For a split diagram the two nonzero outer slopes give incompatible bounds for the product of the balanced residues. The four-rod balanced ring at \(h=3/7\) remains the control. [Five-rod split proof](notes/split-ring-closure.md) · [Same-side estimate](notes/bubble-five-rod.md)
 
-The [sphere classification](notes/sphere-classification.md) matches the physical horizon length and both momenta to Myers–Perry. Hollands–Yazadjiev Theorem 5 supplies rotating exterior uniqueness, and static vacuum uniqueness supplies Tangherlini. The new conditional Lean corollary is [here](lean/BlackLens/SphereClassification.lean). The general proof is complete for spherical rod diagrams. In a diagram with a smooth exterior corner the omitted angular column forces a strict exterior determinant bound. Full balance implies index zero, and a spherical section with the published inputs has no finite axes. The full Lean build passed, and each new result uses only the standard three axioms. [Native proof](lean/BlackLens/BubbleExteriorRigidity.lean) · [Geometric corollary](lean/BlackLens/BubbleRodDiagram.lean)
+For an arbitrary ring with two or more finite axes, full balance requires \(h<1-\sqrt3/2\). For a split chain the exterior residues differ by more than one. The smaller residue must occur on the side with zero outer slope and total finite length exceeding the other side's total by more than \(h\). For a one-sided chain terminal balance forces zero slope and full balance requires \(h<1/16\) and a length-dependent spin bound. These are reviewed hand proofs with exact checks. [Outer corners](notes/split-ring-outer-corners.md) · [All placements, spin and angular bounds](notes/ring-horizon-residues.md)
 
-All five-rod same-side rings fail outer balance. On an outer near-balance sequence, \(h,d,e,|j_2|=O(b^2)\). At winding one both individual corners can balance, on different two-spin families. In the split ring, joint balance requires \(h<9-4\sqrt5\) and asymmetric lengths obeying a strict inequality. Five- and seven-rod two-spin searches triggered no candidate in 1,216 starts, including samples in the surviving split-ring length region. [Five rods and extremality](notes/bubble-five-rod.md) · [Split ring](notes/bubble-split-ring.md) · [Numerical survey](notes/bubble-search.md)
+The 61,922-evaluation near-extremal survey produced no discovery. Of 1,248 continuation stages, 508 were signed, length-eligible and passed the open-rod tests. Interval controls certify isolated six-gauge roots, nonzero corner gaps and all open-rod signs, with the full symmetry residual enclosed below \(10^{-40}\). [Search and limitations](notes/split-ring-near-extremal.md)
 
-The remaining target is a ring with additional cycles. For the split five-rod case, the horizon neighbors coincide up to sign, so the horizon angular determinant has rank-one endpoint directions. The unresolved regime has unequal finite lengths and two nonzero momenta. The general terminal constraints for longer one-sided rings still allow a chain that returns to the left exterior's shrinking circle with \(h<1/16\). The extremal endpoint itself is outside this spectral system.
+## Open case
+
+Three or more finite axes at small positive \(h\). For the surviving split ordering the outer scalar constraints admit a rational point. The interior corners and transported residues must still be imposed. One-sided chains returning to the opposite exterior generator also remain open. The exactly extremal horizon lies outside the positive-length system.

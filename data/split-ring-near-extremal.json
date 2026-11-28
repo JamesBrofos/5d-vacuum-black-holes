@@ -1,0 +1,1615 @@
+{
+  "nfev": 80,
+  "monitored": 61922,
+  "horizons": {
+    "0.015": {
+      "attempts": 96,
+      "eligible_lengths": 16,
+      "signed_equations": 63,
+      "open": 63,
+      "eligible_open": 8
+    },
+    "0.008": {
+      "attempts": 96,
+      "eligible_lengths": 48,
+      "signed_equations": 64,
+      "open": 64,
+      "eligible_open": 29
+    },
+    "0.004": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 66,
+      "open": 66,
+      "eligible_open": 66
+    },
+    "0.002": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 64,
+      "open": 64,
+      "eligible_open": 64
+    },
+    "0.001": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 60,
+      "open": 60,
+      "eligible_open": 60
+    },
+    "0.0005": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 53,
+      "open": 53,
+      "eligible_open": 53
+    },
+    "0.00025": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 52,
+      "open": 52,
+      "eligible_open": 52
+    },
+    "0.000125": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 48,
+      "open": 48,
+      "eligible_open": 48
+    },
+    "6.25e-05": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 39,
+      "open": 39,
+      "eligible_open": 39
+    },
+    "3.125e-05": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 31,
+      "open": 31,
+      "eligible_open": 31
+    },
+    "1.5625e-05": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 27,
+      "open": 27,
+      "eligible_open": 27
+    },
+    "7.8125e-06": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 19,
+      "open": 19,
+      "eligible_open": 19
+    },
+    "3.90625e-06": {
+      "attempts": 96,
+      "eligible_lengths": 96,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 12
+    }
+  },
+  "tracks": {
+    "fixed moderately unequal, left shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 13,
+      "open": 13,
+      "eligible_open": 11
+    },
+    "fixed moderately unequal, left shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 13,
+      "open": 13,
+      "eligible_open": 11
+    },
+    "fixed moderately unequal, left shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 10
+    },
+    "fixed moderately unequal, left shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 10
+    },
+    "fixed moderately unequal, left shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 9,
+      "open": 9,
+      "eligible_open": 7
+    },
+    "fixed moderately unequal, left shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 8
+    },
+    "fixed moderately unequal, left shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "fixed moderately unequal, left shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "fixed moderately unequal, right shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 13,
+      "open": 13,
+      "eligible_open": 11
+    },
+    "fixed moderately unequal, right shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 11
+    },
+    "fixed moderately unequal, right shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 10
+    },
+    "fixed moderately unequal, right shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 13,
+      "open": 13,
+      "eligible_open": 11
+    },
+    "fixed moderately unequal, right shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "fixed moderately unequal, right shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 8
+    },
+    "fixed moderately unequal, right shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 10
+    },
+    "fixed moderately unequal, right shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "fixed widely unequal, left shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 13,
+      "open": 13,
+      "eligible_open": 13
+    },
+    "fixed widely unequal, left shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 13,
+      "open": 13,
+      "eligible_open": 13
+    },
+    "fixed widely unequal, left shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "fixed widely unequal, left shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 11,
+      "open": 11,
+      "eligible_open": 11
+    },
+    "fixed widely unequal, left shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "fixed widely unequal, left shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "fixed widely unequal, left shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "fixed widely unequal, left shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 11,
+      "open": 11,
+      "eligible_open": 11
+    },
+    "fixed widely unequal, right shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 10
+    },
+    "fixed widely unequal, right shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 13,
+      "open": 13,
+      "eligible_open": 13
+    },
+    "fixed widely unequal, right shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 10
+    },
+    "fixed widely unequal, right shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 12
+    },
+    "fixed widely unequal, right shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "fixed widely unequal, right shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 9,
+      "open": 9,
+      "eligible_open": 9
+    },
+    "fixed widely unequal, right shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 13,
+      "open": 13,
+      "eligible_open": 13
+    },
+    "fixed widely unequal, right shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 13,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "one shrinking, left shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 7,
+      "open": 7,
+      "eligible_open": 6
+    },
+    "one shrinking, left shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 7,
+      "open": 7,
+      "eligible_open": 6
+    },
+    "one shrinking, left shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 9,
+      "open": 9,
+      "eligible_open": 8
+    },
+    "one shrinking, left shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 8,
+      "open": 8,
+      "eligible_open": 7
+    },
+    "one shrinking, left shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 9
+    },
+    "one shrinking, left shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "one shrinking, left shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "one shrinking, left shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "one shrinking, right shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 9,
+      "open": 9,
+      "eligible_open": 8
+    },
+    "one shrinking, right shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 7,
+      "open": 7,
+      "eligible_open": 7
+    },
+    "one shrinking, right shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 11
+    },
+    "one shrinking, right shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 11,
+      "open": 11,
+      "eligible_open": 10
+    },
+    "one shrinking, right shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "one shrinking, right shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 8,
+      "open": 8,
+      "eligible_open": 7
+    },
+    "one shrinking, right shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 5,
+      "open": 5,
+      "eligible_open": 4
+    },
+    "one shrinking, right shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "both shrinking, left shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 5,
+      "open": 5,
+      "eligible_open": 3
+    },
+    "both shrinking, left shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 8,
+      "open": 8,
+      "eligible_open": 6
+    },
+    "both shrinking, left shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 8,
+      "open": 8,
+      "eligible_open": 6
+    },
+    "both shrinking, left shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 6,
+      "open": 6,
+      "eligible_open": 4
+    },
+    "both shrinking, left shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "both shrinking, left shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 7,
+      "open": 7,
+      "eligible_open": 5
+    },
+    "both shrinking, left shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "both shrinking, left shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "both shrinking, right shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 5,
+      "open": 5,
+      "eligible_open": 3
+    },
+    "both shrinking, right shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 4,
+      "open": 4,
+      "eligible_open": 2
+    },
+    "both shrinking, right shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 2,
+      "open": 2,
+      "eligible_open": 0
+    },
+    "both shrinking, right shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 8,
+      "open": 8,
+      "eligible_open": 6
+    },
+    "both shrinking, right shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 2,
+      "open": 2,
+      "eligible_open": 2
+    },
+    "both shrinking, right shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 8,
+      "open": 8,
+      "eligible_open": 6
+    },
+    "both shrinking, right shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 5,
+      "open": 5,
+      "eligible_open": 3
+    },
+    "both shrinking, right shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "short rod proportional to h, left shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 7,
+      "open": 7,
+      "eligible_open": 6
+    },
+    "short rod proportional to h, left shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 11
+    },
+    "short rod proportional to h, left shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 11,
+      "open": 11,
+      "eligible_open": 10
+    },
+    "short rod proportional to h, left shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 12,
+      "open": 12,
+      "eligible_open": 11
+    },
+    "short rod proportional to h, left shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 9
+    },
+    "short rod proportional to h, left shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "short rod proportional to h, left shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "short rod proportional to h, left shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "short rod proportional to h, right shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 9,
+      "open": 9,
+      "eligible_open": 8
+    },
+    "short rod proportional to h, right shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 10
+    },
+    "short rod proportional to h, right shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 2,
+      "open": 2,
+      "eligible_open": 1
+    },
+    "short rod proportional to h, right shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 11,
+      "open": 11,
+      "eligible_open": 10
+    },
+    "short rod proportional to h, right shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 9,
+      "open": 9,
+      "eligible_open": 8
+    },
+    "short rod proportional to h, right shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 8,
+      "open": 8,
+      "eligible_open": 7
+    },
+    "short rod proportional to h, right shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 4,
+      "open": 4,
+      "eligible_open": 3
+    },
+    "short rod proportional to h, right shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 12,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "nearly equal, left shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 6,
+      "open": 6,
+      "eligible_open": 4
+    },
+    "nearly equal, left shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 4,
+      "open": 4,
+      "eligible_open": 2
+    },
+    "nearly equal, left shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 5,
+      "open": 5,
+      "eligible_open": 3
+    },
+    "nearly equal, left shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 3,
+      "open": 3,
+      "eligible_open": 1
+    },
+    "nearly equal, left shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 8,
+      "open": 8,
+      "eligible_open": 6
+    },
+    "nearly equal, left shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 8
+    },
+    "nearly equal, left shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "nearly equal, left shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    },
+    "nearly equal, right shorter, j2/j1=-1.02": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 3,
+      "open": 3,
+      "eligible_open": 1
+    },
+    "nearly equal, right shorter, j2/j1=-0.91": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 4,
+      "open": 4,
+      "eligible_open": 4
+    },
+    "nearly equal, right shorter, j2/j1=-0.72": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 5,
+      "open": 5,
+      "eligible_open": 3
+    },
+    "nearly equal, right shorter, j2/j1=-1.22": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 4,
+      "open": 4,
+      "eligible_open": 2
+    },
+    "nearly equal, right shorter, j2/j1=0.48": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 8
+    },
+    "nearly equal, right shorter, j2/j1=1.15": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 10,
+      "open": 10,
+      "eligible_open": 8
+    },
+    "nearly equal, right shorter, j2/j1=opposite gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 4,
+      "open": 4,
+      "eligible_open": 2
+    },
+    "nearly equal, right shorter, j2/j1=equal gaps": {
+      "attempts": 13,
+      "eligible_lengths": 11,
+      "signed_equations": 0,
+      "open": 0,
+      "eligible_open": 0
+    }
+  },
+  "closest": {
+    "all": {
+      "family": "nearly equal",
+      "shorter": "left",
+      "track": -1.02,
+      "target_h": 0.0005,
+      "label": "fixed spin ratio",
+      "skew": 3.439026841078885e-12,
+      "gauge": 2.5579538487363607e-13,
+      "gaps": [
+        -0.10759613360902659,
+        0.28603569914831606
+      ],
+      "signed": true,
+      "maxgap": 0.28603569914831606,
+      "parameters": [
+        0.084,
+        0.126485291572496,
+        0.5017486706798097,
+        -0.5117836440934058,
+        0.1824814534429351,
+        -1.7740703201245314,
+        -0.2784973240572702,
+        0.09212395565314913,
+        -0.4972557212742648,
+        0.19723722882914252
+      ],
+      "h": 0.0004999999999999449,
+      "regular_skew": 1.7763568394002505e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=0.004": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.004,
+      "label": "fixed spin ratio",
+      "skew": 7.904787935331115e-14,
+      "gauge": 3.1530333899354446e-14,
+      "gaps": [
+        -0.31914200281958116,
+        0.04007514432597411
+      ],
+      "signed": true,
+      "maxgap": 0.31914200281958116,
+      "parameters": [
+        0.145,
+        0.065,
+        0.5018130041827367,
+        -0.5118492642663914,
+        0.6189370872088376,
+        -1.339084313914145,
+        -0.19188261912272028,
+        0.016573159072546445,
+        -0.20344789227692706,
+        0.07587657639397945
+      ],
+      "h": 0.0040000000000000036,
+      "regular_skew": 3.6637359812630166e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "fixed moderately unequal, left shorter": {
+      "family": "fixed moderately unequal",
+      "shorter": "left",
+      "track": -1.02,
+      "target_h": 0.00025,
+      "label": "fixed spin ratio",
+      "skew": 2.0392576516314875e-12,
+      "gauge": 9.521272659185342e-13,
+      "gaps": [
+        -0.002071980721952789,
+        0.3343188897171622
+      ],
+      "signed": true,
+      "maxgap": 0.3343188897171622,
+      "parameters": [
+        0.065,
+        0.145,
+        0.5014451527268653,
+        -0.5114740557814026,
+        0.15696880399669033,
+        -1.800753613395723,
+        -0.24892913361780655,
+        0.08746808511338004,
+        -0.5359265647284998,
+        0.20785841962225335
+      ],
+      "h": 0.00024999999999997247,
+      "regular_skew": 9.731104810839497e-14,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=0.002": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.002,
+      "label": "fixed spin ratio",
+      "skew": 1.1901590823981678e-13,
+      "gauge": 7.638334409421077e-14,
+      "gaps": [
+        -0.31754744018038705,
+        0.030856193373398025
+      ],
+      "signed": true,
+      "maxgap": 0.31754744018038705,
+      "parameters": [
+        0.145,
+        0.065,
+        0.5017553895798521,
+        -0.5117904973714491,
+        0.4797123677845374,
+        -1.4797104242956645,
+        -0.27058266879742404,
+        0.05658975901580337,
+        -0.2648046918150945,
+        0.10683581045457781
+      ],
+      "h": 0.0020000000000000018,
+      "regular_skew": 6.8833827526759706e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=0.001": {
+      "family": "nearly equal",
+      "shorter": "left",
+      "track": -1.02,
+      "target_h": 0.001,
+      "label": "fixed spin ratio",
+      "skew": 3.872457909892546e-13,
+      "gauge": 2.4868995751603507e-14,
+      "gaps": [
+        -0.0856160371140819,
+        0.3111415975679029
+      ],
+      "signed": true,
+      "maxgap": 0.3111415975679029,
+      "parameters": [
+        0.084,
+        0.14408327554319922,
+        0.5026622493731626,
+        -0.5127154943606259,
+        0.1628176207100076,
+        -1.7888238967305812,
+        -0.2645610646286513,
+        0.08454735050189986,
+        -0.5206826659518256,
+        0.20228757072602435
+      ],
+      "h": 0.0010000000000000009,
+      "regular_skew": 2.4424906541753444e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=0.0005": {
+      "family": "nearly equal",
+      "shorter": "left",
+      "track": -1.02,
+      "target_h": 0.0005,
+      "label": "fixed spin ratio",
+      "skew": 3.439026841078885e-12,
+      "gauge": 2.5579538487363607e-13,
+      "gaps": [
+        -0.10759613360902659,
+        0.28603569914831606
+      ],
+      "signed": true,
+      "maxgap": 0.28603569914831606,
+      "parameters": [
+        0.084,
+        0.126485291572496,
+        0.5017486706798097,
+        -0.5117836440934058,
+        0.1824814534429351,
+        -1.7740703201245314,
+        -0.2784973240572702,
+        0.09212395565314913,
+        -0.4972557212742648,
+        0.19723722882914252
+      ],
+      "h": 0.0004999999999999449,
+      "regular_skew": 1.7763568394002505e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=0.00025": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.00025,
+      "label": "fixed spin ratio",
+      "skew": 3.367972567502875e-12,
+      "gauge": 6.394884621840902e-13,
+      "gaps": [
+        -0.3170562671227853,
+        0.02575192266027101
+      ],
+      "signed": true,
+      "maxgap": 0.3170562671227853,
+      "parameters": [
+        0.145,
+        0.065,
+        0.501675824747778,
+        -0.5117093412427336,
+        0.32957949308434076,
+        -1.6306286962839522,
+        -0.34954002646791477,
+        0.09669384921101244,
+        -0.33644759140097297,
+        0.14301325036413576
+      ],
+      "h": 0.00024999999999997247,
+      "regular_skew": 8.326672684688674e-16,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=0.000125": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.000125,
+      "label": "fixed spin ratio",
+      "skew": 8.895995051716454e-12,
+      "gauge": 2.2737367544323206e-12,
+      "gaps": [
+        -0.31705408701566656,
+        0.025503485459488277
+      ],
+      "signed": true,
+      "maxgap": 0.31705408701566656,
+      "parameters": [
+        0.145,
+        0.065,
+        0.5016690814242479,
+        -0.5117024630527329,
+        0.31780772747930164,
+        -1.6424401873541898,
+        -0.35551507431293516,
+        0.09972707073659921,
+        -0.34226766763759314,
+        0.1459528860484574
+      ],
+      "h": 0.00012499999999993072,
+      "regular_skew": 2.581268532253489e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=6.25e-05": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 6.25e-05,
+      "label": "fixed spin ratio",
+      "skew": 1.9610979506978765e-11,
+      "gauge": 9.094947017729282e-13,
+      "gaps": [
+        -0.31705466210501065,
+        0.025385282200056924
+      ],
+      "signed": true,
+      "maxgap": 0.31705466210501065,
+      "parameters": [
+        0.145,
+        0.065,
+        0.5016656564904989,
+        -0.5116989696203089,
+        0.31186875158035243,
+        -1.648398195183884,
+        -0.35851909098221507,
+        0.10125196991736904,
+        -0.34521379306585115,
+        0.1474409553492923
+      ],
+      "h": 6.249999999996536e-05,
+      "regular_skew": 2.220446049250313e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=3.125e-05": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 3.125e-05,
+      "label": "fixed spin ratio",
+      "skew": 3.291233952040784e-11,
+      "gauge": 1.8189894035458565e-12,
+      "gaps": [
+        -0.3170553666366838,
+        0.02532768937978895
+      ],
+      "signed": true,
+      "maxgap": 0.3170553666366838,
+      "parameters": [
+        0.145,
+        0.065,
+        0.5016639307004753,
+        -0.5116972093144848,
+        0.3088859737672185,
+        -1.6513902809705494,
+        -0.36002522243349155,
+        0.10201649137430818,
+        -0.34669589404129747,
+        0.14818956095276317
+      ],
+      "h": 3.1250000000149214e-05,
+      "regular_skew": 7.521760991835436e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=1.5625e-05": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 1.5625e-05,
+      "label": "fixed spin ratio",
+      "skew": 4.786215868080035e-11,
+      "gauge": 7.275957614183426e-12,
+      "gaps": [
+        -0.3170558232392495,
+        0.02529927077932587
+      ],
+      "signed": true,
+      "maxgap": 0.3170558232392495,
+      "parameters": [
+        0.145,
+        0.065,
+        0.5016630644740713,
+        -0.5116963257635527,
+        0.3073912603680511,
+        -1.652889596322874,
+        -0.3607793190530677,
+        0.10239927010236517,
+        -0.34743920597975597,
+        0.1485650074176655
+      ],
+      "h": 1.5624999999852562e-05,
+      "regular_skew": 1.3072876114961218e-14,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=7.8125e-06": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 7.8125e-06,
+      "label": "fixed spin ratio",
+      "skew": 1.2732925824820995e-10,
+      "gauge": 4.3655745685100555e-11,
+      "gaps": [
+        -0.31705607763610655,
+        0.0252851560065129
+      ],
+      "signed": true,
+      "maxgap": 0.31705607763610655,
+      "parameters": [
+        0.145,
+        0.065,
+        0.5016626305279481,
+        -0.5116958831385071,
+        0.30664307229502463,
+        -1.65364007235967,
+        -0.361156625108352,
+        0.10259078897429857,
+        -0.3478114275367471,
+        0.14875301667611446
+      ],
+      "h": 7.812500000037303e-06,
+      "regular_skew": 3.569367024169878e-14,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=3.90625e-06": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 3.90625e-06,
+      "label": "fixed spin ratio",
+      "skew": 1.0732037480920553e-10,
+      "gauge": 1.4551915228366852e-10,
+      "gaps": [
+        -0.3170562113559785,
+        0.025278122245280803
+      ],
+      "signed": true,
+      "maxgap": 0.3170562113559785,
+      "parameters": [
+        0.145,
+        0.065,
+        0.5016624133472041,
+        -0.5116956616141481,
+        0.3062687705748508,
+        -1.6540155148095512,
+        -0.36134534263464296,
+        0.1026865808170566,
+        -0.3479976794941012,
+        0.14884709270007537
+      ],
+      "h": 3.906250000018652e-06,
+      "regular_skew": 3.523598079979706e-12,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "fixed moderately unequal, right shorter": {
+      "family": "fixed moderately unequal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.000125,
+      "label": "fixed spin ratio",
+      "skew": 8.895995051716454e-12,
+      "gauge": 2.2737367544323206e-12,
+      "gaps": [
+        -0.31705408701566656,
+        0.025503485459488277
+      ],
+      "signed": true,
+      "maxgap": 0.31705408701566656,
+      "parameters": [
+        0.145,
+        0.065,
+        0.5016690814242479,
+        -0.5117024630527329,
+        0.31780772747930164,
+        -1.6424401873541898,
+        -0.35551507431293516,
+        0.09972707073659921,
+        -0.34226766763759314,
+        0.1459528860484574
+      ],
+      "h": 0.00012499999999993072,
+      "regular_skew": 2.581268532253489e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=0.015": {
+      "family": "fixed widely unequal",
+      "shorter": "left",
+      "track": -0.91,
+      "target_h": 0.015,
+      "label": "fixed spin ratio",
+      "skew": 5.329070518200751e-15,
+      "gauge": 1.4210854715202004e-14,
+      "gaps": [
+        -0.037980333591824476,
+        0.43778868359261786
+      ],
+      "signed": true,
+      "maxgap": 0.43778868359261786,
+      "parameters": [
+        0.0149,
+        0.235,
+        0.5314127897426754,
+        -0.4835856386658346,
+        0.9378675733016313,
+        -1.0062440601112206,
+        0.01995291436677771,
+        -0.018659175648201597,
+        0.040128673026013285,
+        -0.12756550489588203
+      ],
+      "h": 0.015000000000000013,
+      "regular_skew": 8.604228440844963e-16,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "fixed widely unequal, left shorter": {
+      "family": "fixed widely unequal",
+      "shorter": "left",
+      "track": -0.91,
+      "target_h": 0.001,
+      "label": "fixed spin ratio",
+      "skew": 2.7000623958883807e-13,
+      "gauge": 3.446132268436486e-13,
+      "gaps": [
+        0.2482235356330376,
+        0.4336917915191622
+      ],
+      "signed": true,
+      "maxgap": 0.4336917915191622,
+      "parameters": [
+        0.0149,
+        0.235,
+        0.5311882392129638,
+        -0.48338129768379706,
+        1.0923372403253617,
+        -0.8663208665527566,
+        0.05396939595796044,
+        -0.03549287281723259,
+        0.15633766605406635,
+        -0.18738487983913357
+      ],
+      "h": 0.0009999999999998899,
+      "regular_skew": 3.8941072588727366e-14,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "h=0.008": {
+      "family": "one shrinking",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.008,
+      "label": "fixed spin ratio",
+      "skew": 9.992007221626409e-15,
+      "gauge": 8.881784197001252e-15,
+      "gaps": [
+        -0.39110837199065784,
+        -0.17877557870944957
+      ],
+      "signed": true,
+      "maxgap": 0.39110837199065784,
+      "parameters": [
+        0.17,
+        0.027751276246928414,
+        0.5005707099260337,
+        -0.5105821241245544,
+        0.9775735815632709,
+        -0.9844749248395493,
+        -0.02323459766353049,
+        -0.08063398848635672,
+        -0.04345194934973368,
+        0.010477046091053575
+      ],
+      "h": 0.008000000000000007,
+      "regular_skew": 1.7763568394002505e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "fixed widely unequal, right shorter": {
+      "family": "fixed widely unequal",
+      "shorter": "right",
+      "track": -1.22,
+      "target_h": 7.8125e-06,
+      "label": "fixed spin ratio",
+      "skew": 2.7284841053187847e-11,
+      "gauge": 4.249159246683121e-09,
+      "gaps": [
+        -0.43518007294072175,
+        0.06064020868825816
+      ],
+      "signed": true,
+      "maxgap": 0.43518007294072175,
+      "parameters": [
+        0.235,
+        0.0149,
+        0.4569609093932212,
+        -0.5574923094597298,
+        0.8979359109640537,
+        -1.0577196618559455,
+        -0.13285120593792704,
+        -0.059602077636622286,
+        -0.04492965088678447,
+        0.015772961140142056
+      ],
+      "h": 7.812499999926281e-06,
+      "regular_skew": 1.1352030426792226e-14,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "one shrinking, left shorter": {
+      "family": "one shrinking",
+      "shorter": "left",
+      "track": -0.91,
+      "target_h": 0.008,
+      "label": "fixed spin ratio",
+      "skew": 2.886579864025407e-14,
+      "gauge": 1.7763568394002505e-14,
+      "gaps": [
+        -0.019901736599819194,
+        0.39845095714762246
+      ],
+      "signed": true,
+      "maxgap": 0.39845095714762246,
+      "parameters": [
+        0.027751276246928414,
+        0.17,
+        0.5290774364762316,
+        -0.48146046719337077,
+        1.0652501266361862,
+        -0.8897930837201748,
+        0.05983286832984245,
+        -0.04580516034914599,
+        0.0909819425397865,
+        -0.12397222912538629
+      ],
+      "h": 0.008000000000000007,
+      "regular_skew": 9.992007221626409e-16,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "one shrinking, right shorter": {
+      "family": "one shrinking",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.008,
+      "label": "fixed spin ratio",
+      "skew": 9.992007221626409e-15,
+      "gauge": 8.881784197001252e-15,
+      "gaps": [
+        -0.39110837199065784,
+        -0.17877557870944957
+      ],
+      "signed": true,
+      "maxgap": 0.39110837199065784,
+      "parameters": [
+        0.17,
+        0.027751276246928414,
+        0.5005707099260337,
+        -0.5105821241245544,
+        0.9775735815632709,
+        -0.9844749248395493,
+        -0.02323459766353049,
+        -0.08063398848635672,
+        -0.04345194934973368,
+        0.010477046091053575
+      ],
+      "h": 0.008000000000000007,
+      "regular_skew": 1.7763568394002505e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "both shrinking, left shorter": {
+      "family": "both shrinking",
+      "shorter": "left",
+      "track": -0.72,
+      "target_h": 0.000125,
+      "label": "fixed spin ratio",
+      "skew": 1.5916157281026244e-12,
+      "gauge": 1.4938450476620346e-10,
+      "gaps": [
+        -0.3196282024810336,
+        0.3471453699593674
+      ],
+      "signed": true,
+      "maxgap": 0.3471453699593674,
+      "parameters": [
+        0.003286335345030996,
+        0.04380994326167313,
+        0.581847612621438,
+        -0.41893028108743535,
+        1.0086309839511383,
+        -0.9858572860857947,
+        0.008107329919600559,
+        -0.005717730048379388,
+        0.02385069181305942,
+        -0.03330864343883395
+      ],
+      "h": 0.00012500000000004174,
+      "regular_skew": 8.637535131583718e-14,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "both shrinking, right shorter": {
+      "family": "both shrinking",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.002,
+      "label": "fixed spin ratio",
+      "skew": 5.1514348342607263e-14,
+      "gauge": 5.684341886080802e-14,
+      "gaps": [
+        -0.34797060217314657,
+        -0.3426403340045474
+      ],
+      "signed": true,
+      "maxgap": 0.34797060217314657,
+      "parameters": [
+        0.08761988652334626,
+        0.013145341380123984,
+        0.4967375103204234,
+        -0.5066722605268319,
+        0.916172009869431,
+        -1.0715072426260248,
+        -0.07412270606419835,
+        -0.008790998020288932,
+        -0.03889812212008908,
+        0.013529940265517506
+      ],
+      "h": 0.0019999999999998908,
+      "regular_skew": 3.497202527569243e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "short rod proportional to h, left shorter": {
+      "family": "short rod proportional to h",
+      "shorter": "left",
+      "track": -0.91,
+      "target_h": 0.008,
+      "label": "fixed spin ratio",
+      "skew": 8.881784197001252e-15,
+      "gauge": 1.0658141036401503e-14,
+      "gaps": [
+        -0.04656121881799925,
+        0.4031015275586117
+      ],
+      "signed": true,
+      "maxgap": 0.4031015275586117,
+      "parameters": [
+        0.0352,
+        0.19,
+        0.5304161224934756,
+        -0.4826786714690628,
+        1.1006606461342088,
+        -0.8456803087113258,
+        0.08002630461588171,
+        -0.06052535402034903,
+        0.1149420005934926,
+        -0.14458433608900656
+      ],
+      "h": 0.008000000000000007,
+      "regular_skew": 2.886579864025407e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "short rod proportional to h, right shorter": {
+      "family": "short rod proportional to h",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.008,
+      "label": "fixed spin ratio",
+      "skew": 1.7541523789077473e-14,
+      "gauge": 1.4210854715202004e-14,
+      "gaps": [
+        -0.3939889902575947,
+        -0.15064170123398243
+      ],
+      "signed": true,
+      "maxgap": 0.3939889902575947,
+      "parameters": [
+        0.19,
+        0.0352,
+        0.5020099722795384,
+        -0.5120501717251291,
+        0.9295950169903702,
+        -1.0259424960635868,
+        -0.054927318281421146,
+        -0.07627287294770409,
+        -0.06105596030475886,
+        0.016625731404801995
+      ],
+      "h": 0.008000000000000007,
+      "regular_skew": 4.996003610813204e-16,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "nearly equal, left shorter": {
+      "family": "nearly equal",
+      "shorter": "left",
+      "track": -1.02,
+      "target_h": 0.0005,
+      "label": "fixed spin ratio",
+      "skew": 3.439026841078885e-12,
+      "gauge": 2.5579538487363607e-13,
+      "gaps": [
+        -0.10759613360902659,
+        0.28603569914831606
+      ],
+      "signed": true,
+      "maxgap": 0.28603569914831606,
+      "parameters": [
+        0.084,
+        0.126485291572496,
+        0.5017486706798097,
+        -0.5117836440934058,
+        0.1824814534429351,
+        -1.7740703201245314,
+        -0.2784973240572702,
+        0.09212395565314913,
+        -0.4972557212742648,
+        0.19723722882914252
+      ],
+      "h": 0.0004999999999999449,
+      "regular_skew": 1.7763568394002505e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    },
+    "nearly equal, right shorter": {
+      "family": "nearly equal",
+      "shorter": "right",
+      "track": -1.02,
+      "target_h": 0.004,
+      "label": "fixed spin ratio",
+      "skew": 9.85878045867139e-14,
+      "gauge": 4.263256414560601e-14,
+      "gaps": [
+        -0.3567668914359227,
+        0.054068096740358736
+      ],
+      "signed": true,
+      "maxgap": 0.3567668914359227,
+      "parameters": [
+        0.20416655108639842,
+        0.084,
+        0.5063339509120691,
+        -0.5164606299303105,
+        0.44041927858738794,
+        -1.4967273821420053,
+        -0.2974805072714077,
+        0.03642134337446095,
+        -0.28145324723741255,
+        0.11037981973798336
+      ],
+      "h": 0.0040000000000000036,
+      "regular_skew": 2.1094237467877974e-15,
+      "all_equations": true,
+      "signed_equations": true,
+      "open_rods": true
+    }
+  },
+  "rational_check": {
+    "all": [
+      -0.1075961336090248,
+      0.2860356991483165
+    ],
+    "h=3.90625e-06": [
+      -0.3170562113559793,
+      0.025278122245280654
+    ]
+  }
+}
