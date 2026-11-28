@@ -13,16 +13,16 @@ private def orderPoly (d : GeneralTransfer.Data) (p q : ℕ) : ℝ[X] :=
 private theorem order_eval (d : GeneralTransfer.Data) (h : Signed d) (p q : ℕ) {y : ℝ} (off : y∉d.nodes) :
     fraction d.nodes (orderPoly d p q) y=cross d p q y 2 2:=by
   by_cases le : p≤q
-  · rw [orderPoly,if_pos le];exact outside_mixed d h _ _ _ _ _ _ _ (full_path d le) off
-  · rw [orderPoly,if_neg le]
+  · rw [orderPoly,ite_eq_left le];exact outside_mixed d h _ _ _ _ _ _ _ (full_path d le) off
+  · rw [orderPoly,ite_eq_right le]
     have mirror:=congrFun (congrFun (cross_symmetry d h off q p) 2) 2
     exact (outside_mixed d h _ _ _ _ _ _ _ (full_path d (le_of_not_ge le)) off).trans mirror
 
 private theorem order_residue (d : GeneralTransfer.Data) (h : Signed d) (p q i : ℕ) (hi : i<d.corners.length) :
     nodeResidue d.nodes (fun y=>(orderPoly d p q).eval y) (nodeAt d i).atY=HorizonRow.pair d p q i:=by
   by_cases le : p≤q
-  · rw [orderPoly,if_pos le];exact entry_source d h le hi 2 2
-  · rw [orderPoly,if_neg le]
+  · rw [orderPoly,ite_eq_left le];exact entry_source d h le hi 2 2
+  · rw [orderPoly,ite_eq_right le]
     exact (entry_source d h (le_of_not_ge le) hi 2 2).trans (by dsimp [HorizonRow.pair];ring)
 
 def residue (d : GeneralTransfer.Data) (a b : Relation d) (i : ℕ) :=
@@ -43,21 +43,26 @@ private def periodPoly (d : GeneralTransfer.Data) (a b : Relation d) : ℝ[X] :=
 private theorem evaluate_linear (d : GeneralTransfer.Data) (a b : Relation d) (y v : ℝ) :
     (periodPoly d a b).eval y/v=
       a.read (fun p=>b.read (fun q=>(orderPoly d p q).eval y/v)):=by
-  simp only [periodPoly,eval_finsetSum,eval_mul,eval_C,Relation.read,Finset.sum_div,←mul_div_assoc]
+  simp only [periodPoly,eval_finsetSum,eval_mul,eval_C,Relation.read,div_eq_mul_inv,Finset.sum_mul,mul_assoc]
 
 theorem angular_period_moments (d : GeneralTransfer.Data) (h : Signed d) (a b : Relation d) :
     (∑i∈range d.corners.length,residue d a b i)=0 ∧
     (∑i∈range d.corners.length,(nodeAt d i).atY*residue d a b i)=0:=by
   let P:=periodPoly d a b
   have eq (y : ℝ) (off : y∉d.nodes) : fraction d.nodes P y=crossSum d a b y:=by
-    rw [fraction,P,evaluate_linear]
+    dsimp only [fraction,P]
+    rw [evaluate_linear]
     change a.read (fun p=>b.read (fun q=>fraction d.nodes (orderPoly d p q) y))=_
     simp only [crossSum,order_eval d h _ _ off]
-  have decay:=(relation_decay d h a b).congr' ((eventually_outside d.nodes).mono (fun y hy=>by rw [eq y hy]))
+  have decay : Tendsto (fun y=>y^2*fraction d.nodes P y) atTop (𝓝 0):=by
+    apply (relation_decay d h a b).congr'
+    filter_upwards [eventually_outside d.nodes] with y hy
+    rw [eq y hy]
   obtain ⟨zero,first⟩:=second_moment_of_decay d.nodes P 0 decay
   have read (i : ℕ) (hi : i∈range d.corners.length) :
       nodeResidue d.nodes (fun y=>P.eval y) (nodeAt d i).atY=residue d a b i:=by
-    rw [nodeResidue,P,evaluate_linear]
+    dsimp only [nodeResidue,P]
+    rw [evaluate_linear]
     change a.read (fun p=>b.read (fun q=>nodeResidue d.nodes (fun y=>(orderPoly d p q).eval y) _))=_
     simp only [residue,order_residue d h _ _ i (mem_range.mp hi)]
   rw [nodes_sum_to_range d h,sum_congr rfl read] at zero

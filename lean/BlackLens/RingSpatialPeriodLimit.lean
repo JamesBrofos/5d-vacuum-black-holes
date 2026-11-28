@@ -76,15 +76,15 @@ theorem row_limits (d : GeneralTransfer.Data) (h : Signed d) (a : Relation d) :
   choose l r lr using extend
   refine ⟨a.read l,a.read r,?_,?_,?_,?_,?_,?_⟩
   · simpa only [leftRowSum,zero] using relation_limit a (fun p y=>L d p y 0) _ (fun _=>0) zero
-      (fun i=>by simpa only [sub_zero] using (lt i).time)
+      (fun i=>by simpa only [sub_zero, L] using (lt i).time)
   · simpa only [leftRowSum,minus v first] using relation_limit a (fun p y=>L d p y 1) _ (fun p=> -v p) zero
-      (fun i=>by simpa only [sub_zero] using (lt i).first)
+      (fun i=>by simpa only [sub_zero, L, v] using (lt i).first)
   · exact relation_limit a _ _ _ second (fun i=>(lr _ i rfl).1)
   · simpa only [rightRowSum,zero] using relation_limit a (fun p y=>Rr d p y 0) _ (fun _=>0) zero
-      (fun i=>by simpa only [sub_zero] using (rt i).time)
+      (fun i=>by simpa only [sub_zero, Rr] using (rt i).time)
   · exact relation_limit a _ _ _ first (fun i=>(lr _ i rfl).2)
   · simpa only [rightRowSum,minus w second] using relation_limit a (fun p y=>Rr d p y 2) _ (fun p=> -w p) zero
-      (fun i=>by simpa only [sub_zero] using (rt i).second)
+      (fun i=>by simpa only [sub_zero, Rr, w] using (rt i).second)
 
 def crossSum (d : GeneralTransfer.Data) (a b : Relation d) (y : ℝ) :=
   a.read (fun p=>b.read (fun q=>cross d p q y 2 2))
@@ -94,7 +94,7 @@ theorem crossSum_eq (d : GeneralTransfer.Data) (a b : Relation d) (y : ℝ) :
       leftRowSum d a y 1*rightRowSum d b y 1+leftRowSum d a y 2*rightRowSum d b y 2:=by
   have inner (p : ℕ) : b.read (fun q=>cross d p q y 2 2)=
       L d p y 0*rightRowSum d b y 0-L d p y 1*rightRowSum d b y 1+L d p y 2*rightRowSum d b y 2:=by
-    simp only [cross,mixed_row_entry,←L,←Rr,b.read_add,b.read_sub,b.read_scale,rightRowSum]
+    simp only [cross,mixed_row_entry,L,Rr,b.read_add,b.read_sub,b.read_scale,rightRowSum]
   simp only [crossSum,inner,a.read_add,a.read_sub,a.read_scale_right,leftRowSum]
 
 theorem relation_decay (d : GeneralTransfer.Data) (h : Signed d) (a b : Relation d) :

@@ -352,7 +352,10 @@ import BlackLens.RingSplitCappedEndpoint
 import BlackLens.RingSplitCappedEllipse
 import BlackLens.RingSpatialRowFirstCorrection
 import BlackLens.RingSpatialPeriodRows
+import BlackLens.RingSpatialPeriodLimit
+import BlackLens.RingSpatialPeriodMoments
 import BlackLens.RingOppositeListPressures
+import BlackLens.RingSpatialPeriodReturns
 import BlackLens.RingFiveRodClassification
 import BlackLens.RingSixPressureReadings
 import BlackLens.RingSixJumpBound
