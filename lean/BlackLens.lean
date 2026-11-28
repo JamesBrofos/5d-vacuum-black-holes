@@ -141,6 +141,17 @@ import BlackLens.FiveRodOpenRodEndpoints
 import BlackLens.FiveRodOpenRodContinuity
 import BlackLens.FiveRodExtremalMiddle
 import BlackLens.FiveRodExtremalOpenSequences
+import BlackLens.SameSideChainData
+import BlackLens.SameSideChainFactors
+import BlackLens.SameSideChainGram
+import BlackLens.SameSideChainMoments
+import BlackLens.SameSideChainNodes
+import BlackLens.SameSideChainPressure
+import BlackLens.SameSideChainTime
+import BlackLens.SameSideInterpolation
+import BlackLens.SameSideListChain
+import BlackLens.SameSideMatrixPolynomials
+import BlackLens.SameSidePolynomialDegree
 
 /-!
 # Black lens study
