@@ -208,6 +208,10 @@ import BlackLens.GeneralHorizonNativePoles
 import BlackLens.GeneralHorizonNative
 import BlackLens.GeneralSingleHorizon
 import BlackLens.GeneralRegularSymmetry
+import BlackLens.GeneralCornerPressureSource
+import BlackLens.GeneralCornerPressureMeasure
+import BlackLens.GeneralCornerPressure
+import BlackLens.GeneralCornerPressureProduct
 
 /-!
 # Black lens study

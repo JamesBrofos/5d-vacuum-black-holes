@@ -19,7 +19,7 @@ theorem cut_horizon_upper (d : GeneralTransfer.Data) :
   have len : d.firstPart.length+1=a.length := by simp [a]
   have cut : d.corners=a++d.horizonUpper::d.lastPart := by
     simp [a,corners_horizon d,afterH_start d]
-  change beforeAt d (d.firstPart.length+1)=a ∧ _ 
+  change beforeAt d (d.firstPart.length+1)=a ∧ _
   rw [len]
   simp [beforeAt,afterAt,cut]
 

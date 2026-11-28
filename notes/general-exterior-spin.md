@@ -5,7 +5,7 @@
        \ell\le 1+\frac{j_2^2}{(h+S_L)^2},\qquad
        u\le 1+\frac{j_1^2}{(h+S_R)^2}.                              \tag{1}
 \]
-In particular \(j_2=0\) rules out balance of the first corner when \(S_L>0\), and \(j_1=0\) rules out balance of the last corner when \(S_R>0\). A balanced chain with finite axes on both sides requires both momenta to be nonzero. If both momenta vanish, neither side can contain a finite axis. In the remaining singly spinning case \(j_2=0\), every finite axis must lie to the right of the horizon and the terminal finite rod, if present, must be parallel to \(L\), by the same-side outer obstruction. [Known same-side obstruction](axis-corner-unimodular.md)
+In particular \(j_2=0\) rules out balance of the first corner when \(S_L>0\), and \(j_1=0\) rules out balance of the last corner when \(S_R>0\). A balanced chain with finite axes on both sides requires both momenta to be nonzero. If both momenta vanish, full balance therefore forces both finite-axis lists to be empty. Under full balance in the singly spinning case \(j_2=0\), every finite axis must lie to the right of the horizon and the terminal finite rod, if present, must be parallel to \(L\), by the same-side outer obstruction. [Known same-side obstruction](axis-corner-unimodular.md)
 
 ## The first two exterior moments
 
