@@ -99,6 +99,7 @@ def certify(d):
         assert all(abs(g)>arb('1e-10') for j,g in enumerate(gaps) if j not in target)
     print(model.name,'h',h.str(12),'target',target,'free coordinates',free,
           'gaps',[v.str(15) for v in gaps],'all open-rod signs certified.')
+    return unpack(box[:n], final_geom[:m], h, final_geom[-1])
 
 
 if __name__=='__main__':

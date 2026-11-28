@@ -30,7 +30,47 @@ def observables(k,data):
     return [-(r[2*i]+r[2*i+1])/(r[2*i+1]-r[2*i]) for i in k.corners]
 
 
-def derivatives(job,y,params):
+def terminal_margins(k,data):
+    lengths=data['lengths'][0]
+    h=lengths[0]
+    s=sum(lengths[1:-1])
+    S=s+lengths[-1]
+    gamma=data['up'][0,k.horizon,1]*data['up'][0,0,0]
+    z=data['up'][0,-2,1]/lengths[-1]
+    def root(v):
+        return (1+1/v+gamma/(v*(h+v))).sqrt()
+    r,u=root(s),root(S)
+    mu,theta=(h+s)/(h+S),s/S
+    B,T=1-z*z,1-(1-z)**2
+    star=(u-1)/r
+    phi=(1-theta)*(1-mu)*B/u+theta*mu*r*T/u-B
+    return [*observables(k,data),1-(1+mu*r)/u,z-arb('.5'),1-z,star-B,phi]
+
+
+def terminal_time_margins(k,data):
+    values=terminal_margins(k,data)
+    lengths=data['lengths'][0]
+    h,s,e=lengths[0],sum(lengths[1:-1]),lengths[-1]
+    S=s+e
+    gamma=data['up'][0,k.horizon,1]*data['up'][0,0,0]
+    z=data['up'][0,-2,1]/e
+    f=data['up'][0,-2,0]
+    a=-data['lo'][0,-1,0]
+    V=1-a*a
+    def root(v):
+        return (1+1/v+gamma/(v*(h+v))).sqrt()
+    r,u=root(s),root(S)
+    F=1-u*V
+    floor=(h+S)*(1-1/u**2)+(h+s)/e*r*f*f
+    upper=(u-1)*(V+r*f*f)
+    bound=F*(z*z-1+(u-1)/r)
+    square=((u-1)*f+a*z)**2
+    hstar=(h+gamma)*(h+s)*(h+S)/((h+s+gamma)*(h+S+gamma))
+    return [*values,F/(1+u*V),(V-floor)/(V+floor),(upper-r*V)/(upper+r*V),
+            (bound-square)/(1+square+z*z+(u-1)/r),1-117*hstar]
+
+
+def derivatives(job,y,params,readout=observables):
     n=len(y)
     ell,h,ratio=params
     m=len(ell)
@@ -41,16 +81,17 @@ def derivatives(job,y,params):
         scale=(1 if i<n else values[i] if i<n+m+1 else (ratio**2+arb('.0025')).sqrt())
         jets=[arb_series([a,scale if i==j else 0]) for j,a in enumerate(values)]
         data=job.kernel.evaluate(unpack(jets[:n],jets[n:n+m],*jets[-2:]))
-        cols.append([f[1] for f in [*data['gauges'][0],*observables(job.kernel,data)]])
+        cols.append([f[1] for f in [*data['gauges'][0],*readout(job.kernel,data)]])
     A=arb_mat(cols[:n]).transpose()
     B=arb_mat(cols[n:]).transpose()
     fy=arb_mat([[A[i,j] for j in range(n)] for i in range(n)])
     fu=arb_mat([[B[i,j] for j in range(m+2)] for i in range(n)])
     T=-fy.solve(fu)
-    gy=arb_mat([[A[n+i,j] for j in range(n)] for i in range(m)])
-    gu=arb_mat([[B[n+i,j] for j in range(m+2)] for i in range(m)])
+    outputs=A.nrows()-n
+    gy=arb_mat([[A[n+i,j] for j in range(n)] for i in range(outputs)])
+    gu=arb_mat([[B[n+i,j] for j in range(m+2)] for i in range(outputs)])
     J=gu+gy*T
-    return T,np.array([[float(J[i,j]) for j in range(m+2)] for i in range(m)])
+    return T,np.array([[float(J[i,j]) for j in range(m+2)] for i in range(outputs)])
 
 
 def summary(y,params,raw,gaps):
@@ -62,6 +103,14 @@ def summary(y,params,raw,gaps):
 
 def objective(k,data,target):
     values=observables(k,data)
+    if isinstance(target,str) and target.startswith('terminal guards '):
+        weight=float(target.split()[-1])
+        readout=terminal_time_margins if 'time' in target else terminal_margins
+        values=np.array(list(map(float,readout(k,data))))
+        # The fixed margin avoids convergence to the vacuous boundary z=1.
+        violation=np.minimum(0,values[k.m:]-1e-5)
+        return np.r_[weight*values[:k.m],violation],np.diag(np.r_[
+            np.full(k.m,weight),(violation<0).astype(float)])
     if target=='residue product':
         cost=sum(((1+v)/(1-v)).log() for v in values)
         return np.array([float(cost)]),np.array([[float(2/(1-v*v)) for v in values]])
@@ -102,7 +151,11 @@ def fit(start,mode,iterations,edge=False,target_kind=None):
         accepted.append(summary(y,params,raw,gaps))
         if it==iterations or (target_kind is not None and loss<1e-20):
             break
-        T,J=derivatives(job,y,params)
+        if isinstance(target_kind,str) and target_kind.startswith('terminal guards '):
+            readout=terminal_time_margins if 'time' in target_kind else terminal_margins
+        else:
+            readout=observables
+        T,J=derivatives(job,y,params,readout)
         J=linear@J
         # Keep a modest diagonal regularization in underdetermined/singular directions.
         mat=np.vstack((J,3e-4*np.eye(m+2)))
