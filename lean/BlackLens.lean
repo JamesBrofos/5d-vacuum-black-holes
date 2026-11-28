@@ -287,6 +287,13 @@ import BlackLens.RingTerminalAngularMoment
 import BlackLens.RingTerminalAngularBound
 import BlackLens.RingOneSpinChart
 import BlackLens.RingZeroMomentumClassification
+import BlackLens.RingReversalFrames
+import BlackLens.RingReversalLattice
+import BlackLens.RingReversalPaths
+import BlackLens.RingReversalLayout
+import BlackLens.RingReversalGram
+import BlackLens.RingReversalSigned
+import BlackLens.RingEitherMomentumClassification
 
 /-!
 # Black lens study
