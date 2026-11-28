@@ -266,6 +266,7 @@ import BlackLens.PrimitiveRingChainWitness
 import BlackLens.TwoSpinRingWitness
 import BlackLens.PublishedExampleWitnesses
 import BlackLens.PublishedGeometricInputs
+import BlackLens.RingSingleSpinSeparation
 
 /-!
 # Black lens study
