@@ -81,6 +81,16 @@ import BlackLens.SixRodWitness
 import BlackLens.FiveRodZeroElimination
 import BlackLens.FiveRodZeroWinding
 import BlackLens.FiveRodAllWinding
+import BlackLens.SplitMatrices
+import BlackLens.SplitUpperPoles
+import BlackLens.SplitGramMatrices
+import BlackLens.SplitGramMoments
+import BlackLens.SplitTimeColumns
+import BlackLens.SplitOneSpin
+import BlackLens.SplitReflectionFrames
+import BlackLens.SplitReflection
+import BlackLens.SplitSpinSlices
+import BlackLens.SplitWitness
 
 /-!
 # Black lens study
