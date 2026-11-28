@@ -132,7 +132,7 @@ def objective(k,data,target):
 
 
 def fit(start,mode,iterations,edge=False,target_kind=None,extra_readout=None,
-        spin_range=None,horizon_range=None):
+        spin_range=None,horizon_range=None,fixed_ratio=None):
     name,source,key=start
     entry=json.loads(source.read_text())['models'][name]
     row=entry['best'][key]
@@ -141,7 +141,8 @@ def fit(start,mode,iterations,edge=False,target_kind=None,extra_readout=None,
     job=GaugeContinuation(model)
     m=job.kernel.m
     x=[arb(str(v)) for v in row['parameters']]
-    params=(x[:m],arb(str(row['target'])),x[m+1]/x[m])
+    initial_ratio=x[m+1]/x[m] if fixed_ratio is None else arb(str(fixed_ratio))
+    params=(x[:m],arb(str(row['target'])),initial_ratio)
     y,d,raw,gaps,signs=job.correct([x[m],x[m+3],*x[m+4:]],params)
     accepted=[]
     trust=.4
@@ -183,6 +184,8 @@ def fit(start,mode,iterations,edge=False,target_kind=None,extra_readout=None,
             free=[i for i in range(m+2) if i!=m]
         else:
             free=list(range(m+2))
+        if fixed_ratio is not None:
+            free.remove(m+1)
         du=np.zeros(m+2)
         du[free]=lsq_linear(mat[:,free],rhs,bounds=(lb[free],ub[free]),
                             tol=1e-12,lsmr_tol=1e-13).x
@@ -192,7 +195,7 @@ def fit(start,mode,iterations,edge=False,target_kind=None,extra_readout=None,
         for hstep in range(12):
             delta=[arb(str(float(v)/2**hstep)) for v in du]
             new=([l*v.exp() for l,v in zip(ell,delta)],h*delta[m].exp(),
-                 arb('.05')*((ratio/arb('.05')).asinh()+delta[-1]).sinh())
+                 ratio if fixed_ratio is not None else arb('.05')*((ratio/arb('.05')).asinh()+delta[-1]).sinh())
             dy=T*arb_mat([[v] for v in delta])
             guess=[v+dy[i,0] for i,v in enumerate(y)]
             try:
