@@ -106,6 +106,7 @@ import BlackLens.SameSideGlobalCorners
 import BlackLens.FiveRodExtremalPoles
 import BlackLens.FiveRodExtremalForward
 import BlackLens.FiveRodExtremalSymmetry
+import BlackLens.FiveRodZeroSignedWitness
 
 /-!
 # Black lens study
