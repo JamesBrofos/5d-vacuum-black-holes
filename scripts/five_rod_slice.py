@@ -98,6 +98,7 @@ def elimination():
     )
     assert len(positive) == 87 and min(positive.coeffs()) == 4 and max(positive.coeffs()) == 115572
     print("Eliminant of degrees 6 and 4. The last factor has 87 strictly positive coefficients.")
+    return P, Q, V, W
 
 
 def sample_signs(path):

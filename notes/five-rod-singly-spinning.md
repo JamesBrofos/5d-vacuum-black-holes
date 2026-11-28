@@ -77,6 +77,8 @@ For reproducibility define \(W\) as the quotient of the computed resultant by th
 \]
 are all nonnegative, with 87 nonzero coefficients between 4 and 115572. The exact check constructs this polynomial term by term. Thus \(W>0\), the resultant is nonzero, and joint balance is impossible. [Reproduction](../scripts/five_rod_slice.py)
 
+**Lean, provisional: awaiting user review.** Lean sets \(a=(2r_E^-)^{-1}\), \(b=(2r_R^-)^{-1}\). The corner products on joint balance give the same length identities for \(a^2,b^2\). It keeps the equation \(a^2zM=d(e-au)\) in cleared form, which covers \(z=0\) as well. For the integer elimination Lean verifies a Bézout identity in the coefficients of \(z^0,\ldots,z^9\); the two multiplier polynomials have degrees three and five. Its right side is the displayed resultant with a common nonzero factor removed. The factor signs and the substitutions into both original spatial equations are also checked in Lean. [Scalar theorem](../lean/BlackLens/FiveRodSlice.lean) · [Polynomial certificate](../lean/BlackLens/FiveRodSliceElimination.lean) · [Signs](../lean/BlackLens/FiveRodSliceSigns.lean)
+
 ## Signs and controls
 
 The lower \(E\) gauge and \(r_E^->0\) make \(X\) and \(t\) have the same sign. Full symmetry and \(r_L^+<0\) also exclude \(X=t=0\) even away from joint balance. Indeed write \(V_0=j_1\omega_2\). Directly from the first pole,
@@ -93,6 +95,37 @@ For discrete samples, normalize \(N\) by the positive sum
  2deu|X|(|r_D^+|+|r_E^-|)+2esp|X+t|(|r_E^+|+|r_R^-|).
 \]
 The sign script reports the counts of all sign triples and the minimum of this signed quantity over every accepted \(n=1,j_2=0\) row in the current data file. The two gaps can have opposite signs, as on the samples near the partially balanced ring. [Numerical data](../data/five-rod-surfaces/n+1.csv) · [Sampling conventions](five-rod-surface-map.md)
+
+## A rotating witness over a quadratic field
+
+**Exact computation.** Set
+\[
+ d=13/60,\quad e=1/20,\quad j_1=\sqrt{36062}/195,\quad j_2=0,\quad
+ j_1\omega_1=13/15,\quad j_1\omega_2=7/65 .
+\]
+The finite potentials are \(j_1 f_0^D=23/195,\ f_1^D=-19/120,\ j_1 f_0^E=-2/195,\ f_1^E=1/60\). Thus \(h=2/15, X=7/120\). Direct substitution gives zero for the twelve spectral skew residues and the six lower gauges. The eight incident residues in rod order are
+\[
+ (-13/36,-117/1387,1/2,13/2,-1,73/52,-9/4,19/36).
+\]
+They give \(B_{DE}=-21/52\) and \(B_{ER}=31/18\). To check the open rods, substitute, in order, \(-y,hy/(1+y),(h+(h+d)y)/(1+y),(h+d+(h+d+e)y)/(1+y),h+d+e+y\), with \(y>0\), into the signed spectral diagonal entries. Exact simplification over \(\mathbb Q(\sqrt{36062})\) gives positive numerator and denominator polynomials on all five rods. The script checks that each nonzero coefficient has the same strict sign and that the leading denominator sign normalizes it to positive. This witness also shows that the inner gap can be negative on the exact singly spinning slice. [Exact witness checks](../scripts/five_rod_slice_witness.py)
+
+## A rational rotating witness
+
+**Exact computation, proposed for the Lean witness.** At \(n=1,j_2=0\), take
+\[
+ (d,e,j_1)=\frac1{2896577}(1258623,1252125,2285360),\qquad
+ (\omega_1,\omega_2)=\left(\frac{125}{224},\frac{891}{8480}\right),
+\]
+\[
+ f^D=\left(\frac{8037}{59360},-\frac{7600509}{23172616}\right),\qquad
+ f^E=\left(-\frac{45}{1484},\frac{298125}{2896577}\right).
+\]
+Direct substitution yields \(h=3242529/5793154\), vanishing skew residues and lower gauges, and the eight endpoint residues
+\[
+ (-1325/4312,-3242529/10067456,1/2,804399944/314525313,
+ -10/9,103880/139847,-539/388,70225/181188).
+\]
+The gaps are \(463550/1258623\) and \(8801629/8787618\). The five rational chart substitutions above give signed diagonal entries positive for all \(y>0\), including both semi-infinite axes. This supplies original rotating data over \(\mathbb Q\) at positive rod lengths. [Exact witness checks](../scripts/five_rod_slice_witness.py)
 
 **Exact computation.** With the same fixed lengths as the rotating anchor and \(j_1=29/25,j_2=0\), a rational contraction certifies another matrix-symmetric solution. It meets every endpoint and open-rod sign and has \(-0.000307<N<-0.000305\). Thus the unconditional sign proposed for \(N\) fails even after all twelve symmetry conditions are imposed. A rational static interior witness is \(d=1,e=4/5,f_1^D=-2/3,f_1^E=1/5\) with zero spins, velocities and time jumps. Its gaps are \((1/12,25/24)\). [Exact witness calculations](../scripts/five_rod_slice_witness.py)
 

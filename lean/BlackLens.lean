@@ -26,6 +26,12 @@ import BlackLens.FiveRodReductionFactors
 import BlackLens.FiveRodReductionEndpoints
 import BlackLens.FiveRodSliceBridge
 import BlackLens.FiveRodSliceData
+import BlackLens.FiveRodJointBalance
+import BlackLens.FiveRodSlice
+import BlackLens.FiveRodSliceElimination
+import BlackLens.FiveRodSliceSigns
+import BlackLens.FiveRodSliceWitness
+import BlackLens.FiveRodSpectral
 
 /-!
 # Black lens study

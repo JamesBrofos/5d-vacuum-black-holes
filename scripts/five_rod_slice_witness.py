@@ -151,6 +151,56 @@ def controls():
     print("Certified outer balance: X, X+t, N positive; collapsed balanced ring N=0; rational static witness.")
 
 
+def algebraic_rotating_witness():
+    # In these coordinates each time potential is rational after multiplication
+    # by the spin. Every matrix entry therefore belongs to one quadratic field.
+    d, e, h, X, t = map(Q, ("13/60", "1/20", "2/15", "7/120", "1/60"))
+    j = sp.sqrt(36062) / 195
+    v, f = Q(7, 65) / j, Q(23, 195) / j
+    sys = five(1, d, e, j, Q(0), (1 - h) / j, v, f, X - d, v - f, t)
+    assert sys.h == h
+    assert all(t == 0 for t in (*sys.symmetry(), *sys.lower_gauges()))
+    assert list(sys.endpoint_residues()) == list(map(Q, (
+        "-13/36", "-117/1387", "1/2", "13/2", "-1", "73/52", "-9/4", "19/36",
+    )))
+    assert tuple(sys.balance()) == (-Q(21, 52), Q(31, 18))
+    y = sp.symbols("y")
+    charts = (-y, h*y/(1+y), (h+(h+d)*y)/(1+y),
+              (h+d+(h+d+e)*y)/(1+y), h+d+e+y)
+    for i, (row, chart) in enumerate(zip(sys.diagonal_spectral_residues(), charts, strict=True)):
+        diagonal = sum(r/(y-pole) for r, pole in zip(row, sys.z, strict=True))
+        num, den = sp.cancel((-1 if i == 1 else 1)*diagonal.subs(y, chart)).as_numer_denom()
+        direction = sp.sign(sp.LC(den, y))
+        assert all(direction*c > 0 for p in (num, den) for c in sp.Poly(p, y).coeffs())
+    print("Quadratic-field rotating witness: twelve symmetry equations, six gauges, all eight endpoints and five open rods.")
+
+
+def rational_rotating_witness():
+    inputs = list(map(Q, (
+        1, "1258623/2896577", "1252125/2896577", "2285360/2896577", 0,
+        "125/224", "891/8480", "8037/59360", "-7600509/23172616", "-45/1484", "298125/2896577",
+    )))
+    sys = five(*inputs)
+    assert sys.h == Q(3242529, 5793154)
+    assert all(v == 0 for v in (*sys.symmetry(), *sys.lower_gauges()))
+    assert tuple(sys.endpoint_residues()) == tuple(map(Q, (
+        "-1325/4312", "-3242529/10067456", "1/2", "804399944/314525313",
+        "-10/9", "103880/139847", "-539/388", "70225/181188",
+    )))
+    assert tuple(sys.balance()) == (Q(463550, 1258623), Q(8801629, 8787618))
+    y = sp.Symbol("y")
+    _, h, u, p = sys.z
+    charts = [-y, h*y/(1+y), (h+u*y)/(1+y), (u+p*y)/(1+y), p+y]
+    for i, (row, chart) in enumerate(zip(sys.diagonal_spectral_residues(), charts, strict=True)):
+        signed = (-1 if i == 1 else 1)*sum(r/(y-pole) for r, pole in zip(row, sys.z, strict=True))
+        num, den = sp.cancel(signed.subs(y, chart)).as_numer_denom()
+        direction = sp.sign(sp.LC(den, y))
+        assert all(direction*c > 0 for p in (num, den) for c in sp.Poly(p, y).coeffs())
+    print("Rational rotating witness: full spectral symmetry, all six lower gauges, eight endpoints and five open rods.")
+
+
 if __name__ == "__main__":
     controls()
+    algebraic_rotating_witness()
+    rational_rotating_witness()
     negative_point()

@@ -18,7 +18,7 @@ def skew (n : ℝ) (p : Data) (i : Corner) (a b : Fin 3) : ℝ :=
   let R := spectralNumerator n p (endpoint p i)
   (R a b - R b a) / other p i (endpoint p i)
 
-private def forward (p : Data) (i : Corner) (x : ℝ) : Mat :=
+def forward (p : Data) (i : Corner) (x : ℝ) : Mat :=
   let y := x - endpoint p i
   let u := p.lamD + p.f1
   let fL := -p.j1*p.w2-p.f1-p.g1
@@ -31,7 +31,7 @@ private def forward (p : Data) (i : Corner) (x : ℝ) : Mat :=
   | .DE => !![y,-p.f0,p.f0*y; 0,y-p.f1,p.f1*y; 0,p.f1-y-1,y*(1-p.f1)]
   | .ER => !![y,(p.w1-p.f0)*y-p.g0*u,-p.g0; 0,-u*p.g1-y^2,-p.g1; 0,-u,-1]
 
-private def backward (p : Data) (i : Corner) (x : ℝ) : Mat :=
+def backward (p : Data) (i : Corner) (x : ℝ) : Mat :=
   let y := x - endpoint p i
   let u := p.lamD+p.f1
   let fL := -p.j1*p.w2-p.f1-p.g1
@@ -45,7 +45,7 @@ private def backward (p : Data) (i : Corner) (x : ℝ) : Mat :=
   | .ER => !![y,p.w1-p.f0,-p.g0*y+p.g1*(p.f0-p.w1); 0,-1,p.g1; 0,u,-p.g1*u-y^2]
 
 set_option maxHeartbeats 3000000 in
-private theorem forward_eq (p : Data) (hj : p.j2 = 0) (i : Corner) (x : ℝ) :
+theorem forward_eq (p : Data) (hj : p.j2 = 0) (i : Corner) (x : ℝ) :
     cleared 1 p i x false = forward p i x := by
   cases i <;> ext r c <;> fin_cases r <;> fin_cases c <;>
     simp [forward, cleared, adj, block, lower, upper, frame, winding, FourRod.block,
@@ -54,7 +54,7 @@ private theorem forward_eq (p : Data) (hj : p.j2 = 0) (i : Corner) (x : ℝ) :
   all_goals simp
 
 set_option maxHeartbeats 3000000 in
-private theorem backward_eq (p : Data) (hj : p.j2 = 0) (i : Corner) (x : ℝ) :
+theorem backward_eq (p : Data) (hj : p.j2 = 0) (i : Corner) (x : ℝ) :
     cleared 1 p i x true = backward p i x := by
   cases i <;> ext r c <;> fin_cases r <;> fin_cases c <;>
     simp [backward, cleared, adj, block, lower, upper, frame, winding, FourRod.block,
