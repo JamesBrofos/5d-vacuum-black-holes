@@ -1,6 +1,6 @@
 # Study state
 
-**Updated 11:45 UTC on 28 November 2026.** Research stopped at the 135M-token cutoff. The 3,206-job Lean build passed. Branch `joint-balance-2026-11-28` starts at `2341649`. The previous four-rod study is recorded in the [overnight report](REPORT-2026-11-28-overnight.md). [Joint-balance report](REPORT-2026-11-28.md) · [Result register](RESULTS.md) · [Run brief](briefs/2026-11-28-joint-balance.md)
+**Updated 12:06 UTC on 28 November 2026.** The two-spin run began at 12:05:01 UTC and runs until 22:05:01 UTC. Branch `two-spin-2026-11-28` starts at `b373bc4`. The starting Lean build passed 3,206 jobs and the independent matrix checker passed. [Current report](REPORT-2026-11-28-two-spin.md) · [Two-spin brief](briefs/2026-11-28-two-spin.md) · [Joint-balance report](REPORT-2026-11-28.md) · [Result register](RESULTS.md)
 
 ## Four rods
 
@@ -18,8 +18,7 @@ The general matrix reduction covers all eight residues, both-end gauge limits an
 
 | Task | Status and next action |
 |---|---|
-| A | Complete. For formal coverage at every winding, port the nonpositive resultant and positive integer coefficient certificates to Lean. |
-| B | Complete. Target two-spin continuation at the remaining projected parameter values, especially outer-balanced data away from winding one. Preserve raw gaps and full signature checks at every threshold. |
-| C | The all-spin product identities and discriminant are complete. On the remaining two-spin region, combine the lower D gauge and time skew entries with the projected inequality. |
-| D | Complete. No matching published regular construction identified in the review. |
-| E | Matrix reduction and opposite-order survey complete. The single-spin obstruction covers all windings. The interior and extremal boundary with two spins remain the principal open cases. |
+| A | Active. Test candidate inequalities in the stored surface data. Combine the lower D gauge, time skew equations and discriminant starting at winding two. |
+| B | Active. Determine the extremal neighborhood at windings zero and one, identify the limit and search their interiors with two spins. |
+| C | Active. Port the singly spinning positive-winding and nonpositive-winding proofs to Lean and identify the exact matrix hypotheses needed for all windings. |
+| D | Queued. Extend the corner products to further finite rods, study the opposite order on the singly spinning slice, then return to unresolved two-spin cases. |
