@@ -47,6 +47,7 @@ import BlackLens.FiveRodUpperPotentials
 import BlackLens.FiveRodWindingMatrices
 import BlackLens.FiveRodTwoSignControl
 import BlackLens.FiveRodTimePressure
+import BlackLens.FiveRodExtremalExteriorWitness
 
 /-!
 # Black lens study
