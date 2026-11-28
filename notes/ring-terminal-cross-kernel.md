@@ -77,3 +77,17 @@ For a sign-independent bound apply Cauchy–Schwarz to \(a_i\) with weights \(x_
  \end{aligned}
 \]
 Both factors in each product are nonnegative sums after the two explicit terminal terms and the appropriate horizon square have been removed. With just one earlier ordinary node both inequalities become equalities; no individual mixed-weight sign is required.
+
+## Every preceding lower projection from the two exterior amplitudes
+
+Let \(R_i,V_i,E_i\) denote the three projections on any earlier ordinary lower square, including \(Y\), of the right exterior axis, its shifted axis \(V=R+\omega_1t_R\) and the last finite axis \(E\), all with the same native square orientation. Write \(s_i=x_i-h,\ J_1=j_2\omega_1,\ \epsilon=h+\omega_2j_2\). Then
+\[
+  J_1(Z-x_i)E_i= B_i R_i-D_i V_i,\qquad
+  D_i=x_i(1+s_i)+\gamma,\quad
+  B_i=x_i(s_i+\epsilon)+Z[S(qm-1)-\epsilon].
+\]
+Before balance the same formula uses the outgoing terminal magnitude \(q\); \(m\) still denotes the actual terminal mixed mass. This eliminates \(E_i\) on the nonzero-spin chart at every interior pole, regardless of the intermediate lattice directions.
+
+Use the two ordinary upper spatial amplitudes \(g_i,c_i\) of the left complementary row and its native axial row. The two-dimensional spatial block of the exterior cofactor relates the corresponding right lower amplitudes of \(R\) and its complement to \(\sqrt{P_i}c_i,\sqrt{P_i}g_i\), with a common choice of their square orientation. Explicitly, at an ordinary pole the left time row is regular, so the angular cofactor residue just swaps the two angular entries of its rank-one column, using the signs of \(C_0\) on the right. The lower finite \(E\) reading is \(\sqrt{P_i}(g_i-\rho c_i)/(Z-x_i)\) with \(\rho=f_1^R\), up to the same common orientation. To check the relative sign, at \(Y\) the upper complementary/axial readings in the upper \(D\) orientation are \((\rho z-e,z)/\sqrt{p_D}\), while the lower \(R,E\) readings in the native \(E\) orientation are \((-z,1)\sqrt{l_E}\). These signs give \(E_i/R_i=(g_i/c_i-\rho)/(Z-x_i)\) whenever \(c_i\ne0\), with the homogeneous relation valid without division. The upper shifted horizon component obeys \(x_i w_i=(\beta+\omega_1 f_1^L)c_i-\omega_1 g_i\). Since \(ZK_Z=\beta+\omega_1(f_1^L-\rho)\), this replaces \(g_i-\rho c_i\) by \((ZK_Zc_i-x_iw_i)/\omega_1\). Finally \(j_2 w_i=s_i d_i-(s_i+\epsilon)c_i\), \(d_i=\sqrt{P_i}V_i\) in the common exterior orientation, and \(j_2 K_Z=S(qm-1)-\epsilon\). Combining gives the formula. [Exterior cofactor and compatible products](ring-exterior-duality.md) · [Complementary projections](ring-six-second-spin.md)
+
+At \(h<x_i<Y\) the terminal kernel itself gives \((Y-x_i)d'_i=e(zE_i+R_i)\), where \(d'_i=v'\!\cdot b_i\) and \(b_i\) is the earlier lower native column. Thus both factors in each prefix weight \(a_i=V_i d'_i\), as well as its squared last-axis projection, can be written using just \(R_i,V_i\) and fixed endpoint quantities. This representation does not establish a sign for each individual weight. The [matrix checker](../scripts/ring_terminal_cross_kernel.py) compares the last-axis formula against all three test rows \(R,V,E\) at every earlier ordinary pole.

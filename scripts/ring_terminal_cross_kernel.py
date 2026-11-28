@@ -17,6 +17,29 @@ from ring_family import two_spin_control
 from ring_partial_interval import certified_returning_controls
 
 
+def horizon_ellipse(model,check):
+    h=model.h
+    w,w2=model.velocities
+    j2=model.spins[1]
+    gamma=j2*model.rods[0].upper[0]
+    U=h+gamma
+    res=model.endpoint_residues()
+    T=(-2*res[0])*(2*res[2])
+    hm=-2*res[1]
+    total=projection=0
+    for node,x in enumerate(model.z):
+        if node<2:
+            continue
+        s=x-h
+        c2=-matrix_pair(model,0,0,x,node)
+        cd=-matrix_pair(model,0,2,x,node)
+        d2=-matrix_pair(model,2,2,x,node)
+        total+=s*s*d2-2*s*(s+U)*cd+(s+U)**2*c2
+        projection+=s*cd-(s+U)*c2
+    check(projection-(h+j2*w2-U))
+    check(total-projection**2-T*gamma*U*(1-w*w-hm))
+
+
 def native(model, compare):
     def check(x):
         if isinstance(x, sp.Basic):
@@ -28,6 +51,7 @@ def native(model, compare):
         if compare is check_arb and isinstance(x,sp.Rational):
             return arb(int(x.p))/int(x.q)
         return x
+    horizon_ellipse(model,check)
     k = len(model.right_axes)
     if k < 2:
         verify_signed(model)
@@ -75,6 +99,21 @@ def native(model, compare):
                   +(p-r*(a-z)**2)*(Y-left)*(Y-right)
                   -(u-q*z*z)*(Z-left)*(Z-right)))
     V = (n, model.rods[n].inverse[2]+w*model.rods[n].inverse[0])
+    rrow=(n,model.rods[n].inverse[2])
+    erow=(n-1,model.rods[n-1].inverse[2])
+    eps=h+j2*w2
+    for node in range(2,n-1):
+        coord=model.z[node]
+        si=coord-h
+        D_i=coord*(1+si)+gamma
+        B_i=coord*(si+eps)+Z*(S*(q*m-1)-eps)
+        for row in (rrow,V,erow):
+            def pair(col):
+                val=mixed_rows(model,row,col,coord,node)
+                if compare is check_arb and isinstance(val,sp.Rational):
+                    return arb(int(val.p))/int(val.q)
+                return val
+            check(j2*w*(Z-coord)*pair(erow)-B_i*pair(rrow)+D_i*pair(V))
     initial_mix = []
     for node in range(2,n-2):
         x = model.z[node]

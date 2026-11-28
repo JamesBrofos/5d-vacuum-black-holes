@@ -2,7 +2,7 @@
 
 Take any fully balanced signed one-sided index-zero bubble ring with positive horizon and primitive unit lattice junctions. Orient its terminal pair as \(D=(1,1),E=L\), and write \(G,M\) for the quantities in the [global angular kernel](ring-returning-global-kernel.md) and [prefix mixed moments](ring-terminal-cross-kernel.md). In particular \(M=\sum_{h<x_i<Y}(x_i-h)a_i\) is a signed sum; the letter \(G\) includes the interior spatial jumps and the squared lower \(E\) readings. Then
 \[
-                         G+qM<-\gamma/4 .
+                         G+qM<-\gamma/2 .
 \]
 This sign condition is uniform in the number of preceding axes. The native estimates do not yet give its opposite on all returning chains.
 
@@ -48,7 +48,7 @@ For either sign of \(t\), maximizing the right side minus \(Uz\) over \(\sqrt{U/
  v(1-z) sr t<
  \frac{\gamma m(1-z)}{2z}(T+z^2/r) < \gamma/2 .
 \]
-Here \(1-w\le2m/q\) because \(1-\alpha\omega_1=m/q\) with \(|\alpha|<1\). Also \(T+z^2/r\le1-1/q\) by the distinct upper terminal and penultimate weights, while \(0<m<1\) by the first-pole tail estimate and \(z>1/2\). Since \(s(r-q)>\gamma\), the global horizon square gives the asserted strict negative margin. The regular four-rod Pomeransky–Sen’kov ring has no pair of distinct ordinary terminal nodes. [Squared angular moments and the cross-kernel controls](../scripts/ring_terminal_cross_kernel.py) · [Exact pressure checks](../scripts/ring_prefix_sign_obstruction.py)
+Here \(1-w\le2m/q\) because \(1-\alpha\omega_1=m/q\) with \(|\alpha|<1\). Also \(T+z^2/r\le1-1/q\) by the distinct upper terminal and penultimate weights, while \(0<m<1\) by the first-pole tail estimate and \(z>1/2\). To see the uniform margin, subtract the horizon cost and spin upper estimate from \(s(r-q)\). For \(v\le1/2\) the margin divided by \(\gamma\) exceeds \(4/3-1/4-1/2>1/2\). For \(1/2\le v\le2/3\) it exceeds \(6/5-9/64-1/2>1/2\); here \(T\kappa/4<c^2<(1-v^2)^2/4\le9/64\), from the first-pole bound and \(k>v^2\). For \(v\ge2/3\), one has \(y<1/3\) and \(Y/Z>s/S\ge v^2(1-y^2)/(1-v^2y^2)\) by the starred lengths. Consequently \(C=cv/(Y/Z)<(1-v^2)/[2v(1-y^2)]\le15/32\). The tail bound \(m^2<C\) gives \(m<7/10\), reducing the spin loss to \(7/20\). The remaining margin exceeds \(1-25/324-7/20>1/2\). The global horizon square now proves the claim. The regular four-rod Pomeransky–Sen’kov ring has no pair of distinct ordinary terminal nodes. [Squared angular moments and the cross-kernel controls](../scripts/ring_terminal_cross_kernel.py) · [Exact pressure checks](../scripts/ring_prefix_sign_obstruction.py)
 
 The zeroth earlier mixed sum has the opposite sign: \(G_0=\sum a_i=m+(1-z)t>0\). Indeed the terminal determinant forces \(\omega_1 f_0^E<0\) in this orientation, so \(t=-r(\omega_1f_0^E+zm/q)>-mz/v\). Since \(z(1-z)<1-z^2\le k<v\), this gives \(G_0>m[1-z(1-z)/v]>0\). The length-weighted \(M\) can be negative on signed unbalanced data. [Native seven-rod controls](ring-terminal-cross-kernel.md)
 
