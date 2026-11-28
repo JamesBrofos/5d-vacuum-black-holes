@@ -413,6 +413,8 @@ import BlackLens.RingSplitSmallTimeExclusion
 import BlackLens.RingTheoremS
 import BlackLens.RingPomeranskySenkovFamily
 
+import BlackLens.RingFullClassification
+
 /-!
 # Black lens study
 
