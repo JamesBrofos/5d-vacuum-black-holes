@@ -1,6 +1,6 @@
 # Study state
 
-**Active 17:10:30 UTC on 28 November 2026.** Working branch `rings-2026-11-28`, from `10544b0`. Target R asks whether a fully balanced single horizon of index zero necessarily has exactly one finite axis. The [current brief](briefs/2026-11-28-ring-classification.md) runs through 03:10:30 UTC on 29 November. [Current report](REPORT-2026-11-28-rings.md). [Study report](REPORT-2026-11-28-bubbles.md) · [Signed rod system](notes/general-conjecture.md) · [Geometric inputs](notes/trust-boundary.md)
+**Active 17:10:30 UTC on 28 November 2026.** Working branch `rings-2026-11-28`, from `10544b0`. Literal raw Target R is false. [Exact witness](notes/ring-target-lattice.md). We continue the primitive-lattice, smooth-corner classification from the published inputs. The [current brief](briefs/2026-11-28-ring-classification.md) runs through 03:10:30 UTC on 29 November. [Current report](REPORT-2026-11-28-rings.md). [Study report](REPORT-2026-11-28-bubbles.md) · [Signed rod system](notes/general-conjecture.md) · [Geometric inputs](notes/trust-boundary.md)
 
 | Assignment | Current work |
 | --- | --- |

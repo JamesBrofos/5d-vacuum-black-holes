@@ -232,6 +232,7 @@ import BlackLens.PublishedRingExample
 import BlackLens.BubbleExteriorRigidity
 import BlackLens.BubbleRodDiagram
 import BlackLens.SphereClassification
+import BlackLens.RingRealFrameWitness
 import BlackLens.OneAxisRing
 import BlackLens.PublishedExampleWitnesses
 import BlackLens.PublishedGeometricInputs
