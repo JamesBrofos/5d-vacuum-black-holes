@@ -1,6 +1,6 @@
 # Study state
 
-**Updated 12:41 UTC on 28 November 2026.** The two-spin run began at 12:05:01 UTC and runs until 22:05:01 UTC. Branch `two-spin-2026-11-28` starts at `b373bc4`. The starting Lean build passed 3,206 jobs and the independent matrix checker passed. [Current report](REPORT-2026-11-28-two-spin.md) · [Two-spin brief](briefs/2026-11-28-two-spin.md) · [Joint-balance report](REPORT-2026-11-28.md) · [Result register](RESULTS.md)
+**Updated 12:48 UTC on 28 November 2026.** The two-spin run began at 12:05:01 UTC and runs until 22:05:01 UTC. Branch `two-spin-2026-11-28` starts at `b373bc4`. The starting Lean build passed 3,206 jobs and the independent matrix checker passed. [Current report](REPORT-2026-11-28-two-spin.md) · [Two-spin brief](briefs/2026-11-28-two-spin.md) · [Joint-balance report](REPORT-2026-11-28.md) · [Result register](RESULTS.md)
 
 ## Four rods
 
@@ -21,4 +21,4 @@ The general matrix reduction covers all eight residues, both-end gauge limits an
 | A | Completed the entire five-rod all-spin theorem and witness. Extension to a zero final slope with more rods underway. |
 | B | Winding-zero rate and exterior identification complete. Reviewed full-neighborhood √h rate at winding one, with explicit constants. Both winding interiors now have exact exclusions. |
 | C | Active. Port the singly spinning positive-winding and nonpositive-winding proofs to Lean and identify the exact matrix hypotheses needed for all windings. |
-| D | Active. General chain products and nonzero final slope exclusion reviewed. Six-rod n=2 and the opposite-side order are under study. |
+| D | Active. General chain products and nonzero final slope exclusion reviewed. Opposite-side single-spin exclusion reviewed for all slopes. Six-rod n=2 and full split rotation remain under study. |
