@@ -40,4 +40,4 @@ The general single-horizon study is complete. The [general report](REPORT-2026-1
 
 ## Trust
 
-Lean checks the algebraic implication from signed normalized rod data. The geometric corollary uses the published reduction of Lucietti and Tomlinson and the orbit-space and topology results of Hollands and Yazadjiev. [General hypotheses and sources](notes/general-conjecture.md) · [Four-rod assumptions](notes/problem.md)
+Lean derives the endpoint residue signs, corner balance and index bound from the normalized rod data, boundary determinant formulas and regular corner metric. The geometric corollary uses Lucietti and Tomlinson’s spacetime-to-boundary reduction and the orbit-space and horizon topology results of Hollands and Yazadjiev. [Boundary metric theorem](lean/BlackLens/RegularMetricIndex.lean) · [General hypotheses and sources](notes/general-conjecture.md) · [Four-rod assumptions](notes/problem.md)

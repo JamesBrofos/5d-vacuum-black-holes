@@ -1,0 +1,24 @@
+# From the rod metric blocks to the horizon index
+
+Use the mass units and doubled spectral coordinate of Section 2 of the manuscript. A finite endpoint has coordinate \(Z=2z_c\). Number the rods from zero in physical order. Let \(G_i(y)\) be the adapted two-by-two Killing block, with basis \((\tau,u_i)\) on an axis and \((m_1,m_2)\) on the horizon. Put \(q_i(y)=\det G_i(y)\). The same indexed block serves at both endpoints of a finite rod. The proof only needs the one-sided germs of the open-rod conditions.
+
+At each cut \((l,c,r)\) of the actual corner list, put \(Z=c.\mathrm{atY}\), \(i=|l|\), and let \(K_i(y)\) and \(K_{i+1}(y)\) be the adapted matrices on the two incident rods from Section 2. The geometry supplies the following data.
+
+* All finite lengths are positive, the finite axis frames and potential gauges have the stated normalization, and the rational spectral matrix is symmetric away from the nodes.
+* On each incident side, \(q(Z)=0\) and \(q(y)\to q(Z)\) in that rod. On sufficiently nearby interior points, \(q(y)=-1/K_{**}(y)\). The determinant is strictly negative on axes and strictly positive on the horizon. The upper endpoint of the horizon is \(B\), its lower endpoint is \(A\). This classifies the upper germ as a horizon germ exactly at \(B\), and the lower germ exactly at \(A\). These assumptions follow from the published boundary solution, Theorem 4 and (126)–(131) of the 2020 paper, and from regularity at the endpoints. Equations (17)–(20) in the 2021 paper give the four-rod specialization.
+* At an ordinary corner the two values of \(G_{00}(Z)\) are the common stationary norm \(g(\tau,\tau)\). For each incident axis with unit conical parameter the limit \(s=\lim q(y)/((y-Z)/2)\) exists and satisfies \(s^2=-4G_{00}(Z)\), by (27)–(30) of the 2020 paper. Each is a condition on the metric on one axis. The [polar chart calculation](regular-axis-chart.md) gives them from local metric components.
+
+To evaluate the native functions, write \(D(y)=\prod_{b\in l\mathbin{++} r}(y-b.\mathrm{atY})\). The strict length inequalities order all the nodes, hence \(D(Z)\ne0\). Let \(N_-(y)\) be entry \((2,2)\) in the cleared numerator for the left incident rod, with prefix \(l\) and suffix \(c::r\). Let \(N_+(y)\) be that entry for the right incident rod, with prefix \(l\mathbin{++}[c]\) and suffix \(r\). In both cases the complete denominator is \((y-Z)D(y)\). The theorem `mixed_diagonal` identifies the adapted matrix with its numerator divided by the complete denominator. The entries are polynomial by `polyMixed_eval`, including the case of an empty exterior prefix or suffix.
+
+Thus \(F_\pm=N_\pm/D\) is differentiable at \(Z\), and the two native entries have the form \(K_{**}(y)=F_\pm(y)/(y-Z)\) in a deleted neighborhood. By the definitions `leftResidue` and `rightResidue`, \(F_-(Z)=2r_i^+\) and \(F_+(Z)=2r_{i+1}^-\), before any sign or balance argument. The difference quotient of \(F_\pm\) extends continuously at \(Z\) by assigning its derivative there. This proves a simple-pole expansion with a continuous remainder, including the possibility of a removable pole. The argument does not invoke `Signed` for distinctness, polynomiality or this identification.
+
+The [scalar endpoint argument](geometric-endpoint-bridge.md) rules out the removable case and determines all four signs. Its one-sided limits give \(s=-1/r\) in physical Weyl units. At each ordinary corner the individual squared-slope identities and the equality of the stationary norms give equal squared slopes. Their signs are opposite, so the two physical residues sum to zero. This applies also to an endpoint of either exterior rod. Together with `cleared_symmetry_iff_regular`, these deductions give all fields of `Signed d` and `d.Balanced` for the same original datum. Applying `balanced_horizon_index` gives \(d.\mathrm{index}\le1\), the absolute determinant of the two horizon-adjacent rod vectors. The construction of the rods, the boundary solution for a vacuum spacetime, and the interpretation of this determinant as the horizon lattice index use the geometric results cited in the manuscript.
+
+For an exact four-rod check at \(n=0\), use `GeneralTransfer.Witness.ringData` with nodes \(0,3/7,12/7\). Direct substitution in the three native transitions gives, in rod order,
+\[
+q_L=\frac{y(7y-12)}{7y-3},\quad
+q_H=\frac{-4y(7y-3)}{7y+9},\quad
+q_D=\frac{(7y-12)(7y-3)}{49y},\quad
+q_R=\frac{-y(7y-12)}{7y+4}.
+\]
+Their signs on their respective open rods are \(-,+,-,-\) and each finite incident endpoint is a zero. At \(Z=12/7\), the two physical slopes are \(3/2,-3/2\), giving \(r_D^+=-2/3\) and \(r_R^-=2/3\). Equation (124) of the 2020 paper gives \(G_{D,00}=-(4y-3)/(4y)\) and \(G_{R,00}=-(7y-3)/(7y+4)\) here. Both limits are \(-9/16\), and both squared slopes equal \(-4(-9/16)\). The index is zero. This control checks both coordinate factors, the two exterior orientations, and compatibility with the balanced ring.

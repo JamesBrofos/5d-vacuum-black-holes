@@ -1,6 +1,10 @@
 # Study state
 
-**Updated 14:23 UTC on 28 November 2026.** The general single-horizon queue is complete on `two-spin-2026-11-28`, based at `b373bc4`. The preceding item finished in `d6218f2` before the 13:42 UTC redirect. The original ten-hour window began at 12:05:01 UTC. The study stopped under the queue-exhaustion condition. [General report](REPORT-2026-11-28-general.md) · [Earlier report](REPORT-2026-11-28-two-spin.md) · [Results](RESULTS.md)
+**Updated 15:40 UTC on 28 November 2026.** The general single-horizon study and the Section 2 boundary-metric formalization are complete on `main`. [General report](REPORT-2026-11-28-general.md) · [Earlier report](REPORT-2026-11-28-two-spin.md) · [Results](RESULTS.md)
+
+## Section 2 boundary metric
+
+Lean now derives all four native residue signs and every ordinary balance equation from the normalized spectral data, open-rod determinant formula and signature, continuous vanishing at the endpoints, and the published unit-axis slope equations at ordinary corners. A second entry point derives those slope equations from limiting polar metric components on the two incident axes. The global spacetime-to-boundary reduction and horizon topology classification remain published inputs. [Boundary proof](notes/geometric-data-index.md) · [Polar metric theorem](lean/BlackLens/RegularMetricIndex.lean)
 
 ## General single-horizon theorem
 

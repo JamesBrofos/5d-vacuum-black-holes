@@ -212,6 +212,10 @@ import BlackLens.GeneralCornerPressureSource
 import BlackLens.GeneralCornerPressureMeasure
 import BlackLens.GeneralCornerPressure
 import BlackLens.GeneralCornerPressureProduct
+import BlackLens.GeometricEndpoint
+import BlackLens.GeometricDataIndex
+import BlackLens.RegularAxisChart
+import BlackLens.RegularMetricIndex
 
 /-!
 # Black lens study

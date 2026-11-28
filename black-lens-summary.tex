@@ -51,8 +51,9 @@ momenta. Balancing every corner therefore forces \(p\leq1\).
 The two estimates in the proof come from principal minors of exterior
 Gram matrices and interpolation of an angular matrix on the horizon.
 They also give a quantitative lower bound on the largest relative
-corner mismatch. Lean checks the algebraic theorem. The published
-geometric reduction and horizon topology theorem then exclude regular
+corner mismatch. Lean checks the index theorem and the passage from
+boundary metric data and regular polar charts to its residue hypotheses.
+The published geometric reduction and horizon topology theorem then exclude regular
 lens-space horizons \(L(p,q)\), \(p\geq2\), under the stated global
 hypotheses.
 \end{abstract}
@@ -412,6 +413,22 @@ conical parameters imply \(r_I^++r_J^-=0\)~\cite[eqs.~(21), (28)--(30), (286)--(
 This gives one necessary balance equality at every ordinary corner,
 including each such corner on an exterior axis. For \(L,H,D,R\)
 it gives \(C=-2\lambda_D(h+\lambda_D)(r_D^++r_R^-)=0\)~\cite[eqs.~(31)--(37)]{LTlens}.
+
+One can see the squared-slope identity directly in the induced axis
+metric \cite[eq.~(27)]{LTmod}. On either side set \(u^2=|z-z_c|\)
+and use polar Cartesian coordinates \(X=u\cos\phi,\ Y=u\sin\phi\).
+On the positive \(X\)-ray the axial generator is \(u\partial_Y\).
+Consequently \(q/u^2=g_{\tau\tau}g_{YY}-g_{\tau Y}^2\), while the radial
+coefficient gives \(g_{XX}\,q/u^2=-4c^2\). In a regular chart, rotation
+invariance at the center gives \(g_{\tau Y}=0\) and \(g_{XX}=g_{YY}\).
+If their common spatial value is \(e\) and the stationary norm is \(a\),
+the inward quotient tends to \(ae\), with \(ae^2=-4c^2\). Its square is
+therefore \(-4c^2a\). The direction of increasing \(z\) supplies the
+opposite derivative signs on the two axes. The formal proof takes these
+metric limits on each incident chart, the open-rod determinant formula
+and signatures, and the continuous vanishing of the determinants at
+their endpoints. It derives both the native residue signs and ordinary
+balance for the same rod lists used in Theorem~\ref{thm:index}.
 \section{The exterior Gram estimates}\label{sec:exterior}
 
 Write \(v_i=(m_i,n_i)\) in the exterior angular basis, so that
@@ -1231,11 +1248,21 @@ uv run python scripts/general\_mixed\_controls.py\\
 uv run python scripts/general\_rod\_search.py -{}-check
 \end{quote}
 
-The machine-checked statements start with the finite spectral system.
-The application to a regular spacetime uses the orbit-space, boundary
-reduction, regularity and topology results cited in
-Section~\ref{sec:geometry}. The Lean results are provisional pending
-user review. Claude Code set up the study and transcribed the initial
+The declaration \texttt{regular\_metric\_horizon\_index} in
+\path{RegularMetricIndex.lean} starts with normalized rod data, symmetry
+off the nodes, boundary metric determinants and regular polar charts.
+\path{GeometricDataIndex.lean} identifies the scalar poles with the
+native transfer residues. \path{GeometricEndpoint.lean} proves the
+one-sided limit and sign at each endpoint, and \path{RegularAxisChart.lean}
+derives the corner slope relation when the metric components extend in
+the specified polar chart. Alternatively, the published regularity
+equations \cite[eqs.~(29)--(30)]{LTmod} directly supply the slopes for
+\texttt{geometric\_horizon\_index}, so applying that declaration requires
+no separate construction of the polar chart. Obtaining the normalized
+boundary data from a spacetime and identifying the horizon topology
+use the published results in Section~\ref{sec:geometry}.
+The draft awaits independent human review.
+Claude Code set up the study and transcribed the initial
 moduli equations. OpenAI Codex agents derived and reviewed arguments,
 implemented the Lean proofs and exact checks, and drafted this manuscript.
 
