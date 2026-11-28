@@ -20,6 +20,7 @@ import BlackLens.RodData
 import BlackLens.RodEndpointSigns
 import BlackLens.FiveRodStatic
 import BlackLens.FiveRodMatrices
+import BlackLens.FiveRodReductionCharges
 import BlackLens.FiveRodReductionFactors
 import BlackLens.FiveRodReductionEndpoints
 import BlackLens.FiveRodSliceBridge
