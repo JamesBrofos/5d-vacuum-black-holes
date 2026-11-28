@@ -1,10 +1,10 @@
-# Active split-ring study · 2026-11-28 21:06 UTC
+# Active split-ring study · 2026-11-28 21:13 UTC
 
 Started at 20:36:16 UTC, deadline 2026-11-29 04:36:16 UTC. Local branch `split-rings-2026-11-28` from `b7010bc`. [Active brief](briefs/2026-11-28-split-rings.md) · [Live report](REPORT-2026-11-28-split.md) · [Earlier report](REPORT-2026-11-28-rings.md) · [Result ledger](RESULTS.md)
 
 ## Open theorem
 
-Theorem S excludes fully balanced signed primitive split rings with at least three finite axes on the smaller exterior-pivot side against any nonempty opposite list. Both spins are nonzero and the open range is strictly between zero and 1/50 in horizon length. Orient the smaller side left. Its first finite generator is the opposite exterior and the next is diagonal. The first jump satisfies 1/2 < |z| < |τ| < 1. At seven rods only the winding-two minus turn at nonzero projected spin remains. [Three-corner theorem](notes/ring-split-first-time.md) · [Seven-rod reduction](notes/ring-singleton-first-time.md)
+Theorem S would exclude fully balanced signed primitive split rings with at least three finite axes on the smaller exterior-pivot side against any nonempty opposite list. Both spins are nonzero and the open range is strictly between zero and 1/50 in horizon length. Orient the smaller side left. Its first finite generator is the opposite exterior and the next is diagonal. The first jump satisfies 1/2 < |z| < |τ| < 1. At seven rods only the winding-two minus turn at nonzero projected spin remains. [Three-corner theorem](notes/ring-split-first-time.md) · [Seven-rod reduction](notes/ring-singleton-first-time.md)
 
 ## Established inputs
 
