@@ -296,6 +296,14 @@ import BlackLens.RingReversalSigned
 import BlackLens.RingEitherMomentumClassification
 import BlackLens.RingOneSpinFamily
 import BlackLens.RingOneSpinExteriorClassification
+import BlackLens.RingHorizonRowTransport
+import BlackLens.RingRepeatedAxisRow
+import BlackLens.RingHorizonInfinity
+import BlackLens.RingHorizonRowMoments
+import BlackLens.RingOneSidedHorizonMass
+import BlackLens.RingShiftedHorizonNorm
+import BlackLens.RingSixSpinBarrier
+import BlackLens.RingSixPressureDifference
 
 /-!
 # Black lens study
