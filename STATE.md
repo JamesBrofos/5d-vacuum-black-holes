@@ -19,6 +19,6 @@ The general matrix reduction covers all eight residues, both-end gauge limits an
 | Task | Status and next action |
 |---|---|
 | A | Lens theorem built in Lean for every n≠1. Transfer the winding-one axial proof to the original matrices. |
-| B | Winding-zero rate and exterior identification complete. Fresh review underway for two full-neighborhood relative-gap estimates at winding one. Both winding interiors now have exact exclusions. |
+| B | Winding-zero rate and exterior identification complete. Reviewed full-neighborhood √h rate at winding one, with explicit constants. Both winding interiors now have exact exclusions. |
 | C | Active. Port the singly spinning positive-winding and nonpositive-winding proofs to Lean and identify the exact matrix hypotheses needed for all windings. |
-| D | Queued. Extend the corner products to further finite rods, study the opposite order on the singly spinning slice, then return to unresolved two-spin cases. |
+| D | Active. Extend the corner products to further finite rods, study the opposite order on the singly spinning slice, then return to unresolved two-spin cases. |
