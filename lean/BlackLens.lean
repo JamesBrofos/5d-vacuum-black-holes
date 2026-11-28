@@ -153,6 +153,8 @@ import BlackLens.SameSideListChain
 import BlackLens.SameSideMatrixPolynomials
 import BlackLens.SameSidePolynomialDegree
 import BlackLens.SameSideChainTerminal
+import BlackLens.GeneralGramMinor
+import BlackLens.GeneralGramPrincipal
 
 /-!
 # Black lens study

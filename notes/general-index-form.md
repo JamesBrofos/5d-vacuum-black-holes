@@ -58,6 +58,10 @@ On \(S_R=(A_{d+1},\ldots,A_N,t_R)\) the upper decomposition gives the determinan
 \]
 In fact (4) makes the left sides of (5) and (6) equal. Under joint balance all ratios cancel, leaving the horizon bounds \(U_dH_+=L_{d+1}H_-\le1\). Empty lists are included. The two principal determinants and inequalities are checked on every exact example in the script, including two-spin Myers–Perry. The independently reviewed horizon interpolation gives \(I^2\le U_d L_{d+1}H_-H_+\). Multiplying (5) and (6) then proves the quantitative index inequality for every signed datum and \(|I|\le1\) at joint balance. [Horizon interpolation](general-horizon-form.md) · [Integrated theorem](general-index-theorem.md)
 
+## Lean principal-minor theorem
+
+For each side, the finite native column supports, pivots and moment identity imply the quantitative principal-minor estimate for arbitrarily many finite axes. Lean proves determinant monotonicity by adjoining nonnegative rank-one terms and applies triangular determinant formulas in the two decompositions. [Matrix lemma](../lean/BlackLens/GeneralGramMinor.lean) · [Exterior principal minor](../lean/BlackLens/GeneralGramPrincipal.lean)
+
 ## A lattice determinant as an orthogonal minor
 
 Take from the first basis \(e_L,m\) and the \(\sqrt{U_i}a_i\) with \(i<d\). Take from the second \(n,e_R\) and the \(\sqrt{L_j}b_j\) with \(j>d+1\). The mixed matrix is square. Its determinant squared is
