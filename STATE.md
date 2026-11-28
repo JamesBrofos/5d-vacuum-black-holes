@@ -2,12 +2,12 @@
 
 **Active.** The [dedicated brief](briefs/2026-11-28-ring-classification.md) runs from 17:10:30 UTC on 28 November through 03:10:30 UTC on 29 November 2026. The research branch is `rings-2026-11-28`, based on `10544b0`. At the user's separate request a specialist fast-forwarded local main to bubbles at that commit. [One-page report](REPORT-2026-11-28-rings.md) · [Ledger](RESULTS.md) · [Published geometric inputs](notes/trust-boundary.md)
 
-| Assignment | Work at 20:00 UTC |
+| Assignment | Work at 20:18 UTC |
 | --- | --- |
-| A | Resolve the finite positive-length higher-winding six-rod split. Couple the affine spin costs to the two pressures. |
-| B | Use the reviewed native time cofactors and signed partition to reconstruct horizon angular readings for unequal nonzero projected spins. |
-| C | Exercise exact and near cancellation, both winding extensions and larger winding in six- and seven-rod split charts. Certify the best signed controls and check the shared discovery guard. |
-| Director / D | Work on split-spin Lean estimates, exact-cancellation restrictions at both inner junctions, and verification of the discoveries and searches. |
+| A | Extend the all-winding six-rod proof to every split ring with two finite axes on the smaller-pivot side. |
+| B | Resolve arbitrary opposite chains facing one finite axis, starting on the zero-projected-spin sheet. |
+| C / Director | Search the exceptional seven-rod winding-two minus turn on and off exact cancellation, and derive the signed three-axis moment bounds. |
+| D | Check the arbitrary-count native split projected-spin theorem, its reflection and finite-axis spin estimates in Lean. |
 
 ## Established classification
 
@@ -19,4 +19,6 @@ Within the published regular analytic class of five-dimensional vacuum black hol
 
 ## Remaining split rings
 
-Any remaining diagram needs two nonzero spins, a populated finite axis list on **both** sides, at least three finite axes, a nonparallel horizon generator and normalized horizon length below 1/50. Its projected momentum is strictly smaller in magnitude than either exterior spin. At six rods the projected momentum must be nonzero. Both five-rod arrangements and the six-rod diagonal winding have been excluded. A fully collapsing sequence with all relative gaps tending to zero is excluded at every fixed nonzero six-rod winding, and at every fixed diagonal winding with more axes. Higher six-rod windings and split chains with four or more finite axes remain open at positive lengths. [Six-rod collapse](notes/ring-split-positive-collapse.md) · [Any-count diagonal collapse](notes/ring-finite-axis-spin.md) There has been no discovery-rule trigger. [Split spin cancellation](notes/ring-split-spin-cancellation.md) · [Six-rod diagonal exclusion](notes/ring-split-diagonal-exclusion.md) · [Split search](notes/ring-split-cancellation-search.md)
+Every primitive six-rod ring is excluded for both spins and arbitrary positive lengths, by the independently reviewed [six-rod hand proof](notes/ring-split-six-classification.md) and the one-sided Lean theorem. Any remaining diagram has at least seven rods, two nonzero spins, finite axes on both sides and normalized horizon length below 1/50. Its projected momentum has magnitude strictly smaller than either exterior spin. Already the two smooth balanced exterior corners force [strict spin ordering](notes/ring-split-spin-order.md).
+
+At zero projected momentum the two-plus-two seven-rod layout is excluded at every winding. The three-plus-one layout reduces to the winding-two minus turn with smaller outer pivot greater than two and a first spatial jump strictly between one half and one. A native targeted search is running; both stationary seven-rod layouts have interval-certified signed controls. No discovery-rule candidate has appeared. [Two-plus-two proof](notes/ring-seven-projected-zero.md) · [Three-plus-one reduction](notes/ring-three-one-projected-zero.md) · [Exact-ratio search](notes/ring-seven-zero-search.md)
