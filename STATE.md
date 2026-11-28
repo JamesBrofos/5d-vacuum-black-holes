@@ -1,6 +1,6 @@
 # Study state
 
-**Updated 01:25 UTC on 28 November 2026.** The original four-rod study and the [overnight brief](briefs/2026-11-27-overnight.md) are complete. No assignments are active. The overnight work is on `overnight-2026-11-27`, based on `main` at `5797d98`. [Morning report](REPORT-2026-11-28.md) · [Result register](RESULTS.md)
+**Updated 10:58 UTC on 28 November 2026.** The original four-rod study and the [overnight brief](briefs/2026-11-27-overnight.md) are complete. The joint-balance run is active on `joint-balance-2026-11-28` until 20:58:05 UTC or the budget threshold. The overnight work is on `overnight-2026-11-27`, based on `main` at `5797d98`. [Morning report](REPORT-2026-11-28-overnight.md) · [Result register](RESULTS.md)
 
 ## Four rods
 
@@ -21,3 +21,15 @@ Earlier steps established the static and singly spinning cases, the \(n=1\) cert
 ## Verification and budget
 
 The complete build passed. New main statements use only `propext`, `Classical.choice` and `Quot.sound`. The earlier approved steps used 17,602,006, 16,679,812, 36,631,857 and 15,538,894 recorded tokens respectively (86,452,569 total). The three-residue follow-up snapshot reached 91,353,100. Historic allocations totalled $50k, with no billed charges available. The overnight per-task counters and charges were unavailable from the permitted workspace and session interfaces. The four task allocations were 10M, 10M, 50M and 70M tokens under the 150M overall ceiling.
+
+## Assignments
+
+| Task | Assignment |
+| --- | --- |
+| A | Slice specialist, joint balance at n = 1 and j₂ = 0 using matrix symmetry |
+| B | Surface specialist, both corner equations at n = −3 through 4 |
+| D | Literature specialist, vacuum examples and their rod vectors |
+| C | Next free slot, eliminate the time potentials at general winding |
+| E | Five-rod reduction in Lean, split rod order, and the best remaining lead |
+
+[Active brief](briefs/2026-11-28-joint-balance.md) · [Current report](REPORT-2026-11-28.md)
