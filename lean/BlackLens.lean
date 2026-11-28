@@ -365,6 +365,11 @@ import BlackLens.RingReturnAngularBudgets
 import BlackLens.RingReturnTailCosts
 import BlackLens.RingReturnSpinCosts
 import BlackLens.RingFirstInteriorPressure
+import BlackLens.RingNativeTimePartitions
+import BlackLens.RingMeasuredSpinDifferences
+import BlackLens.RingReflectedTimeMeasures
+import BlackLens.RingDoubletonWitness
+import BlackLens.RingTerminalShiftedReading
 import BlackLens.RingFiveRodClassification
 import BlackLens.RingSplitLongWitness
 import BlackLens.RingSixPressureReadings
