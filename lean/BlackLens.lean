@@ -14,6 +14,7 @@ import BlackLens.LensCertificate
 import BlackLens.LensNormalization
 import BlackLens.Nonexistence
 import BlackLens.ExceptionalBound
+import BlackLens.RodMatrices
 
 /-!
 # Black lens study
