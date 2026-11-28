@@ -1,14 +1,13 @@
 # Study state
 
-**Updated 16:52 UTC on 28 November 2026.** Working branch `bubbles`, based on local main at `e85e771`. The sphere write-up was delivered separately. [Study report](REPORT-2026-11-28-bubbles.md) · [Signed rod system](notes/general-conjecture.md) · [Geometric inputs](notes/trust-boundary.md)
+**Active 17:10:30 UTC on 28 November 2026.** Working branch `rings-2026-11-28`, from `10544b0`. Target R asks whether a fully balanced single horizon of index zero necessarily has exactly one finite axis. The [current brief](briefs/2026-11-28-ring-classification.md) runs through 03:10:30 UTC on 29 November. [Current report](REPORT-2026-11-28-rings.md). [Study report](REPORT-2026-11-28-bubbles.md) · [Signed rod system](notes/general-conjecture.md) · [Geometric inputs](notes/trust-boundary.md)
 
-| Assignment | Completed in this step |
+| Assignment | Current work |
 | --- | --- |
-| Sphere | Reviewed strictness, equality and controls. Identified the physical comparison data and separated rotating and static uniqueness. |
-| Five-rod ring | Closed the remaining unequal-length split case with arbitrary spins, at every positive horizon length. |
-| General ring | Derived exterior-corner restrictions for arbitrary split lists, the horizon-length exclusion for every placement with two or more axes, and the remote angular residue identity. |
-| Numerical search | Continued unequal two-spin split rings down to \(h=1/256000\), monitoring both absolute and relative balance. Two saved controls have interval enclosures. |
-| Director | Independent proof reviews complete. Full Lean build passed in 3,627 jobs. |
+| A | Exact balanced ring family, quantities it saturates and the first interior corner of a split chain. |
+| B | Small-positive-horizon limits, especially one-sided returning chains. |
+| C | Enumerate and search surviving six- and seven-rod diagrams, with the shared discovery rule. |
+| Director / D | Family controls, independent checks, raw-system Lean exclusions, combinatorics and review. |
 
 ## Results
 
