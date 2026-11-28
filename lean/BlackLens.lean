@@ -74,6 +74,10 @@ import BlackLens.FiveRodNegativeClearing
 import BlackLens.FiveRodNegativeElimination
 import BlackLens.FiveRodNegativeWinding
 import BlackLens.FiveRodWindingExamples
+import BlackLens.SameSideMatrices
+import BlackLens.SameSideCoefficients
+import BlackLens.SameSideOuterMoment
+import BlackLens.SixRodWitness
 
 /-!
 # Black lens study
