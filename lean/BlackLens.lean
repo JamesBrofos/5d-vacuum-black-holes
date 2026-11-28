@@ -48,6 +48,7 @@ import BlackLens.FiveRodWindingMatrices
 import BlackLens.FiveRodTwoSignControl
 import BlackLens.FiveRodTimePressure
 import BlackLens.FiveRodExtremalExteriorWitness
+import BlackLens.FiveRodWindingSlice
 
 /-!
 # Black lens study
