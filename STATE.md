@@ -27,4 +27,4 @@ The primitive search has 174 eligible final fits among 528 on eight layouts; ano
 
 A vanishing asymptotic angular momentum excludes extra ring axes at any count, in any placement, by the independently reviewed [native time-jump induction](notes/ring-one-spin-terminal-jump.md). The remaining six-rod one-sided two-spin case reduces to a single pattern, \(L,H,L,(1,1),L,R\), up to reflections. See [penultimate lattice proof and collapse estimates](notes/ring-interior-one-side.md).
 
-Split rings with a solitary axis parallel to the opposite exterior generator are excluded at any spin and any positive length. Their simultaneous all-length relatively balanced collapse is excluded as well. [Reviewed proof](notes/ring-split-solitary-parallel.md)
+Every fully balanced split ring needs |v·j|<min(|j₁|,|j₂|), excluding both exterior directions for the common horizon cycle v at any count. [All-count proof](notes/ring-split-spin-cancellation.md). In the solitary parallel class, relatively balanced collapse is also excluded. [Reviewed proof](notes/ring-split-solitary-parallel.md)
