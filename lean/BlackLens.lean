@@ -248,6 +248,9 @@ import BlackLens.RingExteriorRayleigh
 import BlackLens.RingExteriorNative
 import BlackLens.RingExteriorTerminal
 import BlackLens.RingOneSidedBridge
+import BlackLens.RingRetainedTimePole
+import BlackLens.RingPenultimateHorizon
+import BlackLens.RingOneSidedHorizon
 import BlackLens.PrimitiveRingChainWitness
 import BlackLens.TwoSpinRingWitness
 import BlackLens.PublishedExampleWitnesses

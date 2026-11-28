@@ -55,6 +55,17 @@ private theorem exteriors (d : GeneralTransfer.Data) (h : Signed d) (inner : Lis
     change (⟨_,0,(-p.alpha,-d.totalJump 2 1),(0,0)⟩ : R) = _
     rw [ar]
 
+/-- The source, terminal, and every intermediate junction are in the same order. -/
+theorem corners (d : GeneralTransfer.Data) (h : Signed d) (inner : List R) (last : R)
+    (hl : d.leftAxes = []) (hr : d.rightAxes = inner ++ [last]) :
+    (chain d inner last).corners = d.corners := by
+  let p := chain d inner last
+  obtain ⟨ll,rr⟩ := exteriors d h inner last hl hr
+  have finite : p.finite = d.finite := by simp [p,chain,Chain.Data.finite,Chain.Data.axes,
+    Data.finite,hl,hr,Chain.Data.H,Data.H,Chain.Data.charges,Data.charges]
+  rw [Chain.source_corners,show (chain d inner last).finite = d.finite from finite,ll,rr]
+  rfl
+
 theorem signed (d : GeneralTransfer.Data) (h : Signed d) (inner : List R) (last : R)
     (hl : d.leftAxes = []) (hr : d.rightAxes = inner ++ [last]) :
     Chain.Signed (chain d inner last) := by
@@ -62,9 +73,7 @@ theorem signed (d : GeneralTransfer.Data) (h : Signed d) (inner : List R) (last 
   obtain ⟨ll,rr⟩ := exteriors d h inner last hl hr
   have l' : p.L = d.L := ll
   have r' : p.right = d.right := rr
-  have finite : p.finite = d.finite := by simp [p,chain,Chain.Data.finite,Chain.Data.axes,
-    Data.finite,hl,hr,Chain.Data.H,Data.H,Chain.Data.charges,Data.charges]
-  have cc : p.corners = d.corners := by rw [Chain.source_corners,finite,l',r']; rfl
+  have cc : p.corners = d.corners := corners d h inner last hl hr
   have axes (a : R) (ha : a ∈ p.axes) : Chain.NormalAxis a :=
     h.axes _ (by simpa [Data.axes,hl,hr,p,chain,Chain.Data.axes] using ha)
   have hA : d.A = 0 := by simp [Data.A,hl,Chain.lastY]
@@ -128,17 +137,11 @@ theorem balanced_terminal (d : GeneralTransfer.Data) (h : Signed d) (balance : d
     (smooth : |v.det exteriorR| = 1) : v.x = 0 := by
   let p := chain d inner last
   have hs : Chain.Signed p := signed d h inner last hl hr
-  obtain ⟨ll,rr⟩ := exteriors d h inner last hl hr
-  have finite : p.finite = d.finite := by simp [p,chain,Chain.Data.finite,Chain.Data.axes,
-    Data.finite,hl,hr,Chain.Data.H,Data.H,Chain.Data.charges,Data.charges]
-  have corners : d.corners = p.before ++ [p.terminal] := by
-    change d.corners = p.corners
-    rw [Chain.source_corners,finite,show p.L = d.L from ll,show p.right = d.right from rr]
-    rfl
+  have cut : d.corners = p.before ++ [p.terminal] := (corners d h inner last hl hr).symm
   have endPos := Chain.canonical_positive p hs
   have coord : d.A = 0 := by simp [Data.A,hl,Chain.lastY]
   have horizon : d.B = p.h := by simp [Data.B,coord,p,chain,Chain.Data.h,Chain.Data.charges,Data.h,Data.charges]
-  have gap := balance p.before p.terminal [] corners
+  have gap := balance p.before p.terminal [] cut
     (by change p.Z ≠ d.A; rw [coord]; exact endPos.2.1.ne')
     (by change p.Z ≠ d.B; rw [horizon,(Chain.upper_positions p).2]; linarith [endPos.1])
   apply Chain.balanced_final_direction p hs v hx hy smooth
