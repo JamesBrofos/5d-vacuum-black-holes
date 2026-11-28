@@ -6,7 +6,7 @@ For an axis with rod vector (a,b), choose a primitive complement (u,v) such that
 
 The original common-endpoint transfers from (106) and (119) give all three spectral skew entries at every pole, both lower gauge entries of each finite rod and the two incident residues at each pole. Every axis–axis corner enters the joint balance test. The axis lower and upper signs are respectively positive and negative, with both signs reversed on the horizon. The discovery test uses positive lengths, all endpoint signs, spectral symmetry within 10⁻⁸ and absolute relative gap below 10⁻⁸ at every axis–axis corner. A candidate halts the search for independent interval verification of the original equations and the determinant signs on all complete open rods.
 
-The signed and balanced four-rod ring at index zero and the signed six-rod static lens with vectors (2,1),(1,1),(0,1) serve as controls.  [General vacuum solution, equations (106), (119), (143)–(147), (207), (212), (214)](../references/lucietti-tomlinson-2020/paper.pdf)
+The signed and balanced four-rod ring at index zero and the signed six-rod static lens with vectors (2,1),(1,1),(0,1) serve as controls.  [General vacuum solution, equations (106), (119), (143)–(147), (207), (212), (214)](https://arxiv.org/abs/2008.12761)
 
 ## Exact controls and numerical protocol
 
@@ -22,7 +22,7 @@ The first 216 numerical trials completed. Fourteen labelled diagrams produced at
 
 ## Completed survey
 
-All 3,672 distinct diagram–seed pairs completed, with 204 trials per diagram. The two original extended workers stopped after partial output. The director resumed the missing deterministic keys at repetitions 31 and 32. `uv run python scripts/general_rod_search.py --summary --repetitions 204` reads the original and resumed logs, checks coverage and any duplicate keys, and reevaluates the original equations, residue signs and gap vector at each diagram’s best saved rotating point.
+All 3,672 distinct diagram–seed pairs completed, with 204 trials per diagram. The two original extended workers stopped after partial output. The director resumed the missing deterministic keys at repetitions 31 and 32. `uv run python scripts/general_rod_search.py --summary --repetitions 204` reads the original and resumed logs, checks coverage and any duplicate keys, checks the full-rod numerical signs of every signed rotating stage, and reevaluates the original equations, residue signs and gap vector at each diagram’s best saved rotating point. The Bernstein subdivision test checks every internal split point for strict positivity. Its failure control has a double zero at the midpoint.
 
 Across 1,071,910 real optimizer evaluations, no point triggered the discovery test. Of the 14,688 recorded stages, 1,915 met all signed unbalanced equations within the stated tolerance. These include 981 rotating stage points in 846 distinct trials, on all 18 diagrams. Both angular momenta have absolute value greater than 10⁻¹⁰ at every such rotating point. All 981 passed the numerical Bernstein test on every full open rod. The solver reached its iteration limit in 3,812 of the 14,688 fits. Many other points failed spectral symmetry, the lower gauges or strict signs. The minima below range over the signed rotating stages only and carry no claim of global optimality.
 

@@ -212,6 +212,8 @@ def positive_bernstein(b, exact=False, depth=0):
     while len(row)>1:
         row = (row[1:]+row[:-1])/2
         left.append(row[0]); right.append(row[-1])
+    if left[-1] <= tol:
+        return False
     return (positive_bernstein(np.array(left),exact,depth+1)
             and positive_bernstein(np.array(right[::-1]),exact,depth+1))
 
@@ -275,6 +277,7 @@ def exact_checks():
         pass
     else:
         raise AssertionError('accepted nonunimodular corner')
+    assert not positive_bernstein(np.array([q(1),q(-1),q(1)]),exact=True)
     print('Exact ring, signed lens, two signed Weyl, and two off-shell rotating controls passed.',flush=True)
 
 
@@ -455,6 +458,11 @@ def summarize(output, seed, repetitions):
         totals['evals']+=sum(job['evaluations'] for job in trials)
         totals['signed_any']+=len(signed)
         totals['signed_rot']+=len(rot)
+        checker=Kernel(diagram)
+        for _,_,stage in rot:
+            fresh=checker.signatures(checker.evaluate(stage['parameters']))
+            if bool(all(fresh)) != stage['open_rods']:
+                raise ValueError(f'open-rod signature mismatch in {diagram.name}')
         totals['open_rot']+=sum(s['open_rods'] for _,_,s in rot)
         totals['rot_trials']+=len({job['rep'] for job,_,_ in rot})
         totals['solver_limited']+=sum(fit['termination']==0 for job in trials for fit in job['fits'])
