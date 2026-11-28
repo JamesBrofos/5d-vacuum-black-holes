@@ -135,6 +135,12 @@ import BlackLens.FiveRodExtremalSecondSpin
 import BlackLens.FiveRodExtremalNearby
 import BlackLens.FiveRodExtremalTwoSpinSequences
 import BlackLens.SixRodPositiveWitness
+import BlackLens.FiveRodOriginalCubics
+import BlackLens.FiveRodOpenRodCertificates
+import BlackLens.FiveRodOpenRodEndpoints
+import BlackLens.FiveRodOpenRodContinuity
+import BlackLens.FiveRodExtremalMiddle
+import BlackLens.FiveRodExtremalOpenSequences
 
 /-!
 # Black lens study

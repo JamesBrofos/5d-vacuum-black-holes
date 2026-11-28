@@ -14,12 +14,13 @@
 
 **Backlog.** For arbitrary primitive same-side rods the corner product is the squared lattice determinant times the pressure at the cumulative length. A nonzero terminal slope obstructs outer balance when both terminal vector components are nonzero. The six-rod slopes 2,1,0 cannot jointly balance on the single-spin slice. A 3,245-row two-spin survey found no candidate. [Six-rod theorem](notes/six-rod-singly-spinning.md) The opposite order excludes joint balance on both single-spin slices, for all slope pairs. These are independently reviewed exact results. [General chains](notes/axis-corner-unimodular.md) · [Small horizons](notes/six-rod-terminal-zero.md) · [Opposite order](notes/five-rod-split-one-spin.md)
 
-**Run in progress.** 12:05:01–22:05:01 UTC on `two-spin-2026-11-28`, based at `b373bc4`, brief and independent checker in `bcb9e0d`. Main theorem `708fd99`, quantitative bound `4df2b0d`, single-spin ports `59b1a25` and `3ee1e4a`, general chains `7fcce1f`, all-order proof `7e1483c`, split Lean theorem `2953a9e`. The complete primitive same-side theorem and the signed winding-one sharp sequences have passed the full build. Work continues on the exceptional six-rod case and the boundary geometry. [Commit record and research log](log/2026-11-28.md#two-spin-run)
+**Handoff to the general conjecture.** 12:05:01–22:05:01 UTC on `two-spin-2026-11-28`, based at `b373bc4`, brief and independent checker in `bcb9e0d`. Main theorem `708fd99`, quantitative bound `4df2b0d`, single-spin ports `59b1a25` and `3ee1e4a`, general chains `7fcce1f`, all-order proof `7e1483c`, split Lean theorem `2953a9e`. Primitive same-side theorem `6482a87`, fixed-velocity examples `1447c1e`, winding-two boundary obstruction `f15c6fc` and six-rod one-spin result `1331ecf`. The signed winding-one sequences now satisfy all five open-rod inequalities in Lean. The user redirected the remaining time to the [general conjecture](REPORT-2026-11-28-general.md). [Commit record and research log](log/2026-11-28.md#two-spin-run)
 
-| Task | Wall time through 13:15 UTC | Uncached input | Output | Total including cached input |
+| Task | Wall time through 13:42 UTC | Uncached input | Output | Total including cached input |
 |---|---:|---:|---:|---:|
-| A | 34 min | 271,277 | 123,012 | 20,805,425 |
-| B | 70 min | 482,788 | 126,941 | 22,315,201 |
+| A | 37 min active | 271,277 | 123,012 | 20,805,425 |
+| B | 97 min | 846,628 | 267,951 | 43,787,859 |
 | C | 53 min | 283,008 | 157,936 | 35,980,400 |
-| D | 43 min | 524,590 | 267,297 | 50,572,495 |
-| Shared direction and cross-task proofs | 70 min | 470,168 | 222,254 | 56,249,286 |
+| D | 70 min | 802,067 | 387,903 | 69,859,154 |
+| Shared direction and cross-task proofs | 97 min | 1,179,784 | 591,054 | 148,451,030 |
+| **Total** | **97 min elapsed** | **3,382,764** | **1,527,856** | **318,883,868** |
