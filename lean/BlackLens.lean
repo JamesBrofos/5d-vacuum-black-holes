@@ -411,6 +411,7 @@ import BlackLens.RingSplitLeftMeasuredNorm
 import BlackLens.RingSplitSharpReturn
 import BlackLens.RingSplitSmallTimeExclusion
 import BlackLens.RingTheoremS
+import BlackLens.RingPomeranskySenkovFamily
 
 /-!
 # Black lens study
