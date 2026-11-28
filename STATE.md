@@ -1,10 +1,10 @@
-# Active split-ring study · 2026-11-28 21:22 UTC
+# Active split-ring study · 2026-11-28 21:30 UTC
 
 Started at 20:36:16 UTC, deadline 2026-11-29 04:36:16 UTC. Local branch `split-rings-2026-11-28` from `b7010bc`. [Active brief](briefs/2026-11-28-split-rings.md) · [Live report](REPORT-2026-11-28-split.md) · [Earlier report](REPORT-2026-11-28-rings.md) · [Result ledger](RESULTS.md)
 
-## Open theorem
+## Current theorem
 
-Theorem S would exclude fully balanced signed primitive split rings with at least three finite axes on the smaller exterior-pivot side against any nonempty opposite list. Both spins are nonzero and the open range is strictly between zero and 1/50 in horizon length. Orient the smaller side left. Its first finite generator is the opposite exterior and the next is diagonal. The first jump satisfies 1/2 < |z| < |τ| < 1. At seven rods only the winding-two minus turn at nonzero projected spin remains. [Three-corner theorem](notes/ring-split-first-time.md) · [Seven-rod reduction](notes/ring-singleton-first-time.md)
+An independently reviewed hand proof of Theorem S excludes fully balanced signed primitive split rings with at least three finite axes on the smaller exterior-pivot side against any nonempty opposite list. Both spins are nonzero and the open range is strictly between zero and 1/50 in horizon length. Orient the smaller side left. Its first finite generator is the opposite exterior and the next is diagonal. The first jump satisfies 1/2 < |z| < |τ| < 1. At seven rods only the winding-two minus turn at nonzero projected spin remains. [Three-corner theorem](notes/ring-split-first-time.md) · [Seven-rod reduction](notes/ring-singleton-first-time.md)
 
 ## Established inputs
 
@@ -12,7 +12,7 @@ The native Lean results exclude lenses, spheres with extra axes, all one-sided i
 
 ## Assignments and handoff
 
-- **A · Theorem S.** The doubleton identifies the diagonal with the horizon neighbor. On longer lists its spin discrepancy has ordinary contributions between the second corner and the horizon. Independent review verified the replacement bound on their signed sum. Control the remaining j₂+zj₁ and the amount of mass that can lie before the next balanced node. Independent review verified E_R > 10⁻⁹ and a uniform positive lower bound on the total span. A proposed complete hand proof, using the first and second finite generators in complementary pressure ranges, is with a fresh skeptic. [Proposed all-count proof](notes/ring-split-all-pressure.md) [Proposed mixed cost](notes/ring-split-first-mixed-cost.md)
-- **B · Lean.** Five rods and all three inherited drafts are complete. Native weighted angular periods and arbitrary opposite-list pressures now build. Assemble the two signed spin costs and the small-diagonal branch for the arbitrary-opposite doubleton, then the remaining native exclusions. No existing module in lean/BlackLens/ may be edited.
-- **C · Reviews and search.** The seven-rod projection-gap proof passed independent review. Independent interval checks verified both three-corner enclosures and found their smaller pivot on the singleton right. Matched searches and 24 edge paths gave worst-corner relative gaps 0.367600 at seven rods and 0.377336 at eight, with large raw gaps. Continue minimizing directly on the signed lower-gauge system. [Previous controls](notes/ring-three-one-search-pause.md)
-- **Director.** Keep report and ledger current, commit each verified result and run all three independent checks at the final tip. Assemble the classification only after S is proved and formalized.
+- **A · Theorem S.** Independently reviewed hand proof complete, including the arbitrary-opposite doubleton. Formalize the two pressure ranges and their exact cutoff. [All-count proof](notes/ring-split-all-pressure.md)
+- **B · Lean.** All five-rod placements and three inherited drafts build. Both measured spin inequalities, the reflected time measure and exact 2+3 and 4+1 controls build. Work on the two-corner Schur estimate, exterior shifted estimates and native alignment.
+- **C · Reviews and search.** The seven-rod projection-gap proof passed independent review. Independent interval checks verified both three-corner enclosures and found their smaller pivot on the singleton right. Direct minimax refinement lowered the eight-rod sample to 0.259990 against 0.324961 at seven, with large raw gaps. Continue minimizing directly on the signed lower-gauge system. [Previous controls](notes/ring-three-one-search-pause.md)
+- **Director.** Derive the first three native angular rows, their affine contraction and both finite-generator spin inequalities. Keep the report and ledger current. Assemble the classification only after S is proved and formalized.
