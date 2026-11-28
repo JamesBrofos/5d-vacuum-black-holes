@@ -351,6 +351,7 @@ import BlackLens.RingSplitTwoPressures
 import BlackLens.RingSplitCappedEndpoint
 import BlackLens.RingSplitCappedEllipse
 import BlackLens.RingSpatialRowFirstCorrection
+import BlackLens.RingSpatialPeriodRows
 import BlackLens.RingSixPressureReadings
 import BlackLens.RingSixJumpBound
 import BlackLens.RingTerminalPressureSeparation
