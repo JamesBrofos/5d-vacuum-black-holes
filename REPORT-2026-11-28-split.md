@@ -8,4 +8,6 @@ Started 2026-11-28 at 20:36:16 UTC. Deadline 2026-11-29 at 04:36:16 UTC. Local b
 
 **Reviewed hand proof with exact computation.** On the remaining seven-rod turn, full balance requires \(\lvert2j_1+j_2\rvert/\sqrt{T}\ge\max(X,B)>j_1^2/1024\). An independent calculation covered 11,558 rational boxes and recovered the signed horizon corrections on both spin sheets. The result controls the normalized projection even as the horizon length shrinks. [Review and controls](notes/ring-seven-projection-gap-review.md)
 
-**Numerical.** The two inherited three-corner balances are in independent review. A comparison of smallest observed worst-corner gaps at seven and eight rods is in progress.
+**Exact interval computation.** The two inherited roots balance all three corners on the **larger-pivot side**. Independent enclosures certify both spin-projection signs and all seven open rods. The fourth relative gaps are 0.732747 and 0.771290, with raw gaps 10.289566 and 2.530577. [Enclosures](notes/ring-three-corner-enclosure-review.md)
+
+**Numerical.** In 192 starts per count the smallest worst-corner relative gaps were 0.462412 at seven rods and 0.578826 at eight. Six fixed-horizon refinements reached 0.442980 and 0.443741 respectively. These samples show no decrease toward zero. Further searches and interval replays are in progress.

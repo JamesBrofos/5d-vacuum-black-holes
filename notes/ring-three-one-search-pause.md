@@ -1,4 +1,6 @@
-Unfinished: The split seven-rod winding-two search stopped at the user's pause. Two partial-balance roots have interval enclosures. Independent review of these searches and controls is pending.
+# Winding-two split search at the November 28 pause
+
+**Numerical search with two independently verified interval enclosures.** A separate contraction and direct spectral calculation verified both signs of the projected spin, exact balance of the three left corners, and all seven open-rod signatures. In both boxes the singleton on the right has the smaller exterior pivot. [Independent review](ring-three-corner-enclosure-review.md)
 
 The targeted fits sought the exceptional chart with \(1/2<z<\tau<1\), on both signs of \(2+j_2/j_1\) and on the exact zero sheet. The three saved files contain 17 negative, 12 positive and 18 zero-sheet stages, respectively; 14, 8 and 13 terminal points attained the window. Their best maximum relative gaps **within** the window were 0.477121, 0.513035 and 0.477117. No discovery-rule event occurred. Counts exclude interrupted stages and an exploratory run whose interval straddled exact cancellation. [Driver](../scripts/ring_three_one_turn_search.py)
 
