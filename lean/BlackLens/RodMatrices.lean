@@ -111,11 +111,6 @@ def otherFactors (p : Params) (i : Junction) (x : ℝ) : ℝ :=
 def residue (n : ℝ) (p : Params) (a : Rod) (i : Junction) : ℝ :=
   numerator n p a (endpoint p i) 2 2 / (2 * otherFactors p i (endpoint p i))
 
-/-- Multiply out a matrix entry at constant indices. -/
-macro "rod_entries" : tactic =>
-  `(tactic| simp [Matrix.mul_apply, Fin.sum_univ_three, Matrix.one_apply,
-    Matrix.smul_apply, Matrix.transpose_apply, Matrix.neg_apply, smul_eq_mul])
-
 theorem basis_cancel (n : ℝ) (p : Params) (a : Rod) :
     basisInv n p a * basis n p a = 1 ∧ basis n p a * basisInv n p a = 1 := by
   cases a <;> constructor <;> ext i j <;> fin_cases i <;> fin_cases j <;>
@@ -148,42 +143,58 @@ theorem block_inverse (n : ℝ) (p : Params) (a : Rod) (b : ℝ × ℝ) {y : ℝ
 /-- Expanded entries of the forward polynomial transfer. -/
 def forwardFormula (n : ℝ) (p : Params) (i : Junction) (x : ℝ) : Mat :=
   let y := x - endpoint p i
+  let h := lamH p
+  let fL1 := -p.w2 * p.j1 - p.f1
+  let fR1 := p.w1 * p.j2 - n * (p.lamD + n * p.f1)
   match i with
-  | .first => !![-y ^ 2, -p.w1 * y * (y + 1), p.f0 - p.w2 * y * (y + 1) - p.w2;
-        0, y, p.f1 + p.j1 * p.w2;
-        0, 0, -1]
-  | .second => !![p.j1 * p.w1 + p.j2 * p.w2 - 1, n * p.w2 * (y + 1) * (-p.j1 * p.w1 - p.j2 * p.w2 + y + 1) - p.w1 * y - p.w1 * (-p.j1 * p.w1 - p.j2 * p.w2 + 1), p.w2 * y * (-p.j1 * p.w1 - p.j2 * p.w2 + y + 1);
-        -p.j1, p.j1 * n * p.w2 * (y + 1) - p.j1 * p.w1 + y, p.j1 * p.w2 * y;
-        -p.j2, -p.j2 * p.w1 + n * (y + 1) * (p.j2 * p.w2 - y), y * (p.j2 * p.w2 - y)]
-  | .third => !![y, p.f0 * n * y + p.f0 * (p.j2 * p.w1 - n * (p.f1  *  n + p.lamD)) - y * (p.f0 * n - p.w1), -p.f0;
-        0, p.f1 * (p.j2 * p.w1 - n * (p.f1  *  n + p.lamD)) + y * (p.f1 * n - y), -p.f1;
-        0, n * y * (-p.f1 * n + y + 1) + (-p.f1 * n + 1) * (p.j2 * p.w1 - n * (p.f1  *  n + p.lamD)), p.f1 * n - 1]
+  | .first =>
+    !![-y^2, -p.w1 * y * (y + 1), p.f0 - p.w2 - p.w2 * y * (y + 1);
+       0, y, -fL1;
+       0, 0, -1]
+  | .second =>
+    !![-h, (n * p.w2 * (y + 1) - p.w1) * (h + y), p.w2 * y * (h + y);
+       -p.j1, p.j1 * (n * p.w2 * (y + 1) - p.w1) + y, p.j1 * p.w2 * y;
+       -p.j2, -p.j2 * p.w1 + n * (y + 1) * (p.j2 * p.w2 - y), y * (p.j2 * p.w2 - y)]
+  | .third =>
+    !![y, p.w1 * y + p.f0 * fR1, -p.f0;
+       0, p.f1 * fR1 + y * (n * p.f1 - y), -p.f1;
+       0, n * y * (y + 1 - n * p.f1) + (1 - n * p.f1) * fR1, n * p.f1 - 1]
 
 theorem forwardNum_eq (n : ℝ) (p : Params) (i : Junction) (x : ℝ) :
     forwardNum n p i x = forwardFormula n p i x := by
   cases i <;> ext r c <;> fin_cases r <;> fin_cases c <;>
     simp [forwardNum, forwardFormula, adjBlock, block, basis, basisInv, adjCore, core,
-      lower, upper, lowerPotential, upperPotential] <;> ring_nf
+      lower, upper, lowerPotential, upperPotential, lamH] <;> ring_nf
 
 /-- Expanded entries of the backward polynomial transfer. -/
 def backwardFormula (n : ℝ) (p : Params) (i : Junction) (x : ℝ) : Mat :=
   let y := x - endpoint p i
+  let h := lamH p
+  let fL1 := -p.w2 * p.j1 - p.f1
+  let fR0 := n * p.f0 - p.w1
+  let fR1 := p.w1 * p.j2 - n * (p.lamD + n * p.f1)
   match i with
-  | .first => !![-1, -p.w1 * (y + 1), -p.f0 - p.w1 * (p.f1 + p.j1 * p.w2) * (y + 1) + p.w2 * y * (y + 1) + p.w2;
-        0, y, y * (p.f1 + p.j1 * p.w2);
-        0, 0, -y ^ 2]
-  | .second => !![-y * (-p.j1 * p.w1 - p.j2 * p.w2 + y), -p.w1 * y * (-p.j1 * p.w1 - p.j2 * p.w2 + y + 1), -p.w2 * y * (-p.j1 * p.w1 - p.j2 * p.w2 + y + 1);
-        -p.j1 * y, -y * (p.j1 * p.w1 - 1), -p.j1 * p.w2 * y;
-        p.j1 * n * (y + 1) + p.j2, p.j2 * p.w1 + n * (y + 1) * (p.j1 * p.w1 - 1), p.j1 * n * p.w2 * (y + 1) + p.j2 * p.w2 - 1]
-  | .third => !![y, -p.f0 * n * y + (p.f0 * n - p.w1) * (p.f1 * n - 1), -p.f0 * y + p.f1 * (p.f0 * n - p.w1);
-        0, p.f1 * n - 1, p.f1;
-        0, -n * y * (-p.f1 * n + y + 1) + (p.f1 * n - 1) * (p.j2 * p.w1 - n * (p.f1  *  n + p.lamD)), p.f1 * (p.j2 * p.w1 - n * (p.f1  *  n + p.lamD)) - y * (-p.f1 * n + y)]
+  | .first =>
+    !![-1, -p.w1 * (y + 1), p.w2 - p.f0 + (p.w1 * fL1 + p.w2 * y) * (y + 1);
+       0, y, -y * fL1;
+       0, 0, -y^2]
+  | .second =>
+    !![-y * (h + y - 1), -p.w1 * y * (h + y), -p.w2 * y * (h + y);
+       -p.j1 * y, y * (1 - p.j1 * p.w1), -p.j1 * p.w2 * y;
+       p.j1 * n * (y + 1) + p.j2, p.j2 * p.w1 + n * (y + 1) * (p.j1 * p.w1 - 1),
+       p.j1 * n * p.w2 * (y + 1) + p.j2 * p.w2 - 1]
+  | .third =>
+    !![y, -p.f0 * n * y + fR0 * (n * p.f1 - 1), -p.f0 * y + p.f1 * fR0;
+       0, n * p.f1 - 1, p.f1;
+       0, -n * y * (y + 1 - n * p.f1) + (n * p.f1 - 1) * fR1,
+       p.f1 * fR1 - y * (y - n * p.f1)]
 
 theorem backwardNum_eq (n : ℝ) (p : Params) (i : Junction) (x : ℝ) :
     backwardNum n p i x = backwardFormula n p i x := by
   cases i <;> ext r c <;> fin_cases r <;> fin_cases c <;>
     simp [backwardNum, backwardFormula, adjBlock, block, basis, basisInv, adjCore, core,
-      lower, upper, lowerPotential, upperPotential] <;> ring_nf <;> simp
+      lower, upper, lowerPotential, upperPotential, lamH] <;> ring_nf
+  simp
 
 private theorem block_left (n : ℝ) (p : Params) (a : Rod) (b : ℝ × ℝ) {y : ℝ} (hy : y ≠ 0) :
     (block n p a b y)⁻¹ * block n p a b y = 1 := by
@@ -209,6 +220,29 @@ private theorem transition_fraction (n : ℝ) (p : Params) (i : Junction) {x : �
   constructor <;> simp only [transition, reverseTransition, forwardNum, backwardNum,
     block_inverse _ _ _ _ hy, Matrix.smul_mul]
 
+theorem transition_at (n : ℝ) (p : Params) (i : Junction) (k : ℝ) :
+    transition n p i (2*k) =
+      (X n p (lower i) (lowerPotential p i) (endpoint p i / 2) k)⁻¹ *
+        X n p (upper i) (upperPotential n p i) (endpoint p i / 2) k := by
+  simp only [transition, X, show 2 * (k - endpoint p i / 2) = 2*k - endpoint p i by ring]
+
+theorem infinity_inverse : infinityMatrix⁻¹ = infinityMatrix := by
+  apply Matrix.inv_eq_left_inv
+  ext i j
+  fin_cases i <;> fin_cases j <;> norm_num [infinityMatrix, Matrix.one_apply]
+
+/-- Products (10)–(11) in the notation of the 2021 paper and the transition order of 2020. -/
+theorem F_source_products (n : ℝ) (p : Params) (a : Rod) {x : ℝ}
+    (hx : ∀ i, x - endpoint p i ≠ 0) :
+    let P := fun i => transition n p i x
+    F n p a x = match a with
+      | .left => -infinityMatrix⁻¹ * (P .first * P .second * P .third)ᵀ
+      | .horizon => -((P .first)⁻¹ * infinityMatrix⁻¹) * (P .second * P .third)ᵀ
+      | .finite => -((P .first * P .second)⁻¹ * infinityMatrix⁻¹) * (P .third)ᵀ
+      | .right => -((P .first * P .second * P .third)⁻¹ * infinityMatrix⁻¹) := by
+  cases a <;> simp only [F, product, infinity_inverse, Matrix.mul_inv_rev, Matrix.mul_assoc,
+    transition_inverse _ _ _ (hx _)]
+
 /-- Ordinary and cleared transfer products agree away from the three junctions. -/
 theorem adaptedF_fraction (n : ℝ) (p : Params) (a : Rod) {x : ℝ}
     (hx : ∀ i, x - endpoint p i ≠ 0) :
@@ -229,6 +263,12 @@ theorem regularized_fraction (n : ℝ) (p : Params) (a : Rod) (i : Junction)
   cases i <;> dsimp only [otherFactors, commonDen] <;>
     field_simp [hx .first, hx .second, hx .third]
 
+/-- The denominator left after cancelling the pole is nonzero at its junction. -/
+theorem otherFactors_ne_zero (p : Params) (hh : 0 < lamH p) (hd : 0 < p.lamD)
+    (i : Junction) : otherFactors p i (endpoint p i) ≠ 0 := by
+  cases i <;> simp only [otherFactors, endpoint] <;> apply mul_ne_zero <;> linarith
+
+#print axioms F_source_products
 #print axioms transition_inverse
 #print axioms adaptedF_fraction
 #print axioms regularized_fraction

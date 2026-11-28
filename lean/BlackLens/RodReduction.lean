@@ -70,6 +70,17 @@ theorem six_residues (n : ℝ) (p : Params) (hh : 0 < lamH p) (hd : 0 < p.lamD) 
     expand_rod <;>
     simp only [horizonNumerator, finiteAxisNumerator, rightAxisNumerator, lamH] <;> ring
 
+theorem denominator_from_matrix (n : ℝ) (p : Params) (hh : 0 < lamH p) (hd : 0 < p.lamD) :
+    denominator n p = 2 * lamH p * p.lamD * residue n p .finite .second := by
+  rw [(six_residues n p hh hd).2.2.2.1]
+  exact denominator_eq_residue n p hh hd
+
+theorem balance_from_matrices (n : ℝ) (p : Params) (hh : 0 < lamH p) (hd : 0 < p.lamD) :
+    balance n p = -2 * p.lamD * (lamH p + p.lamD) *
+      (residue n p .finite .third + residue n p .right .third) := by
+  obtain ⟨_, _, _, _, d, r⟩ := six_residues n p hh hd
+  rw [d, r, balance_eq_residues n p hh hd]
+
 /-- The common cubic cancels in every ratio from the 2020 rod solution. -/
 theorem adapted_ratio (n : ℝ) (p : Params) (a : Rod) (i j : Fin 3) {x : ℝ}
     (hx : ∀ k, x - endpoint p k ≠ 0) :
@@ -196,6 +207,29 @@ theorem charge_limits_iff (n : ℝ) (p : Params) :
   · rintro ⟨hl, hr⟩
     exact ⟨charge_of_expansion hl, charge_of_expansion hr⟩
 
+/-- The input zero of the finite spectral block alone does not impose (27). -/
+theorem inconsistent_gauge_control :
+    let p : Params := ⟨1, 0, 0, 0, 0, 0, 0⟩
+    finiteErnst 1 p 1 = 1/3 ∧ ¬ ErnstPotentialEquations 1 p := by
+  dsimp only
+  constructor
+  · unfold finiteErnst
+    expand_rod
+    norm_num [lamH]
+  · norm_num [ErnstPotentialEquations, denominator, rodFactor]
+
+/-- The prescribed right charge excludes data with incorrect angular momentum. -/
+theorem inconsistent_charge_control :
+    let p : Params := ⟨1, 0, 0, 1, 0, 0, 0⟩
+    ¬ (HasCharge 0 p .left (-p.j2 / 2) ∧ HasCharge 0 p .right (-p.j1 / 2)) := by
+  dsimp only
+  rw [charge_limits_iff]
+  norm_num [AngularMomentumEquations]
+
+#print axioms denominator_from_matrix
+#print axioms balance_from_matrices
+#print axioms inconsistent_gauge_control
+#print axioms inconsistent_charge_control
 #print axioms charge_limits_iff
 #print axioms six_residues
 #print axioms finite_gauge_iff

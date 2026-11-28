@@ -16,6 +16,7 @@ import BlackLens.Nonexistence
 import BlackLens.ExceptionalBound
 import BlackLens.RodMatrices
 import BlackLens.RodReduction
+import BlackLens.RodData
 
 /-!
 # Black lens study
