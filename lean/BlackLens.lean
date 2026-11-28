@@ -304,6 +304,11 @@ import BlackLens.RingOneSidedHorizonMass
 import BlackLens.RingShiftedHorizonNorm
 import BlackLens.RingSixSpinBarrier
 import BlackLens.RingSixPressureDifference
+import BlackLens.RingSixReturningSites
+import BlackLens.RingReturningHorizonBound
+import BlackLens.RingSixMiddleMoment
+import BlackLens.RingTerminalLeftReading
+import BlackLens.RingOneSidedPressureFormula
 
 /-!
 # Black lens study
