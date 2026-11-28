@@ -22,8 +22,10 @@ def certify(model,row,scalar_target=False):
     ell=x[:m]
     h=arb(str(row.get('target',row['h'])))
     if scalar_target:
-        assert (len(model.left),len(model.right))==(1,2)
-        ell=[arb(1)/3000,ell[1],arb(1)/2-ell[1]]
+        n=len(model.left)
+        assert 0<n<m
+        ell=[*ell[:n-1],arb(1)/3000-sum(ell[:n-1]),*ell[n:-1],arb(1)/2-sum(ell[n:-1])]
+        assert all(v>0 for v in ell)
         h=arb(1)/100000
     ratio=x[m+1]/x[m]
     center=[v.mid() for v in [x[m],x[m+3],*x[m+4:]]]
