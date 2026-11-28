@@ -52,6 +52,8 @@ At a corner \(y=y_c\) write \(Q=U_0 P V_0\), where \(P=X_A^{-1}X_B\) is the shar
 
 The checker builds and normalizes (106), (119) directly from arbitrary integral frames and horizon position. In a signed six-rod static example the finite axes are \((1,0),(0,1)\) before the horizon and \((0,1)\) after it, with lengths \(2,3,3\) and \(h=1\). Its ordered products are \(6/5,4/3,4/3\). A seven-rod example uses the same two left axes and \((1,0),(0,1)\) of lengths \(2,3\) on the right. Its ordered products are \(6/5,4/3,3/2,6/5\). Both examples satisfy every lower gauge, every spectral skew, all signed endpoint residues, and the determinant condition throughout every open rod including both semi-infinite intervals.
 
+Four additional exact examples have balanced ordinary corners at six and seven rods. They include consecutive corners on the same side and a corner on each side of the horizon. Each retains a nonzero ordinary gap. [Partial-balance controls](general-balanced-corner-controls.md)
+
 The program also checks the signed static split index-two data, a rotating rational split example with nonzero weights on both sides, and the balanced winding-zero ring with product \(16/9\). When the horizon is the first finite rod, only \(x=0\) remains in the right measure. The first time skew gives \(a_0=j_2f_0^L/h\), recovering the [same-side formula](six-rod-corner-products.md). On a two-spin seven-rod point with nonzero time jumps and a nonunit lattice determinant, the original exterior and interior spatial determinants retain their transfer values while the unsymmetric data fail the physical residue product. [Exact checks](../scripts/general_rod_system.py)
 
 
