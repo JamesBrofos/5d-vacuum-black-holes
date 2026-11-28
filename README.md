@@ -1,4 +1,4 @@
-# Five-dimensional vacuum black hole classification
+# Classification of stationary, biaxially symmetric vacuum black holes with a single nondegenerate horizon in five dimensions
 
 **Only two balanced single-horizon rod diagrams survive the signed equations and the primitive angular lattice in five-dimensional stationary biaxial vacuum gravity.** One has a spherical horizon and three rods. The other is a four-rod black ring. Lean excludes every lens horizon of order two or greater and every diagram with extra finite axes, for arbitrary angular momenta. It also recovers the two lengths and both signed spins of the surviving ring directly from its rod data. [Diagram classification](lean/VacuumBlackHoles/RingFullClassification.lean) · [Four-rod data and exterior theorem](lean/VacuumBlackHoles/RingFourRodPhysicalData.lean)
 
@@ -11,6 +11,8 @@ The intended spacetime is five-dimensional, analytic, stationary, asymptotically
 The problem began with a proposed black hole with a lens-space horizon. The final obstacle involved rings with extra axis segments on both sides of the horizon. Their number and winding are unbounded. Theorem S accounts for every additional segment in inequalities for the physical angular momenta. Those inequalities exclude balance for the entire class at once. [Original black-lens question](https://arxiv.org/abs/2012.00381) · [Theorem S](lean/VacuumBlackHoles/RingTheoremS.lean) · [Proof on arbitrary rod lists](notes/ring-split-all-pressure.md)
 
 ## Main theorems
+
+Start with `rod_diagrams` for the classification of the rod data and `exteriors` for the geometric isometry statement. Both are in one Lean file, with a plain-language explanation of each hypothesis and a direct reference to each proof. [Reviewer entry point](lean/VacuumBlackHoles/Main.lean)
 
 All statements are in Lean, in the library `VacuumBlackHoles`. The native system is the Lucietti–Tomlinson boundary data, written `Signed`; balance at every ordinary axis corner is `Balanced`; and `AdmissibleLattice` requires primitive integer rod vectors with unimodular corners.
 

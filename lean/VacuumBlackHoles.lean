@@ -351,6 +351,7 @@ import VacuumBlackHoles.RingFourRodNativeMatrices
 import VacuumBlackHoles.RingFourRodNativeEquations
 import VacuumBlackHoles.RingFourRodChartInverse
 import VacuumBlackHoles.RingFourRodPhysicalData
+import VacuumBlackHoles.Main
 
 /-!
 # Black lens study
