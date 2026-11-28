@@ -54,6 +54,7 @@ import BlackLens.FiveRodOuterGramMatrices
 import BlackLens.FiveRodOuterGramEndpoints
 import BlackLens.FiveRodOuterMoments
 import BlackLens.FiveRodOuterObstruction
+import BlackLens.FiveRodOneAxesScalar
 
 /-!
 # Black lens study
