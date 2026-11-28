@@ -39,8 +39,8 @@ The three residues are those of the adapted axis entries
  r_D^- &=\frac{D}{2hd},\qquad r_R^-=\frac{A}{2d(h+d)},\\
  A &=(d+nf_1)(1-\omega_2j_2+d)+f_1\omega_1j_2 .
 \end{align*}
-We independently rederived these residue formulas from the rod matrices
-and checked them by exact symbolic arithmetic. At the common endpoint \(z_a\),
+We independently derived all six residues from the rod matrices and
+verified the formulas in Lean. At the common endpoint \(z_a\),
 continuity gives \(P_a=X_a^{-1}X_{a+1}\)~\cite[Eq.~(106)]{rods}.
 Equation~(12) of~\cite{lens} misprints this as \(X_aX_{a+1}^{-1}\).
 At the static point \(n=1,t=2\) the printed order gives \(r_D^-=0\).
@@ -59,10 +59,11 @@ black hole with this rod structure and a single nondegenerate horizon
 exists for \(n\ne0\).
 \end{corollary}
 
-\newpage
-The necessity of the moduli equations, the residue signs and \(C=0\)
-for a regular spacetime is taken from~\cite{rods,lens}. At \(n=0\)
-the balanced black ring satisfies all three signs with \(C=0\).
+Lean derives (26)--(27) from the finite gauge and asymptotic charges,
+and the residue signs from the open-rod signatures and vanishing
+endpoint determinants. The rod solution and smooth-corner matching law
+are geometric inputs~\cite[Thm.~4, App.~B.1]{rods}. The balanced
+\(n=0\) ring has \(C=0\).
 
 Write \(m=|n|\), \(\rho=C/[d(h+d)]\), and
 \(L=1-\omega_1(\omega_1-nf_0)\).
@@ -94,12 +95,13 @@ At \(n=3,10\) the main-chart infima are \(15/4,120/11\), respectively.
 The infimum over \(\mathcal A_n\) is \(2\) in both cases.
 
 \paragraph{Formalization and authorship.}
-The original proof sources are in
+The original proof is in
 \href{https://github.com/JamesBrofos/black-lens/tree/043074b03fba3c82bfe8c07c59006e62667f1a53}{\texttt{JamesBrofos/black-lens} on GitHub},
-revision \texttt{043074b03fba}. In namespace \texttt{BlackLens},
+at \texttt{043074b03fba}, with the extensions on
+\texttt{overnight-2026-11-27}. In \texttt{BlackLens},
 \texttt{balance\_pos\_of\_three\_residues} proves Theorem~1 and
 \texttt{no\_balance\_of\_three\_residues} excludes \(C=0\).
-All four named theorems use only \texttt{propext},
+The proofs use only \texttt{propext},
 \texttt{Classical.choice} and \texttt{Quot.sound} in Lean~4.34.1.
 Anthropic's Claude Code set up the study and transcribed the moduli
 equations. OpenAI Codex agents derived and reviewed arguments, wrote

@@ -17,6 +17,7 @@ import BlackLens.ExceptionalBound
 import BlackLens.RodMatrices
 import BlackLens.RodReduction
 import BlackLens.RodData
+import BlackLens.RodEndpointSigns
 import BlackLens.FiveRodStatic
 
 /-!
