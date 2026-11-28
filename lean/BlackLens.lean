@@ -363,6 +363,7 @@ import BlackLens.RingDoubletonDiagonalMass
 import BlackLens.RingFirstAxisReturn
 import BlackLens.RingReturnAngularBudgets
 import BlackLens.RingFiveRodClassification
+import BlackLens.RingSplitLongWitness
 import BlackLens.RingSixPressureReadings
 import BlackLens.RingSixJumpBound
 import BlackLens.RingTerminalPressureSeparation

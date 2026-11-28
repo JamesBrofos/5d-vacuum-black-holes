@@ -15,3 +15,5 @@ Direct multiplication gives the following incident undoubled residues, in increa
  \end{array}
 \]
 The static transfers act separately on the three coordinate lines. Their spectral product satisfies the LT symmetry, and the list gives the strict signed native endpoint conditions. The first two residues have nonzero sum. This shows that signedness, primitive lattice and this multi-axis placement can hold together while ordinary balance fails. The first-angular/time jump window belongs to the full-balance obstruction; both jumps here are zero.
+
+**Lean, provisional: awaiting user review.** The native theorem verifies the seven residue pairs, diagonal spectral symmetry at every spectral point, the admissible lattice, the index and the failure of first-corner balance. [Signed four-plus-one theorem](../lean/BlackLens/RingSplitLongWitness.lean) · [Independent residue calculation](ring-split-first-mixed-cost-review.md)
