@@ -1,0 +1,128 @@
+{
+  "seed": 1147312,
+  "repetitions": 96,
+  "nfev": 95,
+  "summary": {
+    "attempts": 96,
+    "fits": 1152,
+    "solver_limited": 93,
+    "monitored_evaluations": 17702,
+    "signed_two_spin": 346,
+    "open_two_spin": 346,
+    "trials_with_open_two_spin": 96,
+    "window": {
+      "0.05": {
+        "trials": 96,
+        "signed_two_spin": 96,
+        "open_two_spin": 96
+      },
+      "0.032": {
+        "trials": 96,
+        "signed_two_spin": 96,
+        "open_two_spin": 96
+      },
+      "0.015": {
+        "trials": 96,
+        "signed_two_spin": 94,
+        "open_two_spin": 94
+      }
+    },
+    "open_length_orderings": {
+      "left_shorter": 176,
+      "right_shorter": 170,
+      "equal": 0
+    }
+  },
+  "best": {
+    "rep": 35,
+    "label": "projected",
+    "skew": 4.541506060107281e-15,
+    "gauge": 1.0658141036401503e-14,
+    "gaps": [
+      -0.23424905084110112,
+      0.2558031263606474
+    ],
+    "signed": true,
+    "maxgap": 0.2558031263606474,
+    "parameters": [
+      0.08431339284416707,
+      0.08861603863707182,
+      0.5032451660647506,
+      -0.5065647519254983,
+      0.9418068226688397,
+      -1.00883500052253,
+      0.047309410085841205,
+      -0.07201309621229304,
+      -0.07863001748328936,
+      0.0014973106569750496
+    ],
+    "h": 0.015000017351649353,
+    "regular_skew": 4.996003610813204e-16,
+    "all_equations": true,
+    "signed_equations": true,
+    "open_rods": true
+  },
+  "smallest_h": {
+    "rep": 57,
+    "label": "fixed h",
+    "skew": 4.3076653355456074e-14,
+    "gauge": 2.6201263381153694e-14,
+    "gaps": [
+      -0.9942672703554205,
+      0.3430165593478474
+    ],
+    "signed": true,
+    "maxgap": 0.9942672703554205,
+    "parameters": [
+      0.032723870531224004,
+      0.02012646965131376,
+      0.9306241216520248,
+      0.05928275165668152,
+      1.0209545582656592,
+      0.5882834381467105,
+      0.03192647117153536,
+      -0.03185500290542245,
+      0.01691959294185882,
+      -0.013417174704389644
+    ],
+    "h": 0.01499999999999968,
+    "regular_skew": 8.951173136040325e-16,
+    "all_equations": true,
+    "signed_equations": true,
+    "open_rods": true
+  },
+  "length_eligible_open_stages": {
+    "left_shorter": 22,
+    "right_shorter": 32,
+    "equal": 0
+  },
+  "best_length_eligible": {
+    "rep": 2,
+    "label": "fixed h",
+    "skew": 5.329070518200751e-15,
+    "gauge": 7.105427357601002e-15,
+    "gaps": [
+      0.16937960723885934,
+      0.44984748589531875
+    ],
+    "signed": true,
+    "maxgap": 0.44984748589531875,
+    "parameters": [
+      0.014898000910387845,
+      0.2353084857738842,
+      -0.5032867493467822,
+      0.5102410241731311,
+      -0.6971995407010521,
+      1.2427630854302634,
+      -0.008212350094718322,
+      -0.013724798813860021,
+      0.18514007545484124,
+      -0.01246515375043017
+    ],
+    "h": 0.014999999999999902,
+    "regular_skew": 1.27675647831893e-15,
+    "all_equations": true,
+    "signed_equations": true,
+    "open_rods": true
+  }
+}

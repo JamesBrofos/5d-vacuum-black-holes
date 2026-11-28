@@ -2,6 +2,8 @@
 
 For a single nondegenerate horizon, let $p$ be the absolute determinant of the two primitive axial rod vectors immediately adjacent to it. **Balance at every ordinary axis corner forces $p\leq 1$.** The theorem allows any finite number of axis rods on each side and both angular momenta. Its geometric corollary excludes a regular lens horizon $L(p,q)$ with $p\geq 2$ in the five-dimensional, positive-mass, asymptotically flat stationary biaxial vacuum class specified in §2. [Review manuscript (PDF)](black-lens-summary.pdf) · [LaTeX source and figures](black-lens-summary.tex) · [Precise assumptions](notes/trust-boundary.md)
 
+On the bubbles branch the strict exterior estimate shows that a fully balanced spherical horizon has only its two exterior axes. The investigation also gives ring obstructions, sharp extremal controls and a separate two-spin counterexample search. [Bubble investigation](REPORT-2026-11-28-bubbles.md)
+
 ## Results to review
 
 | Result | Where to check it |
