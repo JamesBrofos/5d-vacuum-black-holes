@@ -19,6 +19,8 @@ import BlackLens.RodReduction
 import BlackLens.RodData
 import BlackLens.RodEndpointSigns
 import BlackLens.FiveRodStatic
+import BlackLens.FiveRodMatrices
+import BlackLens.FiveRodSliceData
 
 /-!
 # Black lens study

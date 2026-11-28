@@ -38,7 +38,7 @@ In the same two-dimensional frame put
  c_D=(-x,d+nx)^T,\quad c_E=(-t,e+(n-1)t)^T,\qquad
  A_D(y)=I-\frac{c_DD}{y-h},\quad A_E(y)=I-\frac{c_EE}{y-Y}.
 \]
-These are the spatial parts of the inverse finite transfers. A purely spatial row times either inverse transfer stays purely spatial. The full condition \(C_0Q=(C_0Q)^T\) from 2020 (16), imposed by all twelve skew residues, makes \(Q^{-1}C_0\) symmetric. The spatial block of its congruence by \(X_R\) is \(A_E(y)A_D(y)M(y)\), which is therefore symmetric wherever defined.
+These are the spatial parts of the inverse finite transfers. A purely spatial row times either inverse transfer stays purely spatial. The full condition \(C_0Q=(C_0Q)^T\) from 2020 Proposition 1 and (115)–(117), imposed by all twelve skew residues, makes \(Q^{-1}C_0\) symmetric. The spatial block of its congruence by \(X_R\) is \(A_E(y)A_D(y)M(y)\), which is therefore symmetric wherever defined.
 
 Put \(\sigma=R+(t/e)E,\ \lambda=E-(X/d)D,\ \mu=E-(X/(d+e))D,\ \nu=\sigma A_D(Z)\). At \(y=Y\) the residue of the symmetric spatial block is \(-c_E\lambda M(Y)\). Since \(c_E\ne0\) and \(\sigma c_E=0\), its symmetry gives \(\lambda M(Y)\sigma^T=0\). This is precisely the lower spatial gauge of \(E\). At \(y=Z\), \(A_E(Z)=(1,1-n)^T\sigma\) and the first column of \(M(Z)\) vanishes. The vanishing skew entry is \(\nu q=0\). These are consequences of full spectral symmetry at the two distinct axis corners.
 
