@@ -97,6 +97,12 @@ import BlackLens.SplitSpatialMoments
 import BlackLens.SplitTimeAtCorner
 import BlackLens.SplitLatticeMatrices
 import BlackLens.SplitCornerProducts
+import BlackLens.SameSideAxial
+import BlackLens.SameSideEndpoint
+import BlackLens.SameSideInitial
+import BlackLens.SameSideCornerProducts
+import BlackLens.SameSideTransport
+import BlackLens.SameSideGlobalCorners
 
 /-!
 # Black lens study
