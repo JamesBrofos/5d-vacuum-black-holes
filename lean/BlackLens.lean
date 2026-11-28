@@ -265,6 +265,8 @@ import BlackLens.RingTimeJumpInduction
 import BlackLens.RingTimeJumpNative
 import BlackLens.RingRetainedTimePole
 import BlackLens.RingPenultimateHorizon
+import BlackLens.RingPenultimateSource
+import BlackLens.RingPenultimateTimeMinor
 import BlackLens.RingOneSidedHorizon
 import BlackLens.PrimitiveRingChainWitness
 import BlackLens.TwoSpinRingWitness

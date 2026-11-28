@@ -16,3 +16,9 @@ At the final exterior block, the two angular components give \(w_*=(\alpha,0)\) 
 Here \(s\) is the sum of the lengths of all finite axes preceding the last. Taking its frame with generator \(L\) and complement \(R\) yields \(c_1=-f_1\), as in equation (3). The native equation itself holds for any terminal direction at which the ordinary corner is smooth.
 
 The time rows, prefix removal, and their primitive native endpoint identification are in [RingTimeJumpRows.lean](../lean/BlackLens/RingTimeJumpRows.lean), [RingTimeJumpInduction.lean](../lean/BlackLens/RingTimeJumpInduction.lean), and [RingTimeJumpNative.lean](../lean/BlackLens/RingTimeJumpNative.lean). The native theorem `primitive_last_time_jump` needs no balance and uses the exterior entry \(\alpha=J_{01}\) of the total collected jump. All four modules, including the factorization in [RingTimeJumpFactor.lean](../lean/BlackLens/RingTimeJumpFactor.lean), build with only the three standard axioms. The [native control script](../scripts/ring_one_spin_terminal_jump.py) also checks an interval-isolated rotating returning chain with a strictly negative last time jump and three distinct nonzero corner defects.
+
+The [penultimate source calculation](../lean/BlackLens/RingPenultimateSource.lean) transports the native lower square across the last junction before contracting it with the three exterior rows. If \(r=2r_E^-\), \(e=\lambda_E\), and \(c_1=e a_{12}-f_1a_{11}\), its exact signed Gram pole is
+\[
+    G_Y=r(-f_0,c_1/e,1)^{\otimes2}.
+\]
+Here both spins are arbitrary; the formula also holds when the first junction of the last axis is incident on the horizon. The declaration `penultimate_gram_pole` builds from the native chain and its strict signs. In the angular product the identity \(v c=e\) supplies the final component independently of the complementary generator.

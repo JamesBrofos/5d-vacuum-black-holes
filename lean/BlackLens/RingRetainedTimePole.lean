@@ -54,7 +54,7 @@ private theorem earlier_square (p : Data) (h : Signed p) {z : ℝ} (hz : z ∈ p
   obtain ⟨v,eq⟩ := gram_lower_square p h l c r cut
   exact ⟨_,v,loc ▸ eq,fun ne => mul_pos (by norm_num) (h.axialLower l c r cut (loc ▸ ne))⟩
 
-private theorem retained_minor (p : Data) (h : Signed p) {z : ℝ} (hz : z ∈ p.earlier)
+theorem retained_minor (p : Data) (h : Signed p) {z : ℝ} (hz : z ∈ p.earlier)
     (m : M) (eq : m = outerMoment p.alpha p.m p.t p.u p.q-p.gramPole z) (neg : m 0 0 < 0) :
     m 0 0 * m 2 2 - (m 0 2)^2 ≤ 0 := by
   obtain ⟨w,v,origin,_⟩ := earlier_square p h (earlier_zero p)
