@@ -1,6 +1,6 @@
 # Study state
 
-**Updated 12:27 UTC on 28 November 2026.** The two-spin run began at 12:05:01 UTC and runs until 22:05:01 UTC. Branch `two-spin-2026-11-28` starts at `b373bc4`. The starting Lean build passed 3,206 jobs and the independent matrix checker passed. [Current report](REPORT-2026-11-28-two-spin.md) · [Two-spin brief](briefs/2026-11-28-two-spin.md) · [Joint-balance report](REPORT-2026-11-28.md) · [Result register](RESULTS.md)
+**Updated 12:31 UTC on 28 November 2026.** The two-spin run began at 12:05:01 UTC and runs until 22:05:01 UTC. Branch `two-spin-2026-11-28` starts at `b373bc4`. The starting Lean build passed 3,206 jobs and the independent matrix checker passed. [Current report](REPORT-2026-11-28-two-spin.md) · [Two-spin brief](briefs/2026-11-28-two-spin.md) · [Joint-balance report](REPORT-2026-11-28.md) · [Result register](RESULTS.md)
 
 ## Four rods
 
@@ -10,7 +10,7 @@ For every integer \(n\ne0\), the 2021 moduli equations, positive lengths and thr
 
 The order is \(L,H,D,E,R\) with finite vectors \((n,1),(n-1,1)\). **Exact computation:** no simultaneous balance exists at any integer winding on \(j_2=0\). The winding-one theorem starts from the original spectral matrix in Lean, provisional: awaiting user review. There \(X,X+t>0\) on signed data, but fully admissible data can have \(N<0\). [Winding one](notes/five-rod-singly-spinning.md) · [Nonpositive winding](notes/five-rod-nonpositive-winding.md) · [Positive winding](notes/five-rod-positive-winding.md)
 
-**Unrestricted spins.** Independently reviewed exact arguments exclude joint balance at every integer winding. The [outer-corner theorem](notes/five-rod-outer-gram.md) covers all lens windings and winding zero. A [three-axis residue argument](notes/five-rod-one-axes.md) handles winding one. The [relative bound](notes/five-rod-winding-gap.md) gives \(b_{ER}\ge(3/5)\sqrt h\) everywhere at winding zero and two. The two types of individual balance occur on analytic families with both spins nonzero. For winding one, the complementary relative infimum on either surface is zero. The same holds on the inner-balanced surface at winding zero. On the certified extremal approaches the remaining raw gap tends to \(5/2\) and 2, respectively. All other winding minima are finite-sample values. [Extremal families](notes/five-rod-extremal-surfaces.md) · [Zero winding](notes/five-rod-zero-extremal.md) · [Two-spin perturbations](notes/five-rod-two-spin-branches.md) · [Surface map](notes/five-rod-surface-map.md)
+**Unrestricted spins.** Independently reviewed exact arguments exclude joint balance at every integer winding. The [outer-corner theorem](notes/five-rod-outer-gram.md) covers all lens windings and winding zero and is now in Lean, provisional: awaiting user review. A [three-axis residue argument](notes/five-rod-one-axes.md) handles winding one. The [relative bound](notes/five-rod-winding-gap.md) gives \(b_{ER}\ge(3/5)\sqrt h\) everywhere at winding zero and two. The two types of individual balance occur on analytic families with both spins nonzero. For winding one, the complementary relative infimum on either surface is zero. The same holds on the inner-balanced surface at winding zero. On the certified extremal approaches the remaining raw gap tends to \(5/2\) and 2, respectively. All other winding minima are finite-sample values. [Extremal families](notes/five-rod-extremal-surfaces.md) · [Zero winding](notes/five-rod-zero-extremal.md) · [Two-spin perturbations](notes/five-rod-two-spin-branches.md) · [Surface map](notes/five-rod-surface-map.md)
 
 The general matrix reduction covers all eight residues, both-end gauge limits and the charges. The two coupled residue products, two-spin discriminant, finite E-collapse bound and nonextremal Myers–Perry double-collapse theorem are in Lean, provisional: awaiting user review. Exact arguments exclude accumulation at every admissible finite single-rod limit. An opposite-side five-rod survey and the matching literature search are complete. [Discriminant](notes/five-rod-discriminant.md) · [Single collapse](notes/five-rod-d-collapse.md) · [Double collapse](notes/five-rod-double-collapse.md) · [Opposite order](notes/five-rod-split.md) · [Literature](notes/five-rod-literature.md)
 
@@ -18,7 +18,7 @@ The general matrix reduction covers all eight residues, both-end gauge limits an
 
 | Task | Status and next action |
 |---|---|
-| A | Exact lens obstruction reviewed. Formalize the outer Gram proof from original matrices, starting at winding two. |
-| B | Winding-zero rate and exterior identification complete. Seek the full-neighborhood relative-gap rate at winding one. Both winding interiors now have exact exclusions. |
+| A | Lens theorem built in Lean for every n≠1. Transfer the winding-one axial proof to the original matrices. |
+| B | Winding-zero rate and exterior identification complete. Fresh review underway for two full-neighborhood relative-gap estimates at winding one. Both winding interiors now have exact exclusions. |
 | C | Active. Port the singly spinning positive-winding and nonpositive-winding proofs to Lean and identify the exact matrix hypotheses needed for all windings. |
 | D | Queued. Extend the corner products to further finite rods, study the opposite order on the singly spinning slice, then return to unresolved two-spin cases. |

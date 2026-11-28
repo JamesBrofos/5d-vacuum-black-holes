@@ -49,6 +49,11 @@ import BlackLens.FiveRodTwoSignControl
 import BlackLens.FiveRodTimePressure
 import BlackLens.FiveRodExtremalExteriorWitness
 import BlackLens.FiveRodWindingSlice
+import BlackLens.FiveRodOuterPoles
+import BlackLens.FiveRodOuterGramMatrices
+import BlackLens.FiveRodOuterGramEndpoints
+import BlackLens.FiveRodOuterMoments
+import BlackLens.FiveRodOuterObstruction
 
 /-!
 # Black lens study
