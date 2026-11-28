@@ -24,6 +24,7 @@ import BlackLens.FiveRodCornerSymmetry
 import BlackLens.FiveRodCornerMatrices
 import BlackLens.FiveRodCornerProducts
 import BlackLens.FiveRodCornerLimit
+import BlackLens.FiveRodCornerControls
 import BlackLens.FiveRodReductionControls
 import BlackLens.FiveRodReductionCharges
 import BlackLens.FiveRodReductionFactors
