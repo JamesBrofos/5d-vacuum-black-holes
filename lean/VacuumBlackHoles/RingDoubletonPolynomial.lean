@@ -5,7 +5,7 @@ import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 
 /-! The exact three- and six-box polynomial inequalities used in the large-time
-doubleton proof in `notes/ring-smaller-doubleton-classification.md`. -/
+doubleton proof in `https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-smaller-doubleton-classification.md`. -/
 namespace VacuumBlackHoles.RingDoubleton
 noncomputable section
 set_option maxRecDepth 20000

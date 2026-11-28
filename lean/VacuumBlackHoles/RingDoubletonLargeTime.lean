@@ -3,7 +3,7 @@ import Mathlib.Analysis.Real.Sqrt
 
 /-! Scalar large-time obstruction for a smaller-pivot doubleton facing an
 arbitrary opposite list. All additional ordinary time masses enter through
-`R`, the sum used in `notes/ring-smaller-doubleton-classification.md`. -/
+`R`, the sum used in `https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-smaller-doubleton-classification.md`. -/
 namespace VacuumBlackHoles.RingDoubleton
 noncomputable section
 

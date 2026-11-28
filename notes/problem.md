@@ -59,7 +59,7 @@ The paper defines C := −2 λ_D (λ_H + λ_D)(r_D^+ + r_R^−), so C = 0 is the
 - Rod lengths are positive, (30): λ_H > 0 and λ_D > 0.
 - Residue sign conditions, (19) and (20). For each axis rod I_a (a = L, D, R), let r_a^− and r_a^+ be the residues of the adapted component F̃_{a,22}(k) at the lower and upper endpoints of the rod. For the horizon, r_H^∓ are the residues of F̃_{H,00}(k) at z_1 and z_2. The conditions are r_a^− > 0 and r_a^+ < 0 for a ≠ H, and r_H^− < 0 and r_H^+ > 0. They are a weak form of the requirement that the induced metric is Lorentzian on the axes and Riemannian on the horizon, (17) and (18).
 
-**The residue conditions cannot be dropped.** In the static case C = 0 has solutions with λ_D > 0 and λ_H > 0 for |n| ≥ 3, on a branch excluded only by the residue conditions: there r_D^+ > 0 and r_R^− < 0 (footnote to (47)). The singly spinning case behaves the same way. The paper gives explicit residues only in special cases, for example r_D^+ = −(t+1)/2 in the static case. The six general formulas are derived in [the residue note](residues.md) from the matrices F_a(k), using endpoint matching from §3.3 of the 2020 paper. The note explains the differing transition conventions in the two papers.
+**The residue conditions cannot be dropped.** In the static case C = 0 has solutions with λ_D > 0 and λ_H > 0 for |n| ≥ 3, on a branch excluded only by the residue conditions: there r_D^+ > 0 and r_R^− < 0 (footnote to (47)). The singly spinning case behaves the same way. The paper gives explicit residues only in special cases, for example r_D^+ = −(t+1)/2 in the static case. The six general formulas are derived in [the residue note](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/residues.md) from the matrices F_a(k), using endpoint matching from §3.3 of the 2020 paper. The note explains the differing transition conventions in the two papers.
 
 ## Nonexistence theorem
 
@@ -83,7 +83,7 @@ Two discrete symmetries, g_1 and g_2 in section 4, map n to −n. Together they 
 | Doubly spinning with n = ±1 | This study proves C > λ_D(λ_H + λ_D) on the entire admissible set, with reflection preserving all six residues. | [n = 1 theorem](../lean/VacuumBlackHoles/DoublySpinningOne.lean), [reflection](../lean/VacuumBlackHoles/Reflection.lean) |
 | General doubly spinning case in the paper | The unbalanced samples in Figures 2–3 use spacing 0.02 and all give C > 0. A separate search imposing C = 0 for n = 1, 2, 3, 10 and 100 uses spacing 0.015 and finds a violated inequality for every sampled solution | Section 4 |
 
-This study subsequently obtained a [uniform sign certificate](all-rods.md) and [exact sharp constants](exceptions-nonzero.md) on the endpoint-admissible algebraic set.
+This study subsequently obtained a [uniform sign certificate](all-rods.md) and [exact sharp constants](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/exceptions-nonzero.md) on the endpoint-admissible algebraic set.
 
 The unbalanced moduli space, where (26), (27) and the inequalities hold and C is unrestricted, is 3-dimensional in the dimensionless variables. The paper also conjectures the bound \|j_1\| + \|j_2\| < √(1 + 1/\|n\|) on it, equation (96).
 
@@ -101,4 +101,4 @@ Lean will check only the algebra. These steps come from the literature, and a fr
 
 - Regular black lenses do exist when a Maxwell field is present: the supersymmetric L(2,1) lens of Kunduri and Lucietti (2014). The physical interpretation is that magnetic flux can support the nontrivial topology but rotation alone cannot. The black ring would then be the only exception.
 - Earlier constructions of vacuum black lenses all had singularities: Evslin (2008), Chen and Teo (2008), Tomizawa (2019).
-- A literature search on November 27, 2026 found no later work settling the doubly spinning case. It reported related papers by Sakamoto and Tomizawa (arXiv:2510.02093, singly spinning only), Suzuki and Tomizawa (2024), and Khuri and Rainone (2022), with matter fields. The subsequent [focused review](literature-four-rods.md) screened the 12 INSPIRE citing records and checked the closest sources on arXiv.
+- A literature search on November 27, 2026 found no later work settling the doubly spinning case. It reported related papers by Sakamoto and Tomizawa (arXiv:2510.02093, singly spinning only), Suzuki and Tomizawa (2024), and Khuri and Rainone (2022), with matter fields. The subsequent [focused review](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/literature-four-rods.md) screened the 12 INSPIRE citing records and checked the closest sources on arXiv.

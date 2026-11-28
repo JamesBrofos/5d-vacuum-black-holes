@@ -1,7 +1,7 @@
 import VacuumBlackHoles.System
 
 /-! Residues at the six finite rod endpoints of (19) and (20), in units 8M/(3π) = 1.
-See `notes/residues.md` for the matrix derivation and the normalization of r_H^±.
+See `https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/residues.md` for the matrix derivation and the normalization of r_H^±.
 The denominators below are nonzero for positive rod lengths.
 -/
 

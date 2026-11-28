@@ -2,7 +2,7 @@ import VacuumBlackHoles.RingOneSidedAllSpins
 import VacuumBlackHoles.SplitRingNativeWitness
 
 /-! The native index-zero exclusions for the three horizon placements with
-two finite axes, as proved in `notes/split-ring-closure.md`. -/
+two finite axes, as proved in `https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/split-ring-closure.md`. -/
 namespace VacuumBlackHoles.GeneralTransfer
 noncomputable section
 

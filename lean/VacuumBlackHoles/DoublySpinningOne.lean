@@ -2,7 +2,7 @@ import VacuumBlackHoles.NOneGeneric
 import VacuumBlackHoles.NOneExceptional
 
 /-! Balance on the four-rod unbalanced moduli space at n = 1, with both spins free.
-See `notes/n1-positivity.md` for the multiplier and `notes/n1-parametrization.md`
+See `https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/n1-positivity.md` for the multiplier and `https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/n1-parametrization.md`
 for the inverse parametrization. -/
 
 namespace VacuumBlackHoles

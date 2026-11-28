@@ -2,7 +2,7 @@ import VacuumBlackHoles.DoublySpinningOne
 import Mathlib.Tactic.LinearCombination
 
 /-! The symmetry (92) transfers the bound for n = 1 to n = −1.
-See `notes/n-reflection.md` for its action on the four equations and six residues. -/
+See `https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/n-reflection.md` for its action on the four equations and six residues. -/
 
 namespace VacuumBlackHoles
 

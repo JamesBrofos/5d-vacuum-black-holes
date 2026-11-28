@@ -354,8 +354,9 @@ import VacuumBlackHoles.RingFourRodPhysicalData
 import VacuumBlackHoles.Main
 
 /-!
-# Black lens study
+# Five-dimensional vacuum black holes
 
 This root module imports every module in `lean/VacuumBlackHoles/`, so `lake build` checks all of
-them. `check.sh` fails if a module is missing from this list.
+them. `check.sh` fails if a module is missing from this list. Start with `Main.lean` for the
+headline statements.
 -/

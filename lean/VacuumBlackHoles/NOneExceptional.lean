@@ -4,7 +4,7 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Positivity
 
 /-! The exceptional fiber at n = 1 where ω₁(ω₁ − f₀ᴰ) = 1.
-Equations (1)–(6) of `notes/n1-exceptional.md` derive its positive balance from
+Equations (1)–(6) of `https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/n1-exceptional.md` derive its positive balance from
 the finite axis lower residue and the left and right axis residues. -/
 
 namespace VacuumBlackHoles

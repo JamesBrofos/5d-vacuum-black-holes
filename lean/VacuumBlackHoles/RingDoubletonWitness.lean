@@ -1,7 +1,7 @@
 import VacuumBlackHoles.RingFirstAxisReturn
 
 /-! The exact signed eight-rod doubleton of
-`notes/ring-smaller-doubleton-classification.md`. Its two interior opposite
+`https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-smaller-doubleton-classification.md`. Its two interior opposite
 nodes have distinct, nonzero spatial readings in the two native rows. -/
 namespace VacuumBlackHoles.GeneralTransfer.DoubletonWitness
 noncomputable section

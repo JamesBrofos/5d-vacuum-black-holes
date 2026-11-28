@@ -42,4 +42,4 @@ The implication from a regular spacetime to these algebraic hypotheses uses the 
 
 For a control with $n=0$, take the balanced ring in §3.2 after (64) with $v^2=4/7$ and $t=1/7$. Its parameters are $\lambda_D=9/7$, $j_1=8/7$, $\omega_1=1/2$, all other entries zero. Equations (26)–(28) and (37) give $\lambda_H=3/7$, $D=9/49$, $C=0$. The residues in the order displayed above, in units $8M/(3\pi)=1$, are $(-1/8,-3/8,1/2,1/6,-2/3,2/3)$. Thus this point satisfies every algebraic requirement including balance. An extension of the statement to all integers would exclude this known ring.
 
-For a witness with nonzero $n$, the static point at $n=1$, $t=2$ satisfies all the admissibility hypotheses and has $C=14/3$. [Static witness](static.md#an-admissible-point-with-nonzero-n)
+For a witness with nonzero $n$, the static point at $n=1$, $t=2$ satisfies all the admissibility hypotheses and has $C=14/3$. [Static witness](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/static.md#an-admissible-point-with-nonzero-n)

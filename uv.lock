@@ -3,7 +3,7 @@ revision = 3
 requires-python = ">=3.12, <3.15"
 
 [[package]]
-name = "black-lens-scripts"
+name = "vacuum-black-holes-scripts"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

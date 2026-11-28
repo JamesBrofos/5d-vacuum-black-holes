@@ -1,8 +1,7 @@
 name = "vacuumBlackHoles"
 defaultTargets = ["VacuumBlackHoles"]
 
-# The same Mathlib revision and Lean version as the sieve replay in the ABC study, so
-# the toolchain is already installed and cached build files can be reused.
+# Pinned Mathlib revision; `lean-toolchain` pins the matching Lean version.
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"

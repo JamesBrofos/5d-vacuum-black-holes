@@ -2,7 +2,7 @@ import VacuumBlackHoles.NOneCoordinates
 import Mathlib.Tactic.Linarith
 
 /-! The left axis residue and the balance multiplier in the generic n = 1 chart.
-See the derivation in notes/n1-parametrization.md. -/
+See the derivation in https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/n1-parametrization.md. -/
 
 namespace VacuumBlackHoles
 

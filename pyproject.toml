@@ -1,5 +1,5 @@
 [project]
-name = "black-lens-scripts"
+name = "vacuum-black-holes-scripts"
 version = "0.1.0"
 description = "Computer algebra for the black lens study"
 requires-python = ">=3.12,<3.15"

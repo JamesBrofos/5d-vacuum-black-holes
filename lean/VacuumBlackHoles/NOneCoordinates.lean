@@ -4,7 +4,7 @@ import Mathlib.Tactic.Positivity
 
 /-! Right axis residue coordinates for the four-rod system at n = 1.
 The exact change of variables and the balance certificate are in
-`notes/n1-positivity.md`. -/
+`https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/n1-positivity.md`. -/
 
 namespace VacuumBlackHoles
 

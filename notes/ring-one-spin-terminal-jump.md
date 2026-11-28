@@ -39,7 +39,7 @@ It holds for arbitrary preceding rods and arbitrarily large intermediate jumps. 
 
 ## Incompatibility of the two balance conditions
 
-Write \(r=\sqrt{1+1/s}\), \(q=\sqrt{1+1/S}\) for the common doubled magnitudes at \(Y,Z\). The [signed terminal time estimate](six-rod-terminal-zero.md) and the [angular contraction at the penultimate pole](ring-interior-one-side.md) give
+Write \(r=\sqrt{1+1/s}\), \(q=\sqrt{1+1/S}\) for the common doubled magnitudes at \(Y,Z\). The [signed terminal time estimate](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/six-rod-terminal-zero.md) and the [angular contraction at the penultimate pole](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-interior-one-side.md) give
 \[
  V=1-\alpha^2\ge\frac{h+S}{1+S},\qquad
  f_E^2\ge V\left(\frac1{q-1}-\frac1r\right),\qquad |z|\le1.          \tag{4}
@@ -60,7 +60,7 @@ Indeed with \(b=x/y\in(0,1)\) strict separation of the endpoints of (5) is equiv
 \]
 Since \((1-b)(1+b)^2=(1-b^2)(1+b)<2\) and \(2y<1+y\), the left side is strictly less than \((1+y)(1-b)\). This proves the claimed obstruction at every positive horizon length.
 
-If \(j_2=0\) and a finite axis is instead on the left, its exterior corner cannot balance by the [exterior spin estimate](general-exterior-spin.md). Reversing the order and swapping the asymptotic circles handles \(j_1=0\). The single finite axis is fixed by the primitive index-zero diagram and LT §5.6 identifies the regular ring. The positive-index cases use the previously established sphere and lens results. [One-axis identification](one-axis-ring.md) · [Sphere hypotheses](sphere-classification.md)
+If \(j_2=0\) and a finite axis is instead on the left, its exterior corner cannot balance by the [exterior spin estimate](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/general-exterior-spin.md). Reversing the order and swapping the asymptotic circles handles \(j_1=0\). The single finite axis is fixed by the primitive index-zero diagram and LT §5.6 identifies the regular ring. The positive-index cases use the previously established sphere and lens results. [One-axis identification](one-axis-ring.md) · [Sphere hypotheses](sphere-classification.md)
 
 ## Controls and verification
 

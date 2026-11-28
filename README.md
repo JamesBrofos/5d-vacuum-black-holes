@@ -1,12 +1,12 @@
 # Classification of stationary, biaxially symmetric vacuum black holes with a single nondegenerate horizon in five dimensions
 
-**Only two balanced single-horizon rod diagrams survive the signed equations and the primitive angular lattice in five-dimensional stationary biaxial vacuum gravity.** One has a spherical horizon and three rods. The other is a four-rod black ring. Lean excludes every lens horizon of order two or greater and every diagram with extra finite axes, for arbitrary angular momenta. It also recovers the two lengths and both signed spins of the surviving ring directly from its rod data. [Diagram classification](lean/VacuumBlackHoles/RingFullClassification.lean) · [Four-rod data and exterior theorem](lean/VacuumBlackHoles/RingFourRodPhysicalData.lean)
+**Every regular vacuum black hole in five dimensions that is stationary, asymptotically flat and biaxially symmetric, with a single connected nondegenerate horizon, is a Myers–Perry black hole or a Pomeransky–Sen'kov black ring.** This includes the static Tangherlini black hole and the singly spinning Emparan–Reall ring. It holds under the published geometric inputs listed below. In terms of rod structures, only two balanced diagrams survive: the three-rod spherical diagram and the four-rod ring. Lean excludes every lens horizon of order two or greater and every diagram with extra finite axes, for arbitrary angular momenta, and recovers the lengths and signed spins of the surviving ring from its rod data. [Diagram classification](lean/VacuumBlackHoles/RingFullClassification.lean) · [Four-rod data and exterior theorem](lean/VacuumBlackHoles/RingFourRodPhysicalData.lean)
 
 ![Horizon portraits above their rod sequences. Myers–Perry has (0,1) — H — (1,0). Pomeransky–Sen'kov has (0,1) — H — (0,1) — (1,0).](assets/horizon-rod-diagrams.png)
 
 *The copper interval H represents the horizon in the orbit space. The labels tell you which circle of rotation shrinks to zero on each adjoining axis. For Myers–Perry, the second circle (0,1) shrinks at one end and the first (1,0) at the other, giving a horizon section S³. For Pomeransky–Sen'kov, the same circle shrinks at both ends to form S². The other circle runs around the ring, giving S¹ × S².*
 
-Under the geometric hypotheses below, the exterior is therefore Myers–Perry or Pomeransky–Sen'kov, including the static Tangherlini black hole and the singly spinning Emparan–Reall ring. This strengthens uniqueness at a fixed rod diagram by determining which diagrams are possible in the first place. [One-page proof sketch](classification-summary.pdf)
+This strengthens uniqueness at a fixed rod diagram by determining which diagrams are possible in the first place. [One-page proof sketch](classification-summary.pdf) · [Guide to the notes](notes/README.md)
 
 ## What the classification covers
 

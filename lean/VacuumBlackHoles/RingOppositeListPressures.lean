@@ -3,7 +3,7 @@ import VacuumBlackHoles.RingExteriorSpinNodes
 import VacuumBlackHoles.SplitRingNativeWitness
 
 /-! Pressure bounds retaining every intervening opposite ordinary time atom.
-These are the two pressure estimates in `notes/ring-smaller-doubleton-classification.md`.
+These are the two pressure estimates in `https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-smaller-doubleton-classification.md`.
 The argument also applies if several left poles remain between the two chosen corners. -/
 namespace VacuumBlackHoles.GeneralTransfer
 noncomputable section

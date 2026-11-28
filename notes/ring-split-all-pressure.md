@@ -14,7 +14,7 @@ Thus \(0<a,t<1,\ t=1-a,\ u=ty/(1-y),\ \theta=(1+u)(1-y)\). Write \(P,r,q\) for t
  x=1/P,\quad g=d(P-1),\quad G=l(r-1),\quad k=Wq,\quad
  \beta=f_0^L,\quad \alpha=-f_0^R,\quad z=f_1^A/s,\quad \tau=f_0^A-\beta z.
 \]
-With a common spin sign choose \(j=j_1>0\). Then \(\alpha>1\), \(\alpha^2\ge1+1/(P-1)-1/q>1+2/q^2\), \(1-x\le\beta^2<1\), \(1/2<v=|z|<T=|\tau|<1\), \(cz=v\), and \(r(1-z^2)\le P-1\). Put \(w=1-v=|c-z|\). The previously proved horizon-length bound gives \(0<h<1/50\). These are consequences of the LT signed rod and corner equations on arbitrary finite lists. [Three-corner small-jump theorem](ring-split-first-time.md) · [Two-row angular lower bound](ring-arbitrary-interior-time.md) · [Exterior ordering](split-ring-outer-corners.md)
+With a common spin sign choose \(j=j_1>0\). Then \(\alpha>1\), \(\alpha^2\ge1+1/(P-1)-1/q>1+2/q^2\), \(1-x\le\beta^2<1\), \(1/2<v=|z|<T=|\tau|<1\), \(cz=v\), and \(r(1-z^2)\le P-1\). Put \(w=1-v=|c-z|\). The previously proved horizon-length bound gives \(0<h<1/50\). These are consequences of the LT signed rod and corner equations on arbitrary finite lists. [Three-corner small-jump theorem](ring-split-first-time.md) · [Two-row angular lower bound](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-arbitrary-interior-time.md) · [Exterior ordering](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/split-ring-outer-corners.md)
 
 Let \(a_i,b_w\) be the exterior time weights, including the respective adjacent horizon atoms. To avoid confusion with the preceding absolute jump \(w\), use \(\xi\) for a right pole. Define
 \[
@@ -32,7 +32,7 @@ The last inequality holds termwise because \(l\xi/[d(\xi-s)]\) decreases to its 
  \frac eW k^2=eW+W+\sum_{i\le d}\frac W{Z-i}(Y-i)a_i
  > W+y(E-E_0)+\frac WZ E_0.                                   \tag{2}
 \]
-In particular \(k^2>u(1-M)/(1+u)\), since \(W>h\,W/Z\). [General ordinary pressure](general-corner-products.md) · [Time normalization](ring-native-time-moment.md)
+In particular \(k^2>u(1-M)/(1+u)\), since \(W>h\,W/Z\). [General ordinary pressure](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/general-corner-products.md) · [Time normalization](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-native-time-moment.md)
 
 ## Reading the first spin from both sides
 
@@ -52,19 +52,19 @@ For the second inequality, Cauchy gives
 \[
               j>k,\qquad j^2/M>(1-q^{-2})k,\qquad j<15M/14 .      \tag{3}
 \]
-The last bound uses \(b<1/7,\ \sqrt{v_0(1-v_0)}\le1/2,\ \alpha>1\). [Reflected shifted time estimate](ring-split-spin-cancellation.md) · [Opposite angular norm](split-ring-outer-corners.md)
+The last bound uses \(b<1/7,\ \sqrt{v_0(1-v_0)}\le1/2,\ \alpha>1\). [Reflected shifted time estimate](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-split-spin-cancellation.md) · [Opposite angular norm](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/split-ring-outer-corners.md)
 
 The first finite generator \(A=R\) has spin \(j\). Its Gram bound gives \(j^2\le(E-E_0)(P-1)[Y-s+(E-E_0)/(1+P\beta^2)]\), hence \(j<E-E_0+(Y-s)(P-1)\). The inequality \(Z(Y-s)\le Y(l+W)\) and \(E_0\ge Y(P-1)\) show from (2) that \(W+yj<(e/W)k^2\). Since \(j>k\), this gives
 \[
                       y<k<M,\qquad M(1-M)<B.                    \tag{4}
 \]
-Indeed \(u/(1+u)=W/Z<y<M\), so (1) gives the second inequality. [Finite-axis spin estimate](ring-finite-axis-spin.md)
+Indeed \(u/(1+u)=W/Z<y<M\), so (1) gives the second inequality. [Finite-axis spin estimate](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-finite-axis-spin.md)
 
 At the \(d\)-weighted moment for the repeated generator \(A-R\), the available angular cost is \(d(P-1)^2/P\). The upper \(A\) square at \(s\) costs \(lr\). The lower \(R\) squares on the left other than at zero can compensate at most \(l\), since their total is at most one. The upper \(A\) squares on the right compensate at most \(W(P-1)\), since their unweighted total there is at most \(P-1\). Dropping the remaining positive costs bounds the sum of \((\xi-d)\) times all lower \(R\) squares at right time poles by \(d(P-1)^2/P-lr+l+W(P-1)\). The sum includes \(Y\) and \(Z\). Cauchy on the full right spin therefore gives
 \[
                        j^2/M\le(1-x+u)g-G.                        \tag{5}
 \]
-[Weighted return moment and full spin](ring-split-lattice-moments.md) · [Explicit cost with both horizon atoms](ring-split-large-first-pressure.md)
+[Weighted return moment and full spin](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-split-lattice-moments.md) · [Explicit cost with both horizon atoms](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-split-large-first-pressure.md)
 
 ## The range \(g\ge 2/5\)
 
@@ -96,7 +96,7 @@ The two lower readings of \(C\) are \(\sqrt P(c-z),\sqrt r\). The angular infini
 \[
     (cj+j_2)^2\le C_A^{(2)} V_C[V_C/D_A^{(2)}+Y-s_C].             \tag{6}
 \]
-[Finite-axis spin and first two triangular readings](ring-finite-axis-spin.md)
+[Finite-axis spin and first two triangular readings](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-finite-axis-spin.md)
 
 The three-axis affine contraction at the two horizon endpoints gives
 \[
@@ -112,7 +112,7 @@ The left pressures before multiplying by \(Y,Y-s\) are \(dP^2=d+1+\sum_\xi M_\xi
 \[
             r(1-T^2)<r(1-z^2)<P(1-w^2).
 \]
-As \(1+P\beta^2\ge P\), this proves \(C_A^{(2)}<D_A^{(2)}\). [Native three-axis kernel](ring-split-first-mixed-cost.md) · [Ordinary pressure](general-corner-products.md)
+As \(1+P\beta^2\ge P\), this proves \(C_A^{(2)}<D_A^{(2)}\). [Native three-axis kernel](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-split-first-mixed-cost.md) · [Ordinary pressure](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/general-corner-products.md)
 
 Apply \(\sqrt{U^2+U b}\le U+b/2\) to (6) with \(U=V_C,\ b=(Y-s_C)C_A^{(2)}\). The triangle inequality and \(|c|=1\) give
 \[
@@ -131,7 +131,7 @@ By (1) and (4), \(M(1-M)<B<g^2\le4/25\); since \(M<1/2\), this gives \(M<1/5\). 
 \[
  E^2-j_2^2\le M^2+\sum_{\xi\ge Y}(\xi-d)M_\xi\le M(M+W)<(8/7)M^2.
 \]
-In fact \((3/4)^2-(8/7)(1/5)^2>(7/10)^2\), hence \(|j_2|>7/10\) and \(E+|j_2|>7/5\). It follows that \(E-|j_2|<(8/49)M\). With (3) this gives \(E-|j_2|+j<(20/19)(15/14+8/49)B\). [Third moment in both exterior frames](ring-exterior-third-moment.md)
+In fact \((3/4)^2-(8/7)(1/5)^2>(7/10)^2\), hence \(|j_2|>7/10\) and \(E+|j_2|>7/5\). It follows that \(E-|j_2|<(8/49)M\). With (3) this gives \(E-|j_2|+j<(20/19)(15/14+8/49)B\). [Third moment in both exterior frames](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-exterior-third-moment.md)
 
 In these variables \(p=g/(1-x)\) and \(B=g[g-(1-g)x]/(1-x)>0\). Therefore
 \[
@@ -148,4 +148,4 @@ The native checker treats the winding-two seven-rod diagram at negative, zero an
 
 The primitive signed multi-axis witness realizes the rod hypotheses before balance. Both balanced four-rod rings have just one ordinary junction. The nonprimitive static \(22/91\) diagram has zero exterior time mass on its empty side and fails the unit-lattice hypotheses used in obtaining \(A=R,\ c=\pm1,\ r(1-z^2)\le P-1\). Thus the argument leaves all three controls in place. [Primitive signed long-list witness](../lean/VacuumBlackHoles/RingSplitLongWitness.lean) · [Balanced two-spin witness](../lean/VacuumBlackHoles/TwoSpinRingWitness.lean) · [Balanced four-rod family](../lean/VacuumBlackHoles/RingFiveRodClassification.lean) · [Nonprimitive witness](../lean/VacuumBlackHoles/RingRealFrameWitness.lean)
 
-An independent regular-point spectral interpolation recovered the two finite-generator spin costs, both exterior spin signs, both horizon corrections, and the exact pressure difference. [Independent review](ring-split-all-pressure-review.md)
+An independent regular-point spectral interpolation recovered the two finite-generator spin costs, both exterior spin signs, both horizon corrections, and the exact pressure difference. [Independent review](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/notes/ring-split-all-pressure-review.md)
