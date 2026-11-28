@@ -273,6 +273,10 @@ import BlackLens.TwoSpinRingWitness
 import BlackLens.PublishedExampleWitnesses
 import BlackLens.PublishedGeometricInputs
 import BlackLens.RingSingleSpinSeparation
+import BlackLens.RingTerminalAngularRows
+import BlackLens.RingTerminalAngularSites
+import BlackLens.RingTerminalAngularMoment
+import BlackLens.RingTerminalAngularBound
 
 /-!
 # Black lens study
