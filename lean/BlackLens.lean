@@ -400,6 +400,9 @@ import BlackLens.RingTerminalPressureSeparation
 import BlackLens.RingTerminalMassComparison
 import BlackLens.RingTerminalMassReduction
 import BlackLens.RingFirstInteriorShiftScalar
+import BlackLens.RingFirstInteriorShiftRows
+import BlackLens.RingFirstInteriorShiftValue
+import BlackLens.RingFirstInteriorShiftCost
 import BlackLens.RingSplitPressureSectors
 import BlackLens.RingSplitPressureLeftSpin
 import BlackLens.RingSplitLeftMeasuredNorm
