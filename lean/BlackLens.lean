@@ -414,6 +414,7 @@ import BlackLens.RingTheoremS
 import BlackLens.RingPomeranskySenkovFamily
 
 import BlackLens.RingFullClassification
+import BlackLens.RingFullExteriorClassification
 
 /-!
 # Black lens study
