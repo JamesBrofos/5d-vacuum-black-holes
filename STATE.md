@@ -21,4 +21,4 @@ The general matrix reduction covers all eight residues, both-end gauge limits an
 | A | Completed the entire five-rod all-spin theorem and witness. Extension to a zero final slope with more rods underway. |
 | B | Winding-zero rate and exterior identification complete. Reviewed full-neighborhood √h rate at winding one, with explicit constants. Both winding interiors now have exact exclusions. |
 | C | Active. Port the singly spinning positive-winding and nonpositive-winding proofs to Lean and identify the exact matrix hypotheses needed for all windings. |
-| D | Active. Extend the corner products to further finite rods, study the opposite order on the singly spinning slice, then return to unresolved two-spin cases. |
+| D | Active. General chain products and nonzero final slope exclusion reviewed. Six-rod n=2 and the opposite-side order are under study. |
