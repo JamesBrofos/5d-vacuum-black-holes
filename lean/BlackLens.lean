@@ -228,6 +228,7 @@ import BlackLens.RingExteriorSpinSupport
 import BlackLens.RingTimePressureCap
 import BlackLens.RingTimeBudgetWitness
 import BlackLens.RingSplitBudgetArithmetic
+import BlackLens.RingProjectedSpinArithmetic
 import BlackLens.RingEndpointTimeRows
 import BlackLens.RingExteriorSpinGram
 import BlackLens.RingExteriorSpinNodes
