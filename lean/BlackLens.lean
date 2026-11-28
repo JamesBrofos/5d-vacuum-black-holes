@@ -20,6 +20,7 @@ import BlackLens.RodData
 import BlackLens.RodEndpointSigns
 import BlackLens.FiveRodStatic
 import BlackLens.FiveRodMatrices
+import BlackLens.FiveRodReductionEndpoints
 import BlackLens.FiveRodSliceData
 
 /-!
