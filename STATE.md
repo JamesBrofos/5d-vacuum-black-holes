@@ -28,8 +28,8 @@ The complete build passed. New main statements use only `propext`, `Classical.ch
 | --- | --- |
 | A | Slice specialist, joint balance at n = 1 and j₂ = 0 using matrix symmetry |
 | B | Surface specialist, both corner equations at n = −3 through 4 |
-| D | Literature specialist, vacuum examples and their rod vectors |
-| C | Next free slot, eliminate the time potentials at general winding |
+| D | Completed, primary rod comparisons in [literature note](notes/five-rod-literature.md) |
+| C | Identity specialist, eliminate the time potentials at general winding |
 | E | Five-rod reduction in Lean, split rod order, and the best remaining lead |
 
 [Active brief](briefs/2026-11-28-joint-balance.md) · [Current report](REPORT-2026-11-28.md)
