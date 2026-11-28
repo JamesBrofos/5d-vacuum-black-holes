@@ -321,6 +321,10 @@ import BlackLens.RingOrdinaryDualSquares
 import BlackLens.RingTerminalTimeBudget
 import BlackLens.RingTerminalAngularMinor
 import BlackLens.RingTerminalAffineSign
+import BlackLens.RingWeightedAngularFactor
+import BlackLens.RingShiftedExteriorMass
+import BlackLens.RingWeightedTerminalSources
+import BlackLens.RingWeightedTerminalCauchy
 import BlackLens.RingSixPressureReadings
 import BlackLens.RingSixJumpBound
 import BlackLens.RingTerminalPressureSeparation
