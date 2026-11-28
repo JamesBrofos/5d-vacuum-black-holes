@@ -1,6 +1,6 @@
-Unfinished: The projection-gap proof and its checker were written before the pause. Independent review is pending. Check the signed horizon terms in (1), the monotonicity in (2)–(4) and the rational box bounds. The proposed gap is for the normalized projection `|2j₁+j₂|/√T`, with `T` the common balanced exterior determinant, and is `j₁²/1024`. The nonzero-projection diagram outside this gap remains open.
-
 # A quantitative gap from zero projected spin on the winding-two seven-rod ring
+
+**Independently reviewed hand proof with exact rational and interval checks.** The review reconstructs both signed horizon terms and closes a second rational subdivision. [Review](ring-seven-projection-gap-review.md)
 
 Consider signed mass-normalized data with all positive rod lengths, primitive axes, smooth lattice junctions, parallel horizon neighbors and full ordinary balance. With four finite axes the only remaining diagram is, up to reflection and signs,
 \[

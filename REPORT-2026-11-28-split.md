@@ -6,4 +6,6 @@ Started 2026-11-28 at 20:36:16 UTC. Deadline 2026-11-29 at 04:36:16 UTC. Local b
 
 **Lean, provisional: awaiting user review.** One theorem now excludes all three five-rod ring placements. It combines the reviewed split and one-sided exclusions, exhibits a signed five-rod witness, and retains both balanced four-rod controls. The full build passed 3,751 jobs. All three new statements use the standard axioms. Both independent reduction scripts passed. [Theorem and controls](lean/BlackLens/RingFiveRodClassification.lean)
 
-**Numerical.** The two previously enclosed seven-rod three-corner balances and the proposed projection estimate await separate independent reviews. A comparison of smallest observed worst-corner gaps at seven and eight rods is in progress.
+**Reviewed hand proof with exact computation.** On the remaining seven-rod turn, full balance requires \(\lvert2j_1+j_2\rvert/\sqrt{T}\ge\max(X,B)>j_1^2/1024\). An independent calculation covered 11,558 rational boxes and recovered the signed horizon corrections on both spin sheets. The result controls the normalized projection even as the horizon length shrinks. [Review and controls](notes/ring-seven-projection-gap-review.md)
+
+**Numerical.** The two inherited three-corner balances are in independent review. A comparison of smallest observed worst-corner gaps at seven and eight rods is in progress.
