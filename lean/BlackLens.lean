@@ -184,6 +184,7 @@ import BlackLens.GeneralTransferDet
 import BlackLens.GeneralTransferCollected
 import BlackLens.GeneralTransferInfinity
 import BlackLens.GeneralTransferMoments
+import BlackLens.GeneralCornerProduct
 
 /-!
 # Black lens study

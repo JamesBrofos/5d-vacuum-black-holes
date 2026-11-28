@@ -1,6 +1,6 @@
 # Study state
 
-**Updated 13:59 UTC on 28 November 2026.** On branch `two-spin-2026-11-28`, based at `b373bc4`. The 12:05:01 UTC start and 22:05:01 UTC stop time for the two-spin brief apply. At 13:42 UTC the user redirected the study to the general single-horizon conjecture. [General report](REPORT-2026-11-28-general.md) · [Precise conjecture](notes/general-conjecture.md) · [Earlier results](REPORT-2026-11-28-two-spin.md) · [Register](RESULTS.md)
+**Updated 14:13 UTC on 28 November 2026.** On branch `two-spin-2026-11-28`, based at `b373bc4`. The 12:05:01 UTC start and 22:05:01 UTC stop time for the two-spin brief apply. At 13:42 UTC the user redirected the study to the general single-horizon conjecture. [General report](REPORT-2026-11-28-general.md) · [Precise conjecture](notes/general-conjecture.md) · [Earlier results](REPORT-2026-11-28-two-spin.md) · [Register](RESULTS.md)
 
 ## Current step
 
@@ -8,7 +8,7 @@ For arbitrary primitive single-horizon rod structures, determine if spectrally s
 
 ## Verified general results
 
-The two exterior principal minors and shifted angular horizon form prove \(p^2≤\rho_R/\rho_L\) without a spin restriction. The two components and complete original-matrix argument passed separate mathematical reviews. The remaining main task is an end-to-end Lean theorem from the original arbitrary-list hypotheses. Independent six-/seven-rod number-field controls have indices two and three, strictly signed endpoints and the predicted inequalities. Nonextreme lens searches continue. [General theorem](notes/general-index-theorem.md) · [Exact controls](notes/general-mixed-controls.md)
+The two exterior principal minors and shifted angular horizon form prove \(p^2≤\rho_R/\rho_L\) without a spin restriction. The two components and complete original-matrix argument passed separate mathematical reviews. Lean proves the full inequality and both norm bounds from the native pole moments and expansions. The remaining main task is an end-to-end Lean theorem deriving those inputs from the original arbitrary-list hypotheses. Signed sources, native time pivots, exterior principal minors, cofactor cancellation and leading horizon normalization are checked. Independent six-/seven-rod number-field controls have indices two and three, strictly signed endpoints and the predicted inequalities. The nonextreme lens search finished with 3,672 trials on 18 diagrams and no candidate. An independent reviewer replayed the minima and verified every rod on all 18 best points. [General theorem](notes/general-index-theorem.md) · [Exact controls](notes/general-mixed-controls.md)
 
 ## Results available at the redirect
 
@@ -22,5 +22,5 @@ The two exterior principal minors and shifted angular horizon form prove \(p^2�
 |---|---|
 | A | Formalize the all-length exterior Gram decomposition, triangular minor bounds and native pivot interface. |
 | B | Formalize arbitrary native transfers, mixed pole sources, infinity coefficients and exterior time pivots. |
-| C | Complete numerical survey and formalize native shifted horizon interpolation and determinant expansion. |
+| C | Formalize native shifted horizon interpolation and determinant expansion. The completed search passed independent review. |
 | Director | Formalize angular interpolation, norm bounds, quantitative residue inequality and assembly. Maintain the report, verification and search stop rule. |
