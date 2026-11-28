@@ -13,6 +13,7 @@ import BlackLens.LensCoordinates
 import BlackLens.LensCertificate
 import BlackLens.LensNormalization
 import BlackLens.Nonexistence
+import BlackLens.ExceptionalBound
 
 /-!
 # Black lens study

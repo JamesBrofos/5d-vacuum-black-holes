@@ -68,8 +68,9 @@ Write \(m=|n|\), \(\rho=C/[d(h+d)]\), and
 \(L=1-\omega_1(\omega_1-nf_0)\).
 On the main chart \(L\ne0\), Lean proves the strict bound
 \(\rho>m(m+2)/(m+1)\) in
-\texttt{scaledC\_generic\_sharp\_bound}. Theorem~1 also gives
-\(C>0\) on the exceptional locus \(L=0\).
+\texttt{scaledC\_generic\_sharp\_bound}. For \(m\ge3\), Lean also proves
+\(\rho>2\) on both charts in
+\texttt{balance\_ratio\_gt\_two\_of\_three\_le\_abs}.
 
 \begin{proposition}[Exact computation]
 Let \(\mathcal A_n\) consist of real solutions of the moduli equations
@@ -87,18 +88,18 @@ of~\cite[Eqs.~(19)--(20)]{lens}. Then
 For \(m=1,2\), the upper horizon sign excludes \(L=0\) and the static
 family approaches the main-chart bound. For \(m\ge3\), the
 \href{https://github.com/JamesBrofos/black-lens/blob/043074b03fba3c82bfe8c07c59006e62667f1a53/notes/exceptions-nonzero.md}{exact reconstruction}
-on \(L=0\) gives \(\rho>2\) and a family in \(\mathcal A_n\) approaching
-\(2\). This computation and limiting argument lie outside Lean.
+on \(L=0\) gives a family in \(\mathcal A_n\) approaching
+\(2\). The limiting argument lies outside Lean.
 At \(n=3,10\) the main-chart infima are \(15/4,120/11\), respectively.
 The infimum over \(\mathcal A_n\) is \(2\) in both cases.
 
 \paragraph{Formalization and authorship.}
-The proof sources are in
+The original proof sources are in
 \href{https://github.com/JamesBrofos/black-lens/tree/043074b03fba3c82bfe8c07c59006e62667f1a53}{\texttt{JamesBrofos/black-lens} on GitHub},
 revision \texttt{043074b03fba}. In namespace \texttt{BlackLens},
 \texttt{balance\_pos\_of\_three\_residues} proves Theorem~1 and
 \texttt{no\_balance\_of\_three\_residues} excludes \(C=0\).
-These results and the main-chart bound use only \texttt{propext},
+All four named theorems use only \texttt{propext},
 \texttt{Classical.choice} and \texttt{Quot.sound} in Lean~4.34.1.
 Anthropic's Claude Code set up the study and transcribed the moduli
 equations. OpenAI Codex agents derived and reviewed arguments, wrote
