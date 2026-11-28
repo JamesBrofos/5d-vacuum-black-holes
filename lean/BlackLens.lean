@@ -207,6 +207,7 @@ import BlackLens.GeneralHorizonNativeEndpoints
 import BlackLens.GeneralHorizonNativePoles
 import BlackLens.GeneralHorizonNative
 import BlackLens.GeneralSingleHorizon
+import BlackLens.GeneralRegularSymmetry
 
 /-!
 # Black lens study

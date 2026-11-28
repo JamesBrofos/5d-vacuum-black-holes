@@ -1,4 +1,4 @@
-# The single-horizon index bound and a quantitative cone mismatch
+# The single-horizon index bound and the relative residue mismatch
 
 Let the rods, data and signs be those in the [precise statement](general-conjecture.md). No bound on either angular momentum, no restriction on the primitive axial vectors beyond admissibility, and no bound on the finite rod count enter the argument. For an ordinary axis–axis corner set \(U_i=-2r_i^+>0\), \(L_{i+1}=2r_{i+1}^->0\), where the two subscripts refer to its incident rods. Define
 \[
@@ -27,9 +27,9 @@ The orientations in these two inequalities differ because the horizon is approac
 \]
 For linearly independent neighbors, the proof constructs a positive form of determinant one in which each squared norm is at most \(\sqrt{D_+H_-R_-H_+}\). [Endpoint scales, convexity and dual residues](general-horizon-form.md)
 
-Multiplying (2) and applying (3) proves (1). The proof adds positive columns when adding rods to either side, while the triangular determinant records each new ordinary-corner ratio. At balance these factors cancel, leaving an index bound independent of chain length. For a dependent pair the index is zero and the claim is immediate.
+Multiplying (2) and applying (3) proves (1). The proof adds positive columns when adding rods to either side, while the triangular determinant records each new ordinary-corner ratio. At balance these factors cancel, leaving an index bound independent of chain length. For a dependent pair the index is zero. A determinant-one form with the requested norm bound is obtained by assigning a small eigenvalue along the common line and its reciprocal in the perpendicular direction. The positive upper bound permits this simultaneous rescaling.
 
-## Relative rather than raw gaps
+## Relative residue gaps
 
 Let \(p=|\det(v_H^-,v_H^+)|\ge2\), let \(k\ge1\) be the number of finite axes, and let \(g=\max_i|b_{i,i+1}|\). Then
 \[
@@ -38,7 +38,6 @@ Let \(p=|\det(v_H^-,v_H^+)|\ge2\), let \(k\ge1\) be the number of finite axes, a
 Indeed \(b=(U-L)/(U+L)\), so both \(U/L\) and its reciprocal are at most \((1+g)/(1-g)\). There are exactly \(k\) factors in (1). For index two (4) gives \(1/3\) at five rods, approximately 0.2270 at six, and approximately 0.1716 at seven. The bound concerns the normalized residue mismatch on the signed moduli space, including approaches to extremality at fixed rod count. For a reconstructed regular metric, the residue equality follows from the corner and axis regularity conditions. Assigning opening angles away from balance additionally requires geometric information about the conformal factor. The sharpness of (4) over arbitrary diagrams is open. [Conical parameters and regularity, equations (25)–(26)](https://arxiv.org/abs/2008.12761)
 
 The original-matrix experiments include mixed-side six- and seven-rod examples, a signed non-diagonal index-two six-rod example, rotating split data, and Myers–Perry. On the signed static split index-two example the three quantities in (1)–(3) give \(4\le225/16\le400/9\). On rotating two-spin Myers–Perry both bounds are equalities with index one. The winding-zero balanced ring satisfies every surviving corner law and has index zero. The regular-spacetime consequence uses the necessity of the original normalized rod equations under the global assumptions stated in the [conjecture](general-conjecture.md).
-
 
 ## Lean statements
 
