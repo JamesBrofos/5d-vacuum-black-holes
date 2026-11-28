@@ -32,6 +32,7 @@ import BlackLens.FiveRodSliceElimination
 import BlackLens.FiveRodSliceSigns
 import BlackLens.FiveRodSliceWitness
 import BlackLens.FiveRodSpectral
+import BlackLens.FiveRodUpperPotentials
 
 /-!
 # Black lens study
