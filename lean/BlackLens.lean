@@ -166,6 +166,14 @@ import BlackLens.GeneralTimePivot
 import BlackLens.GeneralTimePivotNative
 import BlackLens.GeneralRodStatement
 import BlackLens.GeneralRodWitness
+import BlackLens.GeneralGramSources
+import BlackLens.GeneralGramIndexing
+import BlackLens.GeneralGramRodColumns
+import BlackLens.GeneralGramBoundary
+import BlackLens.GeneralGramRodNodes
+import BlackLens.GeneralGramTimeSquares
+import BlackLens.GeneralGramNativeBounds
+import BlackLens.GeneralRodIndex
 
 /-!
 # Black lens study

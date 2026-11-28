@@ -84,3 +84,5 @@ For the balanced four-rod winding-zero ring with \(j_1=8/7,\omega_1=1/2\), (1) g
 
 
 The exterior time pivots have now also been checked directly on the original arbitrary-list transfers. Every ordinary axial transfer fixes the time column. The one remaining horizon factor reads the negative projected horizon column as the time-time residue, while its signed-square reading gives the quadratic equation for the pivot. The native time moment forces its magnitude to be nonzero. [Time columns](../lean/BlackLens/GeneralTimePivot.lean) · [Original pivot readings](../lean/BlackLens/GeneralTimePivotNative.lean)
+
+Indexing those columns by the physical junctions and restricting the original row sums to either exterior gives both principal-minor inequalities from one hypothesis, the summed residue coefficient of the genuine mixed pairings. Time pivots are derived internally. Balancing an ordinary physical cut sets its corresponding product factor to one on either side. [Original indexed estimate](../lean/BlackLens/GeneralGramNativeBounds.lean) · [Balance at physical cuts](../lean/BlackLens/GeneralRodIndex.lean)
