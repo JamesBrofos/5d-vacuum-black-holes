@@ -22,3 +22,5 @@ The [penultimate source calculation](../lean/BlackLens/RingPenultimateSource.lea
     G_Y=r(-f_0,c_1/e,1)^{\otimes2}.
 \]
 Here both spins are arbitrary; the formula also holds when the first junction of the last axis is incident on the horizon. The declaration `penultimate_gram_pole` builds from the native chain and its strict signs. In the angular product the identity \(v c=e\) supplies the final component independently of the complementary generator.
+
+The native [right-sided exclusion](../lean/BlackLens/RingOneSpinChart.lean) now combines the time recurrence, signed penultimate minor, and three-row spatial jump inequality. Its premises are the original signed matrix data, primitive angular lattice, an empty left finite list, at least two right axes and \(j_2=0\). It proves failure of full balance at any horizon index. The construction reads both finite generator directions from the physical lattice, permits either orientation on the terminal axis, and uses its actual complementary frame.

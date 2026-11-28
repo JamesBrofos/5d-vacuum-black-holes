@@ -285,6 +285,7 @@ import BlackLens.RingTerminalAngularRows
 import BlackLens.RingTerminalAngularSites
 import BlackLens.RingTerminalAngularMoment
 import BlackLens.RingTerminalAngularBound
+import BlackLens.RingOneSpinChart
 
 /-!
 # Black lens study
