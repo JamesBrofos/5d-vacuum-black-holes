@@ -359,6 +359,7 @@ import BlackLens.RingFirstTimePolynomial
 import BlackLens.RingSpatialPeriodReturns
 import BlackLens.RingDoubletonPolynomial
 import BlackLens.RingDoubletonLargeTime
+import BlackLens.RingFirstAxisReturn
 import BlackLens.RingFiveRodClassification
 import BlackLens.RingSixPressureReadings
 import BlackLens.RingSixJumpBound
