@@ -219,6 +219,15 @@ import BlackLens.GeneralRegularSymmetry
 import BlackLens.GeneralCornerPressureSource
 import BlackLens.GeneralCornerPressureMeasure
 import BlackLens.GeneralCornerPressure
+import BlackLens.RingTimeMeasureMoment
+import BlackLens.RingNativeTimeBudget
+import BlackLens.RingTimePressureCap
+import BlackLens.RingTimeBudgetWitness
+import BlackLens.RingSplitBudgetArithmetic
+import BlackLens.RingEndpointTimeRows
+import BlackLens.RingOuterPressureMeasure
+import BlackLens.RingSplitTimeHorizon
+import BlackLens.RingSplitFiniteLength
 import BlackLens.GeneralCornerPressureProduct
 import BlackLens.GeometricEndpoint
 import BlackLens.GeometricDataIndex
@@ -244,6 +253,8 @@ import BlackLens.RingRealFrameWitness
 import BlackLens.OneAxisRing
 import BlackLens.RingAdmissibleData
 import BlackLens.RingExteriorGram
+import BlackLens.RingBoundaryProjection
+import BlackLens.RingNativeBoundaryProjection
 import BlackLens.RingExteriorRayleigh
 import BlackLens.RingExteriorNative
 import BlackLens.RingExteriorTerminal
