@@ -355,6 +355,7 @@ import BlackLens.RingSpatialPeriodRows
 import BlackLens.RingSpatialPeriodLimit
 import BlackLens.RingSpatialPeriodMoments
 import BlackLens.RingOppositeListPressures
+import BlackLens.RingFirstTimePolynomial
 import BlackLens.RingSpatialPeriodReturns
 import BlackLens.RingFiveRodClassification
 import BlackLens.RingSixPressureReadings

@@ -31,7 +31,7 @@ private theorem rectangle {M t : ℝ} (a b c d : ℝ)
   obtain ⟨y,yn,ye⟩:=coord c d t tl th
   rw [xe,ye];exact sign x y xn yn
 
-private macro "certify" : tactic => `(tactic|(
+local macro "certify" : tactic => `(tactic|(
   intro x y hx hy
   have xp : 0<1+x:=by linarith
   have yp : 0<1+y:=by linarith
@@ -58,6 +58,18 @@ theorem first_time_deficit {M t : ℝ} (mn : 0≤M) (mh : M<1) (tn : 0≤t) (th 
           · apply rectangle (5/8) (3/4) (39/100) (13/25) <;> first | linarith | certify
       · apply rectangle (3/4) (1) (13/50) (13/25) <;> first | linarith | certify
 
+/-- The ratio restriction is active. At M=t=3/5 the deficit is negative. -/
+theorem first_time_deficit_control : deficit (3/5) (3/5) = -3/6250 := by
+  norm_num [deficit]
+
+/-- A point strictly inside the rectangle with both measured readings positive. -/
+theorem first_time_deficit_witness :
+    (0:ℝ)<1/2 ∧ (1:ℝ)/2<1 ∧ (0:ℝ)<1/3 ∧ (1:ℝ)/3<13/25 ∧
+      deficit (1/2) (1/3) = 35/1728 := by
+  norm_num [deficit]
+
+#print axioms first_time_deficit_witness
+#print axioms first_time_deficit_control
 #print axioms first_time_deficit
 end
 end BlackLens.RingFirstTime
