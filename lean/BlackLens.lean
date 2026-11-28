@@ -56,6 +56,10 @@ import BlackLens.FiveRodOuterMoments
 import BlackLens.FiveRodOuterObstruction
 import BlackLens.FiveRodOneAxesScalar
 import BlackLens.FiveRodOuterRelative
+import BlackLens.FiveRodOneOuterMinor
+import BlackLens.FiveRodOneAxisRows
+import BlackLens.FiveRodRotatingSymmetry
+import BlackLens.FiveRodOneAxesObstruction
 
 /-!
 # Black lens study
