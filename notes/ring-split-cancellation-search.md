@@ -1,0 +1,13 @@
+# Searching split rings on both sides of zero projected momentum
+
+The common horizon axis is \(v=(b,1)\), \(b=1,2,3\), with the left exterior \(L=(0,1)\) and right exterior \(R=(1,0)\). The survey uses three primitive layouts: left finite lists \((R,v)\), \((R,(b+1,1),v)\) and \((R,v)\), with respective right lists \((v)\), \((v)\) and \((v,(b-1,1))\). Their two directions at the horizon coincide and all ordinary determinants have magnitude one. The spin ratio lies in either \(-b+(.018,.44)\) or \(-b-(.018,.44)\). Thus both exterior spins are nonzero, the projected spin is nonzero, and it is smaller than either exterior spin in magnitude. [Necessary cancellation](ring-split-spin-cancellation.md) · [Six-rod exclusion at exact cancellation](ring-split-projected-zero.md)
+
+For each layout and winding the six independent initializations start with left total length in [0.08,0.85] and right/left total ratio in [0.025,0.55], with a Dirichlet split on each populated side. The root search fixes the geometry and spin ratio at five successive horizons, then fits the geometry and ratio twice against the symmetry and corner residuals at relative weights 0.07 and 0.45; after each fit it projects back to the symmetry equations. The final prescribed horizons are 0.00125, 0.00375 or 0.0125. A stage has a cap of 110 function calls and seed 28111851. Every real objective evaluation checks the discovery rule before any pruning. All finite lengths can vary by factors between 0.06 and 4 of their individual starting values during a joint fit. The check uses the physical spin ratio, without imposing a vanishing angular velocity or time jump. [Search implementation](../scripts/ring_split_cancellation_search.py)
+
+| Layout | Stages | Capped | Monitored real evaluations | Signed stages passing open-rod tests | Smallest maximum relative gap at \(0.00019<h<0.02\) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Six rods | 162 | 34 | 6,240 | 94 | 0.3345771593 |
+| Seven, three finite axes left | 162 | 42 | 6,626 | 47 | 0.5281422325 |
+| Seven, two finite axes on each side | 162 | 42 | 7,138 | 82 | 0.6336930189 |
+
+The 54 initializations produced no discovery. A reviewer independently recomputed the original matrices at the three best printed tuples, evaluated the symmetry tolerance using rational arithmetic and used exact root counts for the open-rod signs. These are numerical fits on finitely many branches. The best row on each side of the cancellation hyperplane supplies a starting point for a further search constrained to the square lower-gauge equations. [Six-rod data](../data/ring-split-cancellation-six.json) · [Three-left data](../data/ring-split-cancellation-three-left.json) · [Two-each data](../data/ring-split-cancellation-two-each.json)
