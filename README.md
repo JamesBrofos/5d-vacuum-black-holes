@@ -1,6 +1,6 @@
 # Five-dimensional vacuum black hole classification
 
-**Only two balanced single-horizon rod diagrams survive the signed equations and the primitive angular lattice in five-dimensional stationary biaxial vacuum gravity.** One has a spherical horizon and three rods. The other is a four-rod black ring. Lean excludes every lens horizon of order two or greater and every diagram with extra finite axes, for arbitrary angular momenta. It also recovers the two lengths and both signed spins of the surviving ring directly from its rod data. [Diagram classification](lean/BlackLens/RingFullClassification.lean) · [Four-rod data and exterior theorem](lean/BlackLens/RingFourRodPhysicalData.lean)
+**Only two balanced single-horizon rod diagrams survive the signed equations and the primitive angular lattice in five-dimensional stationary biaxial vacuum gravity.** One has a spherical horizon and three rods. The other is a four-rod black ring. Lean excludes every lens horizon of order two or greater and every diagram with extra finite axes, for arbitrary angular momenta. It also recovers the two lengths and both signed spins of the surviving ring directly from its rod data. [Diagram classification](lean/VacuumBlackHoles/RingFullClassification.lean) · [Four-rod data and exterior theorem](lean/VacuumBlackHoles/RingFourRodPhysicalData.lean)
 
 Under the geometric hypotheses below, the exterior is therefore Myers–Perry or Pomeransky–Sen'kov, including the static Tangherlini black hole and the singly spinning Emparan–Reall ring. This strengthens uniqueness at a fixed rod diagram by determining which diagrams are possible in the first place. [One-page proof sketch](classification-summary.pdf)
 
@@ -8,11 +8,33 @@ Under the geometric hypotheses below, the exterior is therefore Myers–Perry or
 
 The intended spacetime is five-dimensional, analytic, stationary, asymptotically flat and vacuum, with positive mass, two commuting rotational symmetries and one connected nonextremal horizon. Its domain of outer communication satisfies the global hypotheses of Hollands–Yazadjiev §2, including global hyperbolicity. A *rod* is an interval on the boundary of the space obtained by quotienting out the symmetries. It records where a particular circle of rotation shrinks, or where the horizon lies. Smoothness requires primitive integer rotation generators, smooth axis junctions and balance without a conical defect. [Geometric hypotheses](notes/trust-boundary.md)
 
-The problem began with a proposed black hole with a lens-space horizon. The final obstacle involved rings with extra axis segments on both sides of the horizon. Their number and winding are unbounded. Theorem S accounts for every additional segment in inequalities for the physical angular momenta. Those inequalities exclude balance for the entire class at once. [Original black-lens question](https://arxiv.org/abs/2012.00381) · [Theorem S](lean/BlackLens/RingTheoremS.lean) · [Proof on arbitrary rod lists](notes/ring-split-all-pressure.md)
+The problem began with a proposed black hole with a lens-space horizon. The final obstacle involved rings with extra axis segments on both sides of the horizon. Their number and winding are unbounded. Theorem S accounts for every additional segment in inequalities for the physical angular momenta. Those inequalities exclude balance for the entire class at once. [Original black-lens question](https://arxiv.org/abs/2012.00381) · [Theorem S](lean/VacuumBlackHoles/RingTheoremS.lean) · [Proof on arbitrary rod lists](notes/ring-split-all-pressure.md)
 
-## What Lean checks and what the geometry supplies
+## Main theorems
 
-The orbit-space and spectral reduction relate a regular metric to ordered rods, their endpoint signs and the primitive angular lattice. Smoothness makes the residues cancel at each ordinary axis junction. From these inputs Lean classifies the diagrams and derives the family parameters of an arbitrary balanced four-rod ring. The derivation covers both Weyl orders, independent spin signs and the zero second-spin boundary. [Geometric inputs](lean/BlackLens/PublishedGeometricInputs.lean) · [Four-rod derivation](notes/ring-four-rod-chart-inverse.md) · [Citation and sign audit](notes/citation-audit.md#pomeranskysenkov-comparison-in-lt-56)
+All statements are in Lean, in the library `VacuumBlackHoles`. The native system is the Lucietti–Tomlinson boundary data, written `Signed`; balance at every ordinary axis corner is `Balanced`; and `AdmissibleLattice` requires primitive integer rod vectors with unimodular corners.
+
+| Statement | Lean | File |
+| --- | --- | --- |
+| Every balanced admissible datum is the three-rod diagram of index one or a four-rod ring | `admissible_balanced_diagram` | [RingFullClassification.lean](lean/VacuumBlackHoles/RingFullClassification.lean) |
+| The horizon index obeys \(p^2\le\rho_R/\rho_L\); at balance \(p\le1\), so there are no lens horizons | `index_product_bound`, `balanced_horizon_index` | [GeneralSingleHorizon.lean](lean/VacuumBlackHoles/GeneralSingleHorizon.lean) |
+| With any finite axis the bound is strict, so a spherical horizon has no finite axes | `balanced_horizon_index_strict`, `published_spherical_section_no_finite_axes` | [BubbleExteriorRigidity.lean](lean/VacuumBlackHoles/BubbleExteriorRigidity.lean), [BubbleRodDiagram.lean](lean/VacuumBlackHoles/BubbleRodDiagram.lean) |
+| Theorem S: no balanced split ring has two or more finite axes on its smaller-pivot side | `smaller_side_split_unbalanced`, `admissible_split_ring_unbalanced` | [RingTheoremS.lean](lean/VacuumBlackHoles/RingTheoremS.lean) |
+| The surviving four-rod ring has the lengths and signed spins of a Pomeransky–Sen'kov ring | `published_four_rod_physical_data` | [RingFourRodPhysicalData.lean](lean/VacuumBlackHoles/RingFourRodPhysicalData.lean) |
+| Under the published inputs the exterior is Myers–Perry or Pomeransky–Sen'kov | `published_single_horizon_exterior_of_member_data` | [RingFourRodPhysicalData.lean](lean/VacuumBlackHoles/RingFourRodPhysicalData.lean) |
+| Lucietti–Tomlinson's four-rod conjecture: the balance polynomial is positive for every winding \(n\ne0\) | `positiveBalance_all`, with corollary `noRegularBlackLens` | [Nonexistence.lean](lean/VacuumBlackHoles/Nonexistence.lean) |
+
+Witness modules (files ending in `Witness.lean`) show that the hypotheses are satisfiable, including signed admissible data with many finite axes, and that both balanced four-rod rings and the three-rod sphere pass. A balanced datum with real-rescaled, nonprimitive frames shows that `AdmissibleLattice` cannot be dropped.
+
+## What Lean checks and what is assumed
+
+The theorems take these published results as explicit hypotheses rather than proving them:
+
+- `PublishedGeometricInputs`: the Hollands–Yazadjiev orbit space and rod structure, the Lucietti–Tomlinson necessary matrix form, smooth corners, and the horizon-topology dictionary. [Statement](lean/VacuumBlackHoles/PublishedGeometricInputs.lean) · [Sources](notes/trust-boundary.md)
+- `PublishedExteriorUniqueness`: Hollands–Yazadjiev exterior uniqueness (arXiv:0812.3036, Theorem 5), static uniqueness, and the invariants of the Myers–Perry family. [Statement](lean/VacuumBlackHoles/SphereClassification.lean)
+- The invariants of the explicit Pomeransky–Sen'kov metrics (`memberData`). Lean itself derives that a balanced four-rod datum matches one of them.
+
+The orbit-space and spectral reduction relate a regular metric to ordered rods, their endpoint signs and the primitive angular lattice. Smoothness makes the residues cancel at each ordinary axis junction. From these inputs Lean classifies the diagrams and derives the family parameters of an arbitrary balanced four-rod ring. The derivation covers both Weyl orders, independent spin signs and the zero second-spin boundary. [Geometric inputs](lean/VacuumBlackHoles/PublishedGeometricInputs.lean) · [Four-rod derivation](notes/ring-four-rod-chart-inverse.md) · [Citation and sign audit](notes/citation-audit.md#pomeranskysenkov-comparison-in-lt-56)
 
 For the physical conclusion, the measured exterior and the explicit comparison metrics must share a mass normalization and angular frame and satisfy the hypotheses of exterior uniqueness. For the standard nondegenerate doubly spinning ring, the geometric note proves that every inextendible causal curve crosses each level of stationary time. This establishes global hyperbolicity of the comparison exterior throughout the open two-spin family. The proof uses published stable causality and separate estimates at the horizon and infinity. This argument, the passage from a spacetime to rod data, the physical metric realization and the uniqueness theorems are outside Lean. [Cauchy-time proof](notes/ps-exterior-cauchy.md) · [Published stable causality](https://arxiv.org/abs/1010.0213) · [Physical comparison and hypotheses](notes/ring-full-classification.md#review-of-the-geometric-hypotheses)
 
@@ -27,7 +49,7 @@ For the physical conclusion, the measured exterior and the explicit comparison m
 
 The familiar nonuniqueness at fixed mass and spins survives. A Myers–Perry hole, a thin ring and a fat ring can share these charges while having three different horizon interval lengths. [Exact comparison](scripts/check_known_exterior_families.py)
 
-[Geometric input examples](lean/BlackLens/PublishedExampleWitnesses.lean) · [Rotating spherical witness](lean/BlackLens/GeneralTransferRotatingWitness.lean) · [Ring comparison family](lean/BlackLens/RingPomeranskySenkovFamily.lean) · [Exact special cases](notes/ring-full-classification.md#controls)
+[Geometric input examples](lean/VacuumBlackHoles/PublishedExampleWitnesses.lean) · [Rotating spherical witness](lean/VacuumBlackHoles/GeneralTransferRotatingWitness.lean) · [Ring comparison family](lean/VacuumBlackHoles/RingPomeranskySenkovFamily.lean) · [Exact special cases](notes/ring-full-classification.md#controls)
 
 ## Reproduce the checks
 
@@ -46,6 +68,12 @@ uv run python scripts/check_known_exterior_families.py
 
 To typeset the technical summary, run `pdflatex classification-summary.tex` with a TeX installation.
 
-The checkout pins Lean and Mathlib. The build checks that every study module is imported, treats warnings as errors and rejects new axiom declarations. The main classifications print only `propext`, `Classical.choice` and `Quot.sound`. Their geometric hypotheses appear in the theorem statements. [Toolchain](lean-toolchain) · [Results register](RESULTS.md) · [Research history](log/2026-11-28.md)
+The checkout pins Lean and Mathlib. The build checks that every study module is imported, treats warnings as errors and rejects new axiom declarations. The main classifications print only `propext`, `Classical.choice` and `Quot.sound`. Their geometric hypotheses appear in the theorem statements. [Toolchain](lean-toolchain)
 
-AI agents contributed to the arguments, source checks, Lean proofs, computations and exposition. The results are provisional pending independent human review. [Technical summary source](classification-summary.tex) · [Source papers](references/README.md)
+## How this was produced
+
+This work was carried out by AI systems under the direction of James Brofos, between 27 and 28 November 2026. OpenAI's Codex (model GPT-6.2-astra) proposed the arguments, wrote the notes and the Lean proofs, and ran its own subagent reviews of each argument. Anthropic's Claude (Opus 5.5) wrote the research briefs and reviewed the results independently. It rebuilt the key boundary computations from the published papers ([scripts/independent_reduction_check.py](scripts/independent_reduction_check.py), [scripts/independent_five_rod_check.py](scripts/independent_five_rod_check.py)) and rebuilt pinned commits to confirm the Lean results.
+
+The Lean proofs are machine-checked against Mathlib with only the axioms `propext`, `Classical.choice` and `Quot.sound`. No independent human expert has yet reviewed the mathematics. The places most worth checking are the published inputs above, Theorem S, and the Cauchy-time argument for the comparison ring.
+
+The research record (briefs, logs, run reports, search data, exploratory scripts and superseded Lean modules) is preserved at the tag [`research-record`](https://github.com/JamesBrofos/5d-vacuum-black-holes/tree/research-record). The notes link there for files that are no longer in this tree. [Technical summary source](classification-summary.tex) · [Source papers](references/README.md)

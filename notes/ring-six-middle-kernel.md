@@ -27,7 +27,7 @@ Orient the reflected case as \(a=1\), with \(1/2<z<1\). Thus
  b^2(1+2t)=(1-t^2)(dXp-sYr)+SZq(1-m)^2,\qquad
  Sq(1-m)^2\ge(1-t^2)(sr-dp).
 \]
-The inequality follows by subtracting the first contraction from \(\Phi(h,h)\). The arguments do not require either angular velocity to vanish. [Raw matrix checks](../scripts/ring_six_middle_kernel.py)
+The inequality follows by subtracting the first contraction from \(\Phi(h,h)\). The arguments do not require either angular velocity to vanish. [Raw matrix checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_six_middle_kernel.py)
 
 There is a stronger upper bound on the absolute middle jump than the norm alone. Let \(u_i\) be the three projected lower weights, \(w=\omega_1^2\), and let \(A,B\) be the two interpolants before their constant \(w\) is subtracted. Since the first pole has product \((u_1/X)(u_1/d)=1/D_1>4\), one must have \(\sum_{i>1}u_i/X_i<w\). Otherwise both \(A-w,B-w\) would exceed or equal their first-pole contributions, contradicting \((A-w)(B-w)=T^2<1\). Therefore with \(x=1/r,\ y=1/q\) one has
 \[
@@ -38,7 +38,7 @@ The complete terminal time/angular determinant also restricts the sign of \(t\).
 \[
  (1-k)A_m^2-2zk A_m t+k B_z t^2\le (k-B_z)(q-1)/p .
 \]
-All quantities here are finite, with \(B_z>0, 0<k<1\). In particular negative or zero \(t\) requires \((1-k)(1-m)^2\le(k-B_z)(q-1)/p\). The inequalities have not excluded both signs throughout the compact positive-length region. [Terminal determinant before substitution](ring-terminal-time-value.md) · [Exact algebra](../scripts/ring_six_middle_kernel.py)
+All quantities here are finite, with \(B_z>0, 0<k<1\). In particular negative or zero \(t\) requires \((1-k)(1-m)^2\le(k-B_z)(q-1)/p\). The inequalities have not excluded both signs throughout the compact positive-length region. [Terminal determinant before substitution](ring-terminal-time-value.md) · [Exact algebra](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_six_middle_kernel.py)
 
 ## The two separate horizon squares
 

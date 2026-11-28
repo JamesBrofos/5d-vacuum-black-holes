@@ -17,7 +17,7 @@ Here \(G_D\) is the doubled-coordinate lower spatial gauge. If \(L=dt+(d+t)x\), 
 \[
  2h Lr_D^- = h(d+t)G_D-dS[n+j_2(\omega_1-n\omega_2)] .
 \]
-On gauged data with \(r_D^->0\), the sign of \(L\) is therefore opposite to that of the rotation factor in (28) of the four-rod paper. The [exact check](../scripts/five_rod_small_second_spin.py) verifies both contractions against the original five-rod matrices as rational identities.
+On gauged data with \(r_D^->0\), the sign of \(L\) is therefore opposite to that of the rotation factor in (28) of the four-rod paper. The [exact check](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_small_second_spin.py) verifies both contractions against the original five-rod matrices as rational identities.
 
 ## Compactness of the variables entering the spatial equations
 
@@ -43,7 +43,7 @@ At all three endpoints the limiting spatial block is exactly the singly spinning
 
 ## Controls and numerical test
 
-At \(n=2,h=d=e=1,x=-1/2,t=0\) take both spins, velocities and time jumps zero. All gauges and skew entries vanish and all eight signs hold. The cofactor gives \(L=-1/2,r_D^-=4\). This is the existing Lean witness for signed spectral data. At \(n=3\) the previously verified local inner-balanced family includes points with both spins nonzero and bounded velocities, lying in compact positive length boxes. [Lean witness](../lean/BlackLens/FiveRodCornerControls.lean) · [Two nonzero spins](five-rod-two-spin-branches.md)
+At \(n=2,h=d=e=1,x=-1/2,t=0\) take both spins, velocities and time jumps zero. All gauges and skew entries vanish and all eight signs hold. The cofactor gives \(L=-1/2,r_D^-=4\). This is the existing Lean witness for signed spectral data. At \(n=3\) the previously verified local inner-balanced family includes points with both spins nonzero and bounded velocities, lying in compact positive length boxes. [Lean witness](../lean/VacuumBlackHoles/FiveRodCornerControls.lean) · [Two nonzero spins](five-rod-two-spin-branches.md)
 
 At winding zero the fully signed static point \(d=1/6,e=1/2,h=1,x=-1/12,t=1/6\) has \(L=0,r_D^-=3/2\). Both limiting projections used to bound \(x\) vanish there. On the exact winding-zero inner-balanced extremal family both relative gaps and all three projected spin products tend to zero. On the winding-one extremal families they do so on both balance surfaces. Their length triples approach the boundary. At the winding-zero balanced four-rod ring the surviving corner matches exactly, and the E rod has zero length. [Zero-winding extremal control](five-rod-zero-extremal.md) · [Ring control](five-rod-collision.md)
 

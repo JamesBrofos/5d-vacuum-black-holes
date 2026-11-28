@@ -26,7 +26,7 @@ Suppose the right list has exactly one finite axis \(E=L=(0,1)\) and the left li
  H_-^{-1}=1+us+\frac{j_2^2}{h^2R_-},\qquad
  (1+us)R_-H_-+\sum_{x<d}E_x^2=q-1 .
 \]
-For the second identity, sum the E diagonal. Its lower horizon contribution is \(-H_-j_2^2/h^2\), its upper horizon and terminal contributions are \(R_-,-q\), and its infinity coefficient is \(-1\). On the balanced four-rod ring the sum is empty. [Horizon pivots](../lean/BlackLens/GeneralTimePivotNative.lean) · [Time pole support](general-exterior-spin.md)
+For the second identity, sum the E diagonal. Its lower horizon contribution is \(-H_-j_2^2/h^2\), its upper horizon and terminal contributions are \(R_-,-q\), and its infinity coefficient is \(-1\). On the balanced four-rod ring the sum is empty. [Horizon pivots](../lean/VacuumBlackHoles/GeneralTimePivotNative.lean) · [Time pole support](general-exterior-spin.md)
 
 **Restriction using just the two exterior balances.** Let \(P\) be the common magnitude at the left exterior and assume \(u=q\) at the right. Define
 \[
@@ -72,7 +72,7 @@ This zero-spin specialization describes signed, possibly unbalanced spectra. A s
 \]
 This estimate requires positive measured separation and holds without exact exterior balance.
 
-The exact checker verifies the transport relation with symbolic velocities, angular momenta and finite jumps, the mixed moment on the balanced singly and doubly spinning four-rod rings, and its split signs and weights on signed, unbalanced six- and eight-rod controls. At the six-rod control the two sides of the single-right formula are \(627/515=1+112/515\). [Original-matrix checker](../scripts/ring_split_repeated_axis.py)
+The exact checker verifies the transport relation with symbolic velocities, angular momenta and finite jumps, the mixed moment on the balanced singly and doubly spinning four-rod rings, and its split signs and weights on signed, unbalanced six- and eight-rod controls. At the six-rod control the two sides of the single-right formula are \(627/515=1+112/515\). [Original-matrix checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_split_repeated_axis.py)
 
 ## The scalar target with the solitary axis on the other side
 

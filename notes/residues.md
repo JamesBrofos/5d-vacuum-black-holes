@@ -149,7 +149,7 @@ The script first constructs both transfer products at each endpoint,
 independently of \(D,C,G,V,A\), and compares their contractions with the
 six formulas. All comparisons below are identities of rational functions
 on the domains where the displayed denominators are nonzero.
-[Exact residue checks](../scripts/residues.py)
+[Exact residue checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/residues.py)
 
 * In the static solution, \(t=D/d-n^2\) from (40). Equations (42)–(44)
   give \(r_D^+=-(t+1)/2\) as in (46), \(r_D^-=(t+n^2)/2\), and

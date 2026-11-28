@@ -22,7 +22,7 @@ Here \(G_D\) is the spatial entry of the lower \(D\) gauge in the doubled spectr
  2t r_E^-du=X(d+1)e,\qquad
  2esp r_R^-=(s+1)Y .
 \]
-The script checks the cofactor and the other two identities as polynomial equalities after clearing positive length denominators. They hold without any division by \(X,t\), or the spin. [Symbolic check](../scripts/five_rod_slice_weights.py)
+The script checks the cofactor and the other two identities as polynomial equalities after clearing positive length denominators. They hold without any division by \(X,t\), or the spin. [Symbolic check](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_slice_weights.py)
 
 The right equation gives \(Y>0\). If \(X\le0\) the middle equation gives \(t\le0\). In the displayed definition of \(W\), the first three summands are then nonpositive and \((t-e)u^2<0\). This makes \(2hXYr_D^-+dW<0\), a contradiction. Thus \(X>0\); the gauge gives \(t>0\), and the first equation gives \(W<0\).
 
@@ -36,4 +36,4 @@ is positive, since \(Y>0\). Therefore \(t<e\). Finally,
 \]
 implies \(u^2>X(2u+e-t)\). Division by \(2u+e-t>2u>0\) gives both upper bounds.
 
-The rational rotating witness has \(X=2468475/23172616\) and \(t=298125/2896577\), and meets every stated hypothesis. At the certified outer-balanced point \(X\) is just over \(10^{-5}\). The balanced four-rod ring obtained on \(D\)-collapse gives \(d=X=t=0\), where both strict lower bounds fail. At the interior winding-zero control \(d=1/6,e=1/2,f_1^D=-1/12,f_1^E=1/6\) with all time data zero, the gauge and skew entries vanish but the proposed winding-one expression \(2hXYr_D^-+dW\) equals \(25/648\). The original sign-only counterexample has all endpoint signs and gives \(283/64\) for this same expression. [Exact controls](../scripts/five_rod_slice_weights.py)
+The rational rotating witness has \(X=2468475/23172616\) and \(t=298125/2896577\), and meets every stated hypothesis. At the certified outer-balanced point \(X\) is just over \(10^{-5}\). The balanced four-rod ring obtained on \(D\)-collapse gives \(d=X=t=0\), where both strict lower bounds fail. At the interior winding-zero control \(d=1/6,e=1/2,f_1^D=-1/12,f_1^E=1/6\) with all time data zero, the gauge and skew entries vanish but the proposed winding-one expression \(2hXYr_D^-+dW\) equals \(25/648\). The original sign-only counterexample has all endpoint signs and gives \(283/64\) for this same expression. [Exact controls](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_slice_weights.py)

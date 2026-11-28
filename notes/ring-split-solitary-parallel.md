@@ -43,7 +43,7 @@ If \(U=0\), this contradicts the shifted-time bound immediately. Otherwise arith
 \]
 as \(4K>1+C\). This is the required contradiction. The solitary right axis is used to read the entire remote squared angular weight as \(1/q\); the parallelism is used to identify the repeated-row momentum with \(j_2\). The balanced four-rod ring has no first ordinary node on the left and so supplies no \(K\) of the stipulated kind.
 
-The [exact checker](../scripts/ring_split_solitary_parallel.py) reconstructs the solitary remote weight, the full shifted-time identity and the weighted Cauchy bound from the signed matrices. It checks static six-rod and rotating five-rod split controls and the genuine four-rod balanced family. It also checks the normalized radical majorant at repeated horizon generators and the scalar contradiction.
+The [exact checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_split_solitary_parallel.py) reconstructs the solitary remote weight, the full shifted-time identity and the weighted Cauchy bound from the signed matrices. It checks static six-rod and rotating five-rod split controls and the genuine four-rod balanced family. It also checks the normalized radical majorant at repeated horizon generators and the scalar contradiction.
 
 ## No collapse at any spin when the solitary axis repeats the left exterior
 
@@ -62,4 +62,4 @@ Now impose \(b=0\). The left budget has \(N_L\ge|j_2|-o(1)\), so \(Y\ell t\to0\)
 \]
 In particular \(x_R\le dY\pi^2\le(Y\pi)^2\to0\). By the concentration argument \(h/W\to0\), whence \(h C_R=h(1+us)\to0\) as \(Wus\le1\). Thus \(N_R^2=x_R(x_R+hC_R)\to0\), and \(|j_2|\le(1+o(1))N_R\to0\). This contradicts the already established \(\liminf E_L\ge1/4\).
 
-Independent review also replayed the signed rotating six-rod control in [the smaller-side data](../data/ring-scalar-smaller-side.json) at \(h=10^{-5}\). The native shifted-time identity, mixed spin moment, distant angular weight, two off-balance horizon radicals and short-side pressure have residual enclosures inside \(\pm 10^{-35}\). The weighted Cauchy inequality has positive slack between \(7.92546\times10^{-9}\) and \(7.92547\times10^{-9}\).
+Independent review also replayed the signed rotating six-rod control in [the smaller-side data](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/data/ring-scalar-smaller-side.json) at \(h=10^{-5}\). The native shifted-time identity, mixed spin moment, distant angular weight, two off-balance horizon radicals and short-side pressure have residual enclosures inside \(\pm 10^{-35}\). The weighted Cauchy inequality has positive slack between \(7.92546\times10^{-9}\) and \(7.92547\times10^{-9}\).

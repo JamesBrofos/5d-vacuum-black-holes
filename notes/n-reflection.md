@@ -1,7 +1,7 @@
 # Reflection of the rod parameter and the spherical-horizon case
 
 For the four-rod diagram with either \(n=1\) or \(n=-1\), every admissible point satisfies
-\(C>\lambda_D(\lambda_H+\lambda_D)>0\). The positive case is [the Step 2 theorem](../lean/BlackLens/DoublySpinningOne.lean). To transfer the estimate, use the paper’s symmetry \(g_2\) in (92). Write \(p\) for the seven parameters in (24), and let \(g_2p\) negate \(j_2,\omega_2,f_0^D,f_1^D\) and fix \(j_1,\omega_1,\lambda_D\). The complete transformation is \((n,p)\mapsto(-n,g_2p)\), an involution. [Lucietti and Tomlinson, §4](../references/lucietti-tomlinson-2021/paper.pdf)
+\(C>\lambda_D(\lambda_H+\lambda_D)>0\). The positive case is [the Step 2 theorem](../lean/VacuumBlackHoles/DoublySpinningOne.lean). To transfer the estimate, use the paper’s symmetry \(g_2\) in (92). Write \(p\) for the seven parameters in (24), and let \(g_2p\) negate \(j_2,\omega_2,f_0^D,f_1^D\) and fix \(j_1,\omega_1,\lambda_D\). The complete transformation is \((n,p)\mapsto(-n,g_2p)\), an involution. [Lucietti and Tomlinson, §4](../references/lucietti-tomlinson-2021/paper.pdf)
 
 Under this transformation \(\lambda_H=1-\omega_1j_1-\omega_2j_2\), \(\omega_1-n\omega_2\) and \(\omega_1-nf_0^D\) are fixed. Both \(j_2+nj_1\) and \(n+j_2(\omega_1-n\omega_2)\) change sign. Substitution in (28) and (37) now fixes every summand of \(D\) and \(C\). Taking each left side minus its right side, the two angular momentum equations (26) have parities \((+,-)\); the two Ernst equations (27), multiplied through by \(D\), have parities \((-,-)\). Thus the four equations and both rod lengths are preserved.
 
@@ -9,4 +9,4 @@ For the endpoint signs (19)–(20), use the six formulas in the [residue derivat
 
 It follows that \(p\) is admissible at \(n\) if and only if \(g_2p\) is admissible at \(-n\). Given \(p\) admissible at \(-1\), apply the Step 2 bound at \(g_2p\) and use invariance of both sides. This rules out the balance condition \(C=0\) at \(n=-1\).
 
-At \(n=0\), the balanced ring of [the statement theorem](../lean/BlackLens/Statement.lean) is fixed pointwise. It has \(\lambda_D=9/7,\lambda_H=3/7\) and \(C=0\). Substitution in rod order gives the six residues \((-1/8,-3/8,1/2,1/6,-2/3,2/3)\). The reflection maps this point back to \(n=0\), where the length-product bound fails.
+At \(n=0\), the balanced ring of [the statement theorem](../lean/VacuumBlackHoles/Statement.lean) is fixed pointwise. It has \(\lambda_D=9/7,\lambda_H=3/7\) and \(C=0\). Substitution in rod order gives the six residues \((-1/8,-3/8,1/2,1/6,-2/3,2/3)\). The reflection maps this point back to \(n=0\), where the length-product bound fails.

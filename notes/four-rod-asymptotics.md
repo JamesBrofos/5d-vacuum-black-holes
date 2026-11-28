@@ -17,4 +17,4 @@ The remaining components of (207) and the transposed left-axis condition (214) g
  (f_0^L,f_1^L)=2(S_{02},S_{12})=
  (\omega_2-f_0^D,\,-\omega_2j_1-f_1^D).
 \]
-These are all of (25). The [symbolic check](../scripts/check_four_rod_asymptotics.py) verifies the finite-factor identity itself before extracting entries, without imposing (26) or (27). It also evaluates the constants at the admissible static point and the balanced ring. At \(n=0\) the identities persist, as expected for an asymptotic reduction.
+These are all of (25). The [symbolic check](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/check_four_rod_asymptotics.py) verifies the finite-factor identity itself before extracting entries, without imposing (26) or (27). It also evaluates the constants at the admissible static point and the balanced ring. At \(n=0\) the identities persist, as expected for an asymptotic reduction.

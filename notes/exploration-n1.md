@@ -24,7 +24,7 @@ The minimum lies on the singly spinning line. At $j_1=1$, $j_2=0$, $d=\lambda_D=
 | 1.20 | $-0.20,\ 0.06$ |
 | 1.40 | $0.00,\ 0.00$ |
 
-Run the following command from the study root. The comparison invokes Poppler's `pdftocairo` to read circular vector markers in the authors' figure. Their centers lie within 0.01 grid steps of the assigned coordinates. Removing the comparison flag runs the independent scan alone. The optional `--plot figure.png` argument saves the projection when Matplotlib is available. [Script](../scripts/explore_n1.py) · [Published vector graphic](../references/lucietti-tomlinson-2021/source/n12310ModSpace.pdf)
+Run the following command from the study root. The comparison invokes Poppler's `pdftocairo` to read circular vector markers in the authors' figure. Their centers lie within 0.01 grid steps of the assigned coordinates. Removing the comparison flag runs the independent scan alone. The optional `--plot figure.png` argument saves the projection when Matplotlib is available. [Script](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/explore_n1.py) · [Published vector graphic](../references/lucietti-tomlinson-2021/source/n12310ModSpace.pdf)
 
 ```sh
 uv run python scripts/explore_n1.py --compare-paper
@@ -111,6 +111,6 @@ $$
 \frac{C}{d^2}=\frac{(t+1+d)/(1+d)^2+2t/(1+d)+2+t}{1+t}.
 $$
 
-Consequently $\lambda_H/d^{3/2}\to1$ and $C/d^2\to3$. The exact check substitutes the path into all four equations, reduces modulo the displayed quadratic, and verifies all six residue signs using positive coefficients. Decimal evaluations use 100-digit arithmetic; for example $d=10^{-24}$ gives $C/d^2\simeq3.000000000001$. This verifies an admissible sequence with $C\to0$ directly. The balanced $n=0$ control earlier in this note attains zero at positive rod lengths. [Exact and high-precision checks](../scripts/n1_corner.py)
+Consequently $\lambda_H/d^{3/2}\to1$ and $C/d^2\to3$. The exact check substitutes the path into all four equations, reduces modulo the displayed quadratic, and verifies all six residue signs using positive coefficients. Decimal evaluations use 100-digit arithmetic; for example $d=10^{-24}$ gives $C/d^2\simeq3.000000000001$. This verifies an admissible sequence with $C\to0$ directly. The balanced $n=0$ control earlier in this note attains zero at positive rod lengths. [Exact and high-precision checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/n1_corner.py)
 
 For two doubly spinning numerical checks, hold $j_1=1$ and set $j_2=d^2$. Starting from the exact singly spinning point at each length, solve (26) and (27) with 160-digit arithmetic. At $d=10^{-8}$ and $10^{-24}$ the respective values of $C/d^2$ are approximately $3.0000999849926241$ and $3.000000000000999999999998$. Both samples satisfy the six strict endpoint signs numerically; the maximum scaled equation residual is below $10^{-100}$ in each case. These two values are diagnostic samples. The algebraic limits above use the $j_2=0$ family.

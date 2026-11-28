@@ -32,4 +32,4 @@ The first equality and \(w\to1\) imply \(U_E=O(Z)\). The second, with \(Y/Z\to1\
 \]
 We used \(r>q>1\), \(1/(q-1)-1/q>y^2\), and the signed time value at \(Z\). The lower bound is a positive constant multiple of \(Z^2\) for all sufficiently large indices. This contradicts \(|f_0^E|=o(Z)\).
 
-Only the deduction \(e/S\to0\) uses the three finite axes; longer angular prefixes modify the mixed mass \(q\delta\). No rate of approach to extremality was fixed. An explicit lower bound for \(Z\) has not been evaluated. [Native checks](../scripts/ring_one_sided_collapse.py)
+Only the deduction \(e/S\to0\) uses the three finite axes; longer angular prefixes modify the mixed mass \(q\delta\). No rate of approach to extremality was fixed. An explicit lower bound for \(Z\) has not been evaluated. [Native checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_one_sided_collapse.py)

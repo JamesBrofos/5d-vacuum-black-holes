@@ -11,7 +11,7 @@ The [global negative-prefix theorem](ring-prefix-sign-obstruction.md) requires \
  a[1+(1+c)u]+b(1+t)+xp t^2+dE_1^2+qdG_0-qaKu ,
  \tag{1}
 \]
-where \(E_1^2\ge0\) and \(G_0>0\). The penultimate kernel at \((h,Y)\) gives \(t>-2\) in either winding and \(t>-1/2\) if \(c=1\). It also gives the useful positive remainder \(b(1+t)+xp t^2\ge b/8+xp t^2/2\); the elementary proof uses \(xp\ge b(-1-2t)\) if \(t<-1/2\). In particular \(K>0\). [Local residue calculation](ring-collapsing-interior-axis.md) · [Native seven-rod transfer formulas](../scripts/ring_seven_prefix_exclusion.py)
+where \(E_1^2\ge0\) and \(G_0>0\). The penultimate kernel at \((h,Y)\) gives \(t>-2\) in either winding and \(t>-1/2\) if \(c=1\). It also gives the useful positive remainder \(b(1+t)+xp t^2\ge b/8+xp t^2/2\); the elementary proof uses \(xp\ge b(-1-2t)\) if \(t<-1/2\). In particular \(K>0\). [Local residue calculation](ring-collapsing-interior-axis.md) · [Native seven-rod transfer formulas](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_seven_prefix_exclusion.py)
 
 For \(u\le0,c=-1\), (1) is positive term by term after combining the middle time-independent quadratic. For \(u\le0,c=1\), the first-pole tail bound \(u^2<(h+x)p\) yields \(|u|<(1+b/(4a))/\sqrt2\). Also \(qK>1\) because \(t>-1/2\), \(e/S>1-(q-1)/r>2/q-1/q^2\), and \(q>2\). Thus the first, second and last terms of (1) have sum at least \(a(1-|u|)+b/2>0\). The complete derivation of these two bounds is in the [negative-jump estimate](ring-prefix-sign-obstruction.md#the-negative-spatial-jump-in-the-seven-rod-winding-two-chart).
 
@@ -59,4 +59,4 @@ Finally let \(c=1\) and \(2<q\le3\). The [terminal time maximum](ring-one-sided-
 \[
  G+qM\ge a(1-u-u^2/8)+b/2>0 ,
 \]
-by completing the square in \(xp t^2-au\max(t,0)\) and substituting the preceding bounds on \(u,u^2\). This completes the two windings. [Native checks at six and seven rods](../scripts/ring_first_triple.py)
+by completing the square in \(xp t^2-au\max(t,0)\) and substituting the preceding bounds on \(u,u^2\). This completes the two windings. [Native checks at six and seven rods](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_first_triple.py)

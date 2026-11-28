@@ -37,4 +37,4 @@ When \(S_L>0\) the first junction is an axis corner. Its two positive doubled ma
 \]
 The conditions concern balance at the particular populated exterior side. At the normalized ring with \(j_2=0,S_L=0\), the right corner balances, with \(j_1=8/7\) and \(u=4/3\). The static no-bubble three-rod data admit both angular momenta zero and index one. By itself (1) places no restriction on \(\det(v_H^-,v_H^+)\) for two nonzero spins. [Ring control](statement.md)
 
-[Exact original-matrix tests](../scripts/general_exterior_spin.py) include rotating split data, the balanced ring, and four six-/seven-rod diagrams with one to three finite axes per side.
+[Exact original-matrix tests](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/general_exterior_spin.py) include rotating split data, the balanced ring, and four six-/seven-rod diagrams with one to three finite axes per side.

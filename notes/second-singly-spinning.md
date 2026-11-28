@@ -54,4 +54,4 @@ Both cases allow \(j_1=0\), \(\omega_1=0\), either sign of either spin, and eith
 ## Black-ring control
 
 The balanced \(n=0\) point after (64) lies in the same spin sector. At \(d=9/7,\ h=3/7,\ \omega_1=1/2,\ j_1=8/7\), with the other entries zero, one has \(P=Q=3/7\), \(s=0\), and \(x=4/7\). Consequently \(Q-s-x=-1/7\) and the two terms of \(C\) are \(9/49\) and \(-9/49\). This point satisfies all six endpoint signs.
-[Lean verification of the balanced ring](../lean/BlackLens/Statement.lean)
+[Lean verification of the balanced ring](../lean/VacuumBlackHoles/Statement.lean)

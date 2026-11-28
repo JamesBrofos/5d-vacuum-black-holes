@@ -23,7 +23,7 @@ The first-pole time skew gives \(j_2=h\ell f_0^L\) with \(\ell=-2r_L^+>0\), so \
  \frac{(x-1)^2}{x}>P(v^2)^2\ge Z^2(P-1)\frac{P-1}{P}
  \ge\frac{Z(Z+\gamma)}{S(1+S)}>\frac{Z+\gamma}{1+S}.
 \]
-Here \((P-1)/P\ge1/(1+S)\) follows from \(P\ge1+1/S\). The left time minor gives \(\ell(1-(f_0^L)^2)\le1\), hence \(h\ell\le h+\gamma\) and \(j_2^2=h\ell\gamma\le\gamma(h+\gamma)\). The last lower bound displayed above is a weighted average of \(h+\gamma\) and 1. With \(F=(x-1)^2/x=4b^2/(1-b^2)\), this proves \(F>\min(1,|j_2|)\). If \(F<1\), rearrangement gives \(h+\gamma+(1-F)S<F\), proving the stated collapse. [Outer Gram inequalities](five-rod-outer-gram.md) · [Corner product](five-rod-time-pressure.md) · [Left time minor](five-rod-left-spin-bound.md) · [Exact identities](../scripts/bubble_five_rod.py)
+Here \((P-1)/P\ge1/(1+S)\) follows from \(P\ge1+1/S\). The left time minor gives \(\ell(1-(f_0^L)^2)\le1\), hence \(h\ell\le h+\gamma\) and \(j_2^2=h\ell\gamma\le\gamma(h+\gamma)\). The last lower bound displayed above is a weighted average of \(h+\gamma\) and 1. With \(F=(x-1)^2/x=4b^2/(1-b^2)\), this proves \(F>\min(1,|j_2|)\). If \(F<1\), rearrangement gives \(h+\gamma+(1-F)S<F\), proving the stated collapse. [Outer Gram inequalities](five-rod-outer-gram.md) · [Corner product](five-rod-time-pressure.md) · [Left time minor](five-rod-left-spin-bound.md) · [Exact identities](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/bubble_five_rod.py)
 
 There is also a consequence for the area inferred from smooth left-end matching. In the units \(8M/(3\pi)=1\), the left-end bound is \(\omega_1^2(\mathcal A/(2\pi^2))^2\le h+\gamma\) when \(\omega_1\ne0\). Thus once \(F<1\), \(\lvert\omega_1\rvert\mathcal A/(2\pi^2)<2b/\sqrt{1-b^2}\). If that angular velocity stays bounded away from zero, the inferred area vanishes as the outer corner approaches balance. Vanishing \(h\) by itself measures the surface-gravity–area product. [Left-end area bound and normalization](five-rod-area-bound.md)
 
@@ -59,7 +59,7 @@ so \(T/B\le1/k\). Put \(\theta=d/S,\ \mu=Y/Z\). The mixed equality reads
 \[
  u=(1-\theta)(1-\mu)+\theta\mu\,r\,T/B.
 \]
-Since \(0<\theta<\mu<k\), its right side is strictly less than \(1+kr=u\), a contradiction. This proves the obstruction on the full positive-length signed two-spin domain. The count of two earlier rank-one residues is used explicitly. [Symbolic determinant and native-frame checks](../scripts/bubble_five_rod.py)
+Since \(0<\theta<\mu<k\), its right side is strictly less than \(1+kr=u\), a contradiction. This proves the obstruction on the full positive-length signed two-spin domain. The count of two earlier rank-one residues is used explicitly. [Symbolic determinant and native-frame checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/bubble_five_rod.py)
 
 ## Individual balance and the extremal limit
 

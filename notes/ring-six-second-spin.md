@@ -14,7 +14,7 @@ For the upper pole at \(X,Y,Z\), denote the projections of the left exterior axi
 \[
  m_Y=-zt,\qquad m_Z=\frac{e-b(a-z)t}{b+e},\qquad \sum_i m_i=1.
 \]
-The last relation is the mixed coefficient at infinity. The mixed \(L,D\) reading at \(Y\) is \(-z\), and the mixed \(L,E\) reading at \(Z\) is \(-1\), so \(c_Y^2=xz^2,\ c_Z^2=y\). No spin vanishes in this calculation. [Native angular transfers](../scripts/ring_six_second_spin.py)
+The last relation is the mixed coefficient at infinity. The mixed \(L,D\) reading at \(Y\) is \(-z\), and the mixed \(L,E\) reading at \(Z\) is \(-1\), so \(c_Y^2=xz^2,\ c_Z^2=y\). No spin vanishes in this calculation. [Native angular transfers](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_six_second_spin.py)
 
 Let \(\beta=f_0^L,\ \gamma=j_2\beta,\ \epsilon=h+\omega_2j_2,\ M=(-2r_L^+)(2r_H^+)\) and \(w_i=B_i-\omega_2c_i\). The left horizon transfer, shifted-row moment and time skew give
 \[
@@ -80,4 +80,4 @@ where \(x_i=X,Y,Z\). Let \(\Delta=j_2[\beta+\omega_1(f_1^L-\rho)]\), \(J=j_2\ome
  ZS q m_Z &= Z(S+\epsilon)+\Delta .
 \end{aligned}
 \]
-No division by \(\sigma\) was used. Eliminating \(\epsilon,\Delta\) gives a scalar angular constraint on \(J\); its sign does not follow from the terminal ratios alone. A complete two-spin exclusion remains open. [Native complement and mixed rows](../scripts/ring_six_second_spin.py) · [Exterior pressure and pole support](general-corner-products.md)
+No division by \(\sigma\) was used. Eliminating \(\epsilon,\Delta\) gives a scalar angular constraint on \(J\); its sign does not follow from the terminal ratios alone. A complete two-spin exclusion remains open. [Native complement and mixed rows](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_six_second_spin.py) · [Exterior pressure and pole support](general-corner-products.md)

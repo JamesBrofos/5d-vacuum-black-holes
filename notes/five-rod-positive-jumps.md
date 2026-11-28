@@ -4,7 +4,7 @@
 \[
   0<(n-1)f_1^E<d,\qquad -d/n<f_1^D<0.
 \]
-On this putative jointly balanced locus the left axis residue has the short formula \(2r_L^+=a z^2+b-1\), where \(z=f_1^E/e\), \(a=\sqrt{d/(1+d)}\) and \(b=\sqrt{(d+e)/(1+d+e)}\). Thus the usual endpoint condition \(r_L^+<0\) further requires \(az^2<1-b\). The finite spatial gauges and endpoint residues here are those of the common-endpoint matrices in Lucietti and Tomlinson (2020), (106), (119), (143)–(147), with the endpoint and corner conventions of the 2021 paper, (19) and (36). [Five-rod matrices](five-rod-system.md) · [Exact polynomial checks](../scripts/five_rod_positive_jumps.py)
+On this putative jointly balanced locus the left axis residue has the short formula \(2r_L^+=a z^2+b-1\), where \(z=f_1^E/e\), \(a=\sqrt{d/(1+d)}\) and \(b=\sqrt{(d+e)/(1+d+e)}\). Thus the usual endpoint condition \(r_L^+<0\) further requires \(az^2<1-b\). The finite spatial gauges and endpoint residues here are those of the common-endpoint matrices in Lucietti and Tomlinson (2020), (106), (119), (143)–(147), with the endpoint and corner conventions of the 2021 paper, (19) and (36). [Five-rod matrices](five-rod-system.md) · [Exact polynomial checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_positive_jumps.py)
 
 Write \(s=d+e,Y=h+d,Z=Y+e,x=f_1^D,t=f_1^E,u=d+nx\). The [corner products](five-rod-joint-identity.md) give \(2r_E^-=1/a\) and \(2r_R^-=1/b\) on joint balance. The lower \(E\) gauge and the outer residue then give
 \[

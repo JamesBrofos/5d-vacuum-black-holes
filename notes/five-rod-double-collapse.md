@@ -6,7 +6,7 @@
  (j_1)_0=\frac{w(1-v^2)}{1-w^2v^2},\qquad
  (j_2)_0=\frac{v(1-w^2)}{1-w^2v^2}.
 \]
-Write \(s=d+e\). The outer lower residue \(r_R^-\) stays bounded, \(b_{ER}=1-O(s)\), and \(B_{ER}\to+\infty\). The rod lengths may shrink at different rates, and both spins may vary. [Corner contractions](five-rod-joint-identity.md) · [Physical chart, 2020 paper §5.5 (243), (244), (247)](../references/lucietti-tomlinson-2020/paper.pdf) · [Exact limit matrix](../scripts/five_rod_double_collapse.py)
+Write \(s=d+e\). The outer lower residue \(r_R^-\) stays bounded, \(b_{ER}=1-O(s)\), and \(B_{ER}\to+\infty\). The rod lengths may shrink at different rates, and both spins may vary. [Corner contractions](five-rod-joint-identity.md) · [Physical chart, 2020 paper §5.5 (243), (244), (247)](../references/lucietti-tomlinson-2020/paper.pdf) · [Exact limit matrix](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_double_collapse.py)
 
 Let \(Y=h+d, Z=h+s, X=d+x, x=f_1^D, t=f_1^E\), and use the rows \(D,E,R\) and the block \(M\) from the corner identities. The limit of \(M(Y)\) and \(M(Z)\) is \(\operatorname{diag}(0,c)\), with \(c=(1-w^2)/(1-v^2)>0\). For \(q=M(Z)(0,1)^T\), both \(Eq,Dq\) thus tend to \(c\). Also \(Rp(h_0)=1/(1-w^2)>0\) and \(sP(s)\to1/(1-v^2)>0\). These follow by direct rational substitution. Set \(r=2r_E^->0, u=2r_R^->0\). The outer product and the upper E contraction give
 \[

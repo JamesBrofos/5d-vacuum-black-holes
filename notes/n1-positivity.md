@@ -66,7 +66,7 @@ Consequently $Z=0$ whenever $L\ne0$. This is the only cancellation of a factor w
 \end{aligned}
 \]
 For the last equation, first use $J=0$ to get
-$\ell=F\big((p+q)Y+K^2/r\big)$. The two angular relations $J=E=0$ give $Y(Y-H)=P K^2/r$. Finally the equation for $FY$ gives $F[P(p+q)+Y-H]=r(H+q)$, which proves the displayed left residue formula. These identities are checked by polynomial division in the [exact calculation](../scripts/n1_positivity.py).
+$\ell=F\big((p+q)Y+K^2/r\big)$. The two angular relations $J=E=0$ give $Y(Y-H)=P K^2/r$. Finally the equation for $FY$ gives $F[P(p+q)+Y-H]=r(H+q)$, which proves the displayed left residue formula. These identities are checked by polynomial division in the [exact calculation](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/n1_positivity.py).
 
 The three identities give a positive multiplier for $c$:
 \[

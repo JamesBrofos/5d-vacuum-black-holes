@@ -1,6 +1,6 @@
 # Inner-corner balance at the winding-zero extremal boundary
 
-**Exact computation and the analytic implicit function theorem.** At \(n=0,j_2=0\) there is a positive-length, fully symmetric branch satisfying the five open-rod signatures and \(B_{DE}=0\) on which \(B_{ER}\to2\) while \(b_{ER}\to0\). Thus the infimum of \(|b_{ER}|\) on the winding-zero inner-balanced surface is zero. Both finite rods and the horizon collapse on this branch. The nondegenerate four-rod balanced ring instead arises by deleting \(E\) at finite \(d,h>0\). [Exact calculation](../scripts/five_rod_extremal_zero.py) · [Four-rod control](five-rod-system.md)
+**Exact computation and the analytic implicit function theorem.** At \(n=0,j_2=0\) there is a positive-length, fully symmetric branch satisfying the five open-rod signatures and \(B_{DE}=0\) on which \(B_{ER}\to2\) while \(b_{ER}\to0\). Thus the infimum of \(|b_{ER}|\) on the winding-zero inner-balanced surface is zero. Both finite rods and the horizon collapse on this branch. The nondegenerate four-rod balanced ring instead arises by deleting \(E\) at finite \(d,h>0\). [Exact calculation](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_extremal_zero.py) · [Four-rod control](five-rod-system.md)
 
 Put \(s=\sqrt{\lambda_H}\), abbreviate \(h=\lambda_H,d=\lambda_D,e=\lambda_E,j=j_1\), and impose \(e=h=s^2\). Define the remaining seven coordinates by
 \[
@@ -46,4 +46,4 @@ Here \(d/h\to0,\ e/h=1,\ j_1,\omega_1\to1,\ \omega_2\to0\), and both finite jump
   \frac{19999999975000}{10^{22}}<b_{ER}<
   \frac{19999999975001}{10^{22}} .
 \]
-Thus both relative thresholds can be met there while the raw second gap is positive. All three contraction norms are below \(1.1\times10^{-146}\). Run the interval script with \(\texttt{enclose --winding 0 --surface DE --s 0.00025 0.00008 0.000000001}\). [Rational verifier](../scripts/five_rod_extremal_point.py) · [Saved numerical data](../data/five-rod-surfaces/extremal.csv)
+Thus both relative thresholds can be met there while the raw second gap is positive. All three contraction norms are below \(1.1\times10^{-146}\). Run the interval script with \(\texttt{enclose --winding 0 --surface DE --s 0.00025 0.00008 0.000000001}\). [Rational verifier](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_extremal_point.py) · [Saved numerical data](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/data/five-rod-surfaces/extremal.csv)

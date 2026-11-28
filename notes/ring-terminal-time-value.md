@@ -71,7 +71,7 @@ A direct rational bound suffices. The polynomial
  (1+y)-t(1-y)(1+t^2y)
   -116y^2t\big[(1-y)(1+t^2y)-t(1+y)\big]
 \]
-is strictly positive on the open unit square. The exact checker converts its degree \((3,4)\) coefficient array to Bernstein form, quarters a box at both midpoints whenever a coefficient is negative, and terminates with 34 boxes of depth at most five. Every coefficient on each final box is nonnegative, and the only zero corner value is at \((t,y)=(1,0)\). This certifies positivity also on internal subdivision edges by the endpoint interpolation formula. Dividing the polynomial by \(1+y\) in (4) proves \(h_*<1/117\). [Exact subdivision and native controls](../scripts/ring_terminal_time_value.py)
+is strictly positive on the open unit square. The exact checker converts its degree \((3,4)\) coefficient array to Bernstein form, quarters a box at both midpoints whenever a coefficient is negative, and terminates with 34 boxes of depth at most five. Every coefficient on each final box is nonnegative, and the only zero corner value is at \((t,y)=(1,0)\). This certifies positivity also on internal subdivision edges by the endpoint interpolation formula. Dividing the polynomial by \(1+y\) in (4) proves \(h_*<1/117\). [Exact subdivision and native controls](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_terminal_time_value.py)
 
 ## Off-balance tests at zero second momentum
 

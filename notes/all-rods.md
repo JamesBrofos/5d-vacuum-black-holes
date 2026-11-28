@@ -12,7 +12,7 @@ $$
  Fc=(H+q)[F+r(s-F)]+X,\quad FY=s r q-T(Fq+r f^2)+X,\quad
  F[T(p+q)+Y-H]=s r(H+q)+X .
 $$
-The [symbolic check](../scripts/lens_two_certificate.py) substitutes the original equations with $n$ an indeterminate and compares coefficients. It checks the equations in both directions, up to explicitly known multiples of $J,N,E$.
+The [symbolic check](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/lens_two_certificate.py) substitutes the original equations with $n$ an indeterminate and compares coefficients. It checks the equations in both directions, up to explicitly known multiples of $J,N,E$.
 
 On $L\ne0$, $X=0$ and $T\ell=s r(H+q)Y$. Thus $Y>0$, $s r(1-F)>F^2$, and $0<F<1$. This supplies a multiplier certificate for the sign of $C$, explicitly
 $$

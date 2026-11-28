@@ -9,7 +9,7 @@ Assume both balances, and write \(P=-2r_L^+=2r_D^-\), \(Q=-2r_E^+=2r_R^-\). Let 
  A\ge (P-1)+1+\frac1{P-1}\ge3,
  \qquad \beta^2-1\ge\frac1{P(P-1)}>\frac1{P^2}.
 \]
-The same inequalities hold for \(B,Q,\alpha\). In particular \(A>P\) and \(B>Q\). The exact two-spin mass identity gives \(YA+WB\le 1-h\), hence \(Y,W<1/3\). [Energy, corner determinant and pressure formulas](five-rod-split-energy.md) · [Lean matrix inequalities](../lean/BlackLens/SplitLatticeMatrices.lean)
+The same inequalities hold for \(B,Q,\alpha\). In particular \(A>P\) and \(B>Q\). The exact two-spin mass identity gives \(YA+WB\le 1-h\), hence \(Y,W<1/3\). [Energy, corner determinant and pressure formulas](five-rod-split-energy.md) · [Lean matrix inequalities](../lean/VacuumBlackHoles/SplitLatticeMatrices.lean)
 
 **2. The shifted time row bounds the product \(PQ\) from above.** Write \(D_+=-2r_D^+>0\), \(f=f_0^D\). The shifted left time row evaluated at the left corner gives
 \[
@@ -26,13 +26,13 @@ Reflection exchanges \((e,Q,Y,\beta,P)\) with \((d,P,W,\alpha,Q)\). Therefore \(
 \[
                        P Q < \frac{de}{Z^2YW}.
 \]
-This step uses the shifted row’s value at the corner as well as its first coefficient at infinity. [Shifted time identity and reflection](five-rod-split-lens.md) · [Lean lemma `shifted_time_identity`](../lean/BlackLens/SplitLatticeMatrices.lean)
+This step uses the shifted row’s value at the corner as well as its first coefficient at infinity. [Shifted time identity and reflection](five-rod-split-lens.md) · [Lean lemma `shifted_time_identity`](../lean/VacuumBlackHoles/SplitLatticeMatrices.lean)
 
 **3. The corner pressures bound the same product from below.** Dropping nonnegative spin squares from the two pressure formulas gives
 \[
  dP^2\ge d+1+WB/Z>WQ/Z,\qquad
  eQ^2\ge e+1+YA/Z>YP/Z .
 \]
-Multiplying and dividing by \(PQ>0\) gives \(PQ>YW/(deZ^2)\). Comparing the two bounds would require \((YW)^2<(de)^2\). In fact \(YW-de=hZ>0\). This contradiction excludes joint balance at every positive horizon length, including all unequal-length near-extremal data. [Exact algebraic checks](../scripts/split_ring_closure.py)
+Multiplying and dividing by \(PQ>0\) gives \(PQ>YW/(deZ^2)\). Comparing the two bounds would require \((YW)^2<(de)^2\). In fact \(YW-de=hZ>0\). This contradiction excludes joint balance at every positive horizon length, including all unequal-length near-extremal data. [Exact algebraic checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/split_ring_closure.py)
 
 The two finite axes are essential. Deleting either one removes a corner and one of the shifted time inequalities. The balanced four-rod ring, with \(h=3/7\), has precisely one ordinary corner. The result is pointwise in positive lengths. It gives neither an extremal theorem at \(h=0\) nor a uniform positive lower bound on a conical defect. For both finite axes on the same side, the prior terminal obstruction excludes ring balance as well: ring topology forces the inner vector to coincide up to sign with the opposite exterior, and smoothness of its corner with the terminal finite rod forces the latter’s transverse slope to have absolute value one. Thus all smooth five-rod single-horizon ring diagrams are covered. [Four-rod balance control](general-exterior-equality.md) · [Same-side theorem](axis-corner-unimodular.md)

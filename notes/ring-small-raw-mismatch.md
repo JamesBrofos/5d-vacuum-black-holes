@@ -43,4 +43,4 @@ The terminal time minor now gives \(f^2\ge Z(1-y^2)[1/(q-1)-1/r]\). From \(q=1/y
  \omega_1U_E=\omega_1j_2+z[j_2w_Z/c_Z-\gamma\delta/Z],\qquad
  f= e(U_E/Y-z\alpha)/[sP(s)] .
 \]
-Here \(c_Z^2=1/q\), \(w_Z^2\le1-w\) and \(Y/Z\to1\), so \(U_E=O(Z)\) and \(f=o(Z)\). But \(r\ge q-o(1)\) gives \(1/(q-1)-1/r\ge(1-o(1))/q^2\), contradicting the lower bound on \(f^2\). [Two terminal native identities](ring-terminal-weighted-spin.md) · [Checks before imposing corner balance](../scripts/ring_one_sided_collapse.py)
+Here \(c_Z^2=1/q\), \(w_Z^2\le1-w\) and \(Y/Z\to1\), so \(U_E=O(Z)\) and \(f=o(Z)\). But \(r\ge q-o(1)\) gives \(1/(q-1)-1/r\ge(1-o(1))/q^2\), contradicting the lower bound on \(f^2\). [Two terminal native identities](ring-terminal-weighted-spin.md) · [Checks before imposing corner balance](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_one_sided_collapse.py)

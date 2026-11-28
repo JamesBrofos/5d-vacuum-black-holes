@@ -34,4 +34,4 @@ In the one-sided six-rod returning winding \(L,H,L,(1,a),E=L,R\) use canonical c
 \]
 The identities compare both spins directly, before any balance is imposed. A sign or exclusion at full balance needs additional inequalities.
 
-Independent review rederived the three cofactor identities with both spins and checked their signs on the two terminal lower columns. The [original-matrix checker](../scripts/ring_exterior_duality.py) evaluates them as spectral identities on rational controls and encloses the comparisons on three interval-certified rotating six-rod solutions.
+Independent review rederived the three cofactor identities with both spins and checked their signs on the two terminal lower columns. The [original-matrix checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_exterior_duality.py) evaluates them as spectral identities on rational controls and encloses the comparisons on three interval-certified rotating six-rod solutions.

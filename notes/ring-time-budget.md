@@ -43,8 +43,8 @@ Here \(U+V\ge2g\), by adding the two reciprocal estimates or subtracting to get 
  2t^4-21t^3+59t^2-19t+19
  =2(t^2-21t/4+19/21)^2+(43/168)t^2+7657/441 .
 \]
-This proves (3). The bound is uniform in both spins and the number of intervening rods. It leaves a small positive horizon regime. [Native measure and exact algebra controls](../scripts/ring_time_budget.py) · [One-sided terminal estimate](six-rod-terminal-zero.md)
+This proves (3). The bound is uniform in both spins and the number of intervening rods. It leaves a small positive horizon regime. [Native measure and exact algebra controls](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_time_budget.py) · [One-sided terminal estimate](six-rod-terminal-zero.md)
 
 The checker also tests the distinct mixed horizon-row identities at zero projected angular momentum against signed split and one-sided data. A split chain with both exterior corners balanced already requires both asymptotic momentum components to be nonzero. [Mixed-row work](ring-split-repeated-axis.md) · [Exterior spin theorem](general-exterior-spin.md)
 
-**Status.** Reviewed hand proof and exact checks. The independent review recovered both second coefficients from the original matrices, verified the endpoint time weights, and checked the scalar inequality by both its sum of squares and a rational Sturm count. The signed rotating split control of length \(h=1/5\) has the two time budgets \(1/5,3/5\) and unbalanced exterior corners. [Split native control](../scripts/general_rod_system.py) · [Balanced native two-spin ring](../lean/BlackLens/TwoSpinRingWitness.lean)
+**Status.** Reviewed hand proof and exact checks. The independent review recovered both second coefficients from the original matrices, verified the endpoint time weights, and checked the scalar inequality by both its sum of squares and a rational Sturm count. The signed rotating split control of length \(h=1/5\) has the two time budgets \(1/5,3/5\) and unbalanced exterior corners. [Split native control](../scripts/general_rod_system.py) · [Balanced native two-spin ring](../lean/VacuumBlackHoles/TwoSpinRingWitness.lean)

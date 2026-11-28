@@ -44,9 +44,9 @@ Their minimum is a lower bound everywhere since the basis is nonnegative and sum
 | \(H\) | \((4,6)\) | 1 | \(9/4\) |
 | \(K\) | \((8,12)\) | 4 | \(147/704\) |
 
-Thus the native necessary inequality (1) is impossible. The computation uses no lower bound on \(\mu\), no division by \(u\) on the rectangle, and no limiting approximation. [Exact checker](../scripts/ring_weighted_terminal_polynomial.py)
+Thus the native necessary inequality (1) is impossible. The computation uses no lower bound on \(\mu\), no division by \(u\) on the rectangle, and no limiting approximation. [Exact checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_weighted_terminal_polynomial.py)
 
-A separate calculation evaluates both weighted sums and their mixed first moment directly from the native residue matrices before imposing balance. They agree with the corresponding endpoint formulas on three exact static chains with six, eight and ten rods, and on five interval-certified rotating chains with six or seven rods. Both seven-rod controls have strictly positive Cauchy slack. The ordinary four-rod black ring has one finite axis and hence has no terminal triple of ordinary axes to which this comparison applies. [Native matrix check](../scripts/ring_weighted_terminal_native.py)
+A separate calculation evaluates both weighted sums and their mixed first moment directly from the native residue matrices before imposing balance. They agree with the corresponding endpoint formulas on three exact static chains with six, eight and ten rods, and on five interval-certified rotating chains with six or seven rods. Both seven-rod controls have strictly positive Cauchy slack. The ordinary four-rod black ring has one finite axis and hence has no terminal triple of ordinary axes to which this comparison applies. [Native matrix check](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_weighted_terminal_native.py)
 
 ## Removing the terminal bound q > 2
 

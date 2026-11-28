@@ -61,7 +61,7 @@ The left side increases with \(v\). But the polynomial
 \[
  r_0 H^2-D_0H[1-k^2+r_0^3(1-q_0^2)]-D_0^2 k^2r_0^2(1-q_0^2)
 \]
-is nonnegative on the entire unit cube, reversing this inequality even at \(v=D_0/H\). The [checker](../scripts/ring_doubleton_classification.py) converts the power coefficients to the Bernstein basis of degrees \((8,6,6)\). It splits \(r_0\) at \(1/2\), then splits the lower half in \(k\) at \(1/2\). All coefficients on all three boxes are nonnegative; the smallest strictly positive coefficients are \(1/1680,1/288,1/504\) on the two lower halves and the upper box respectively.
+is nonnegative on the entire unit cube, reversing this inequality even at \(v=D_0/H\). The [checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_doubleton_classification.py) converts the power coefficients to the Bernstein basis of degrees \((8,6,6)\). It splits \(r_0\) at \(1/2\), then splits the lower half in \(k\) at \(1/2\). All coefficients on all three boxes are nonnegative; the smallest strictly positive coefficients are \(1/1680,1/288,1/504\) on the two lower halves and the upper box respectively.
 
 ## Scalar contradiction when the terminal reading is larger
 
@@ -93,6 +93,6 @@ In the first left mixed moment, \(m_0=a(wj_1+|J|)+(1-a)w m_s\); the two-corner S
 
 Now the [diagonal mass comparison](ring-split-diagonal-exclusion.md) applies exactly with this \(E\). Specifically \(E_0>p(1-t)\), \(m_0>p\sqrt{1-t}\), \(V>p(1-t)/4\), and \(w m_s<V\). The mixed moment gives \(m_0<\max(V,15E/28+N)\), where \(N=|J|/\sqrt{T}\) for the common determinant. The **left** horizon radical bounds the second entry by \(1-[1-h/(2Y)]E_0-V/2-(13/28)E\). The first entry is below \(1-E_0-E\). The left pressure gives \(p^2(1-t^2)>pt+31/200\), since all opposite mass denominators are at most \(Z<2d\). These are precisely the scalar hypotheses in the cited proof, whose rational endpoint comparisons put both entries strictly below \(m_0\). This finishes the arbitrary-list extension.
 
-The [checker](../scripts/ring_doubleton_classification.py) replays the two full weighted endpoint identities, both pressure inequalities, the right shifted-time estimate and the undivided horizon differences on four signed rotating seven-rod controls, including exact cancellation, and the weighted identities on an exact eight-rod control with three right axes. Both standard four-rod balanced controls have only one ordinary pole.
+The [checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_doubleton_classification.py) replays the two full weighted endpoint identities, both pressure inequalities, the right shifted-time estimate and the undivided horizon differences on four signed rotating seven-rod controls, including exact cancellation, and the weighted identities on an exact eight-rod control with three right axes. Both standard four-rod balanced controls have only one ordinary pole.
 
 A separate review computed all 1,323 trivariate and 120 bivariate Bernstein coefficients directly from the affine monomials, recovered the three quoted minima, and checked the final ellipse range by exact real arithmetic. The eight-rod control has distinct nonzero angular readings at both interior opposite poles.

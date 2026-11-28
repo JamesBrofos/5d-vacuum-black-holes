@@ -4,7 +4,7 @@
 \[
  \kappa=1+(j_2 f_0^L)_0/h_0>0,
 \]
-then \(b_{DE}\to1\). This covers every singly spinning finite geometric D-collapse with these hypotheses. It also covers every such two-spin approach to the reference balanced black ring at winding one. [Corner product and spatial block](five-rod-joint-identity.md) · [Exact algebra](../scripts/five_rod_d_collapse.py)
+then \(b_{DE}\to1\). This covers every singly spinning finite geometric D-collapse with these hypotheses. It also covers every such two-spin approach to the reference balanced black ring at winding one. [Corner product and spatial block](five-rod-joint-identity.md) · [Exact algebra](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_d_collapse.py)
 
 Use row vectors \(D=(n,1),E=(n-1,1),R=(1,0)\), \(t=f_1^E\), \(Y=h+d\), \(\sigma=R+(t/e)E\), and the matrix \(M(y)\) defined in the corner product note. From the upper D residue and the inner product,
 \[
@@ -18,7 +18,7 @@ At the reference ring \(n=1\), \(h_0=3/7,e_0=9/7,j_1=8/7,\omega_1=1/2\) and \(j_
 
 ## All admissible finite four-rod limits
 
-**Exact computation and limit argument.** Suppose a signed, spectrally symmetric five-rod sequence with one finite rod collapsing has a nondegenerate limiting four-rod solution of (25)–(28) with the strict axis signs (19), positive horizon length and positive surviving axis length. The disappearing rod's two jumps vanish and all ten parameters converge. For every winding the larger absolute relative five-rod gap stays bounded away from zero along this sequence. At an E-collapse its limiting inferior is at least \(3/5\). At a D-collapse with \(n=1\) the inner gap tends to one. In other D-collapses the outer gap tends to the nonzero reduced four-rod gap. [Four-rod nonexistence](statement.md) · [Exact cofactor and reduced endpoint checks](../scripts/five_rod_finite_boundaries.py)
+**Exact computation and limit argument.** Suppose a signed, spectrally symmetric five-rod sequence with one finite rod collapsing has a nondegenerate limiting four-rod solution of (25)–(28) with the strict axis signs (19), positive horizon length and positive surviving axis length. The disappearing rod's two jumps vanish and all ten parameters converge. For every winding the larger absolute relative five-rod gap stays bounded away from zero along this sequence. At an E-collapse its limiting inferior is at least \(3/5\). At a D-collapse with \(n=1\) the inner gap tends to one. In other D-collapses the outer gap tends to the nonzero reduced four-rod gap. [Four-rod nonexistence](statement.md) · [Exact cofactor and reduced endpoint checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_finite_boundaries.py)
 
 First write \(m\) for the reduced winding, \(s>0\) for its finite length, \(V=(m,1)\) for its axis and \(t\) for its spatial jump. Set \(\sigma=R+(t/s)V\), \(Z=h+s\), and use columns \(p=p(Z), q=M(Z)(0,1)^T\) as in the corner product note. At \(Z\) the spatial symmetric block equals \((1,-m)^T\sigma M(Z)\), with the first column zero. Symmetry gives \(\sigma q=0\). The two endpoint contractions are \(-2r_V^+=Vq/s\) and \(2r_R^-=\sigma p\). Since \(\det(\sigma;V)=1\) and \(\det[p,q]=sP(s)\), their product is \(P(s)>0\). This applies to the reduced system of an E-collapse, so positivity of the limiting product in the \(3/5\) theorem follows from the reduced strict signs alone. [Finite E-collapse argument](five-rod-joint-identity.md)
 

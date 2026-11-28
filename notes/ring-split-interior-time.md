@@ -57,4 +57,4 @@ Here \(u_d,A_d\) are the measured time/axis upper projections at the lower horiz
 \]
 Indeed the right side in the preceding identity is less than \(1+P\tau^2\), because \(c^2/q<P-1\). Rearrange to obtain \(\tau^2<\beta^2+[s/(l+h)](\beta^2+1/P)\), then use the first bound of the note.
 
-The [native checker](../scripts/ring_split_interior_time.py) checks the full rank-one matrix and the signed interior time value with the unequal measured magnitudes on certified rotating six-rod controls for \(b=1,2\) and nonzero \(J\). The four-rod balanced ring has no left finite axis or second left corner.
+The [native checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_split_interior_time.py) checks the full rank-one matrix and the signed interior time value with the unequal measured magnitudes on certified rotating six-rod controls for \(b=1,2\) and nonzero \(J\). The four-rod balanced ring has no left finite axis or second left corner.

@@ -21,4 +21,4 @@ Suppose \(\beta j_2\le0\). Then \(P<17/15\), but by \(P\beta^2\ge P-1\) and \(d(
 \]
 Indeed \((P+1)^2(P-1)<(32/15)^2(2/15)=2048/3375<1<P\). The term at \(d\) has magnitude at most \(\sqrt h\le1\) if it has the opposing sign, so \(\beta j_2\le0\) is impossible. Finally \(b\alpha\beta<0\) follows from the [strict shrinking-circle spin comparison](ring-split-spin-cancellation.md).
 
-The [exact checker](../scripts/ring_split_spin_sign.py) verifies the sign and terminal threshold comparison and the interior mixed decomposition at nonzero signed control data. The known balanced four-rod ring has no left interior mass and lies outside the hypotheses.
+The [exact checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_split_spin_sign.py) verifies the sign and terminal threshold comparison and the interior mixed decomposition at nonzero signed control data. The known balanced four-rod ring has no left interior mass and lies outside the hypotheses.

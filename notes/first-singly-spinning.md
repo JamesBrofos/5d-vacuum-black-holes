@@ -27,7 +27,7 @@ are those of \(r_D^-\) and \(r_R^-\).
 At the balanced \(n=0\) ring with \(d=9/7,\ h=3/7,\ j_1=8/7\)
 and \(\omega_1=1/2\), one has \(a=0,\ b=d,\ D=9/49\).
 The first term is negative and cancels the second exactly,
-giving \(C=0\) with all six admissible signs. [Ring check](../lean/BlackLens/Statement.lean)
+giving \(C=0\) with all six admissible signs. [Ring check](../lean/VacuumBlackHoles/Statement.lean)
 
 ## Relation to the branches of §3.2
 
@@ -74,7 +74,7 @@ axis residues. It gives \(2h\,r_D^-=T\) and
 one has \(t<-\sqrt{Nq}\le -q\), contradicting the second sign.
 This selects Branch 1. The right axis sign gives the same selection
 through \(b=dt/T>0\) once \(T>0\).
-[Exact residue substitutions](../scripts/residues.py)
+[Exact residue substitutions](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/residues.py)
 
 Finally insert \(d=Tq^2/E,\ a=Nq^2/E,\ h=q(t^2-Nq)/E\) into the
 polynomial balance identity. This gives (64),

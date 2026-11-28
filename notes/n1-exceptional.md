@@ -48,7 +48,7 @@ j_2=-B/w,\quad j_1=\tau w+B/w,\quad
 X=1+(q-w^2)/B,\quad d=(q-1)(1+X),\quad h=\tau(1-w^2). \tag{4}
 $$
 
-Take $f^D_1=-d, \omega_2=f+X/w$. Substitution in (26)–(28) gives all four equations and $D=\tau d$. Thus these parameters with $0<w^2<1, \tau,B,d>0$ and the six explicit endpoint signs give exactly this fiber. In particular, the formulas allow a root test using only the parameters and the [residue expressions](../scripts/residues.py).
+Take $f^D_1=-d, \omega_2=f+X/w$. Substitution in (26)–(28) gives all four equations and $D=\tau d$. Thus these parameters with $0<w^2<1, \tau,B,d>0$ and the six explicit endpoint signs give exactly this fiber. In particular, the formulas allow a root test using only the parameters and the [residue expressions](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/residues.py).
 
 The left residue decides the sign of $1-q$. Its signed numerator is
 
@@ -89,7 +89,7 @@ b=a+1/j_2,\quad \omega_2=b+f,\quad f^D_1=0 .$$
 
 Check (19), (20), (30) on the resulting point. To prove coverage, substitute (7) into $j_2+f=(1-wj_1)b$. This gives $j_2N_0=d$, proving $N_0\ne0$. Substituting $j_1=a(d-wj_2)$ into (7) now gives (8). Conversely (8) gives (7), and $j_2N_0=d$ gives the second angular equation after using (7) and $f\ne0$. The first angular equation follows directly from $1-j_2b=-aj_2$, and (7) gives $fD=dS$ even before testing the length and residue signs.
 
-This fiber contains admissible doubly spinning points. One rational example comes from $a=8/17, f=-1/8, d=289/1984$, giving $j_1=4896/26257, j_2=-4913/6776, w=47/136, \omega_2=-40625/39304$. Its horizon length is $2585/13888$, and $C=1511181/1860496$. Direct substitution gives the required six residue signs. The [exact calculation](../scripts/n1_exceptional.py) also checks all four equations at this point.
+This fiber contains admissible doubly spinning points. One rational example comes from $a=8/17, f=-1/8, d=289/1984$, giving $j_1=4896/26257, j_2=-4913/6776, w=47/136, \omega_2=-40625/39304$. Its horizon length is $2585/13888$, and $C=1511181/1860496$. Direct substitution gives the required six residue signs. The [exact calculation](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/n1_exceptional.py) also checks all four equations at this point.
 
 ## The fiber $a=0$
 

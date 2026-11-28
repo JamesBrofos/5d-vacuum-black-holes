@@ -59,4 +59,4 @@ Now the interior time residue gives \(V(l+h)r_0=j_1^2\), so its normalized time 
 \]
 Here \(U=E_R\to M\) and \(V\to Mx>0\). Substitution gives \(x^2\le M(x+1)\), impossible for \(x\ge1\) and \(M\le1/3\).
 
-The [exact checker](../scripts/ring_split_shifted_spins.py) checks the two signed mixed-pole readings on a rotating six-rod interval control with nonzero projected spin. It verifies both budget reductions and the sign thresholds in rational arithmetic, and replays positive-length controls with exact projected spin zero in the companion checker.
+The [exact checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_split_shifted_spins.py) checks the two signed mixed-pole readings on a rotating six-rod interval control with nonzero projected spin. It verifies both budget reductions and the sign thresholds in rational arithmetic, and replays positive-length controls with exact projected spin zero in the companion checker.

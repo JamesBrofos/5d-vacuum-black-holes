@@ -65,6 +65,6 @@ For \(b\ge3\), suppose \(z_*\ge b-1\). Then \((b-z_*)/z_*\le1/(b-1)\). Here \(A_
 \]
 The middle bound uses monotonicity of \((1-bM)^2/M\) on the allowed interval. This contradiction proves the strict upper limit on \(z\).
 
-The [checker](../scripts/ring_split_winding_collapse.py) verifies the two polynomial comparisons and the off-balance endpoint energy on signed rotating winding-two native controls of both projected-spin signs. The single-corner balanced ring has no doubleton-side mixed pole. [Native balanced controls](../scripts/ring_family.py)
+The [checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_split_winding_collapse.py) verifies the two polynomial comparisons and the off-balance endpoint energy on signed rotating winding-two native controls of both projected-spin signs. The single-corner balanced ring has no doubleton-side mixed pole. [Native balanced controls](../scripts/ring_family.py)
 
 The products $(dP)$ stay bounded by $(1+o(1))YP_0$ in the limiting energy comparison. Thus replacing $w≥1-o(1)$ by one in the limiting lower bound costs $o(1)$; equivalently take $w≥1-ε$ first and send $ε$ to zero. Independent review checked both signs of the projected momentum on the original off-balance matrix controls.

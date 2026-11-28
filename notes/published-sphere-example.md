@@ -12,7 +12,7 @@ In the half-plane put \(s_0=\sqrt{\sigma^2+y^2}\), \(s_1=\sqrt{\sigma^2+(y-1)^2}
  X=(s_1+1-y)/2,\qquad Y=(s_0+y)/2,\qquad
  \Gamma=\operatorname{diag}((X+Y)^{-1}-1,X,Y).
 \]
-Lean checks this coordinate substitution for every \(R\ge1\) and \(c=\cos(2\theta)\in[-1,1]\), including the axis and horizon limits. [Coordinate identity and Gram matrix](../lean/BlackLens/PublishedSphereExample.lean)
+Lean checks this coordinate substitution for every \(R\ge1\) and \(c=\cos(2\theta)\in[-1,1]\), including the axis and horizon limits. [Coordinate identity and Gram matrix](../lean/VacuumBlackHoles/PublishedSphereExample.lean)
 
 On the boundary its restrictions in increasing order are
 \[
@@ -39,4 +39,4 @@ The first two Gram entries on each rod are the negatives of the corresponding na
 
 The Lean witness checks the normalized Killing-field Gram and its rod restrictions. The premise that the Tangherlini spacetime solves the vacuum Einstein equations with its stated causal and asymptotic properties remains a physical identification outside this example.
 
-[Physical Gram and matrix fields](../lean/BlackLens/PublishedSphereExample.lean) · [Section maps and topology argument](published-example-sections.md) · [Full Tangherlini instance](../lean/BlackLens/PublishedExampleWitnesses.lean)
+[Physical Gram and matrix fields](../lean/VacuumBlackHoles/PublishedSphereExample.lean) · [Section maps and topology argument](published-example-sections.md) · [Full Tangherlini instance](../lean/VacuumBlackHoles/PublishedExampleWitnesses.lean)

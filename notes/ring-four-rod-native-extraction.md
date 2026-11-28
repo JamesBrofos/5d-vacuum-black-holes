@@ -4,7 +4,7 @@ Take a signed, balanced datum in the order \(L,H,D,R\). The native finite-axis g
 
 The physical forward jump of the finite axis is \(J_D=-B\operatorname{jumpCore}(b,a)B^{-1}\), where \(B\) is its native frame and \(b\) its upper potential pair. Define the effective upper potentials by \(F=f_0^D=-(J_D)_{02}\) and \(G=f_1^D=-(J_D)_{12}\). Each row of \(J_D\) is a multiple of the last row \((0,0,\sigma)\) of \(B^{-1}\). Cyclicity of the trace gives \(\mathrm{tr}(J_D)=a\), so its last column is \((-F,-G,a)^T\) and its other columns vanish. The identity frame with upper pair \((F,G)\) therefore has the same physical jump and length. Its lower pair is zero by the original gauge in `Signed`.
 
-For (106), (119) of Lucietti–Tomlinson (2020), each pair of factors contributed by a whole finite rod of length \(s\) starting at \(z\) is \((y-z-s)I+J\) forward and \((y-z)I-J\) backward. Consequently the cleared spectral product and both exterior potentials agree for the two frames. For the finite-axis adapted numerator, its last row on either side of the infinity form gets multiplied by \(\sigma\). Its diagonal 22 entry thus agrees at *both* endpoints. The proof applies to every complementary row, including nonintegral choices in the native matrix datum. [Frame-change identities](../lean/BlackLens/GeneralTransferFrameChange.lean)
+For (106), (119) of Lucietti–Tomlinson (2020), each pair of factors contributed by a whole finite rod of length \(s\) starting at \(z\) is \((y-z-s)I+J\) forward and \((y-z)I-J\) backward. Consequently the cleared spectral product and both exterior potentials agree for the two frames. For the finite-axis adapted numerator, its last row on either side of the infinity form gets multiplied by \(\sigma\). Its diagonal 22 entry thus agrees at *both* endpoints. The proof applies to every complementary row, including nonintegral choices in the native matrix datum. [Frame-change identities](../lean/VacuumBlackHoles/GeneralTransferFrameChange.lean)
 
 ## Four equations from matrix symmetry
 
@@ -57,7 +57,7 @@ The same diagonal is \(N_{22}(h)=-D\). With the other two pole factors \(-ha\), 
  (N_R)_{22}(Z)=A,\qquad N_{22}(Z)=-A-C,\qquad C=D+a(1-2up)-u qG.
 \]
 
-The two residue denominators are both \(2aZ\), which yields \(C=-2aZ(r_D^++r_R^-)=0\) at the ordinary corner, as in (36)–(37) of 2021. Together with the angular and Ernst equations this gives the four-rod system in the paper’s normalization from the native hypotheses. [Canonical matrix identities](../lean/BlackLens/RingFourRodNativeMatrices.lean) · [Native extraction theorem](../lean/BlackLens/RingFourRodNativeEquations.lean)
+The two residue denominators are both \(2aZ\), which yields \(C=-2aZ(r_D^++r_R^-)=0\) at the ordinary corner, as in (36)–(37) of 2021. Together with the angular and Ernst equations this gives the four-rod system in the paper’s normalization from the native hypotheses. [Canonical matrix identities](../lean/VacuumBlackHoles/RingFourRodNativeMatrices.lean) · [Native extraction theorem](../lean/VacuumBlackHoles/RingFourRodNativeEquations.lean)
 
 At the balanced \(n=0\) one-spin control, \((u,v,p,q,a,F,G)=(1/2,0,8/7,0,9/7,0,0)\) gives \((h,D)=(3/7,9/49)\). At the two-spin control, \((2/3,17/12,13/14,1/7,15/28,5/12,-15/56)\) gives \((h,D)=(5/28,5/49)\). All four equation residuals and \(C\) vanish exactly at both points.
 

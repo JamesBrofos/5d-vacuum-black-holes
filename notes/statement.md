@@ -6,7 +6,7 @@
 $$
 r_L^+<0,\qquad r_D^->0,\qquad r_R^->0,
 $$
-then the balance polynomial $C$ in (37) is strictly positive. Consequently no such point satisfies $C=0$. The two angular momenta are unrestricted. For the spacetime corollary, only these three residue signs enter as inputs. The identity $C=-2\lambda_D(\lambda_H+\lambda_D)(r_D^++r_R^-)$ from (36)–(37) still identifies the polynomial whose vanishing smoothness requires. It also gives $r_D^+<-r_R^-<0$ as a consequence. The sharp constants previously computed for all six signs concern that original domain. [Lean statement and corollary](../lean/BlackLens/Nonexistence.lean)
+then the balance polynomial $C$ in (37) is strictly positive. Consequently no such point satisfies $C=0$. The two angular momenta are unrestricted. For the spacetime corollary, only these three residue signs enter as inputs. The identity $C=-2\lambda_D(\lambda_H+\lambda_D)(r_D^++r_R^-)$ from (36)–(37) still identifies the polynomial whose vanishing smoothness requires. It also gives $r_D^+<-r_R^-<0$ as a consequence. The sharp constants previously computed for all six signs concern that original domain. [Lean statement and corollary](../lean/VacuumBlackHoles/Nonexistence.lean)
 
 To see where each sign enters, use the [normalized coordinates](all-rods.md). The finite-axis residue gives $D=2\lambda_H\lambda_D r_D^->0$, the right-axis residue gives $r=2r_R^->0$, and the left-axis residue gives the positive scaled numerator $\ell=-2x^2\lambda_H(\lambda_H+\lambda_D)r_L^+$. These inequalities and the two positive lengths give all the positivity hypotheses of the normalized equations. Write $s=n^2\ge1$. On $L\ne0$, the certificate gives $0<F<1$ and $Fc=(H+q)[F+r(s-F)]>0$, where $c$ is a positive multiple of $C$.
 
@@ -25,7 +25,7 @@ Direct rational substitution gives zero for all four moduli residuals, $\lambda_
 
 ## Original six-sign formulation and geometric scope
 
-Fix an integer $n$ and let $p=(\lambda_D,f^D_0,f^D_1,j_1,j_2,\omega_1,\omega_2)$ range over seven real numbers. Use (25) to set $\lambda_H=1-\omega_1j_1-\omega_2j_2$. The two equations in (26) and the two equations obtained by multiplying (27) by $D$ are written in `lean/BlackLens/System.lean`. Let `Admissible n p` mean that all four equations hold, both rod lengths are strictly positive, and the six finite-endpoint residues obey (19) and (20),
+Fix an integer $n$ and let $p=(\lambda_D,f^D_0,f^D_1,j_1,j_2,\omega_1,\omega_2)$ range over seven real numbers. Use (25) to set $\lambda_H=1-\omega_1j_1-\omega_2j_2$. The two equations in (26) and the two equations obtained by multiplying (27) by $D$ are written in `lean/VacuumBlackHoles/System.lean`. Let `Admissible n p` mean that all four equations hold, both rod lengths are strictly positive, and the six finite-endpoint residues obey (19) and (20),
 
 $$
 r_L^+<0,\quad r_H^-<0,\quad r_H^+>0,\quad

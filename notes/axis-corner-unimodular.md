@@ -10,7 +10,7 @@ where \(s\) is the cumulative finite length at that corner. For a final vector \
   \frac q u\ge \left(|p|+|t|\sqrt{\frac{h+s_k}{1+s_k}}\right)^2
        \ge (|p|+|t|\sqrt h)^2 .
 \]
-In particular a smooth final corner has \(|t|=1\), so joint balance requires \(p=0\). Both spins and arbitrary earlier primitive vectors are included. [Same-side determinant and normalization](six-rod-corner-products.md) · [Frame and index-two checks](../scripts/axis_corner_unimodular.py)
+In particular a smooth final corner has \(|t|=1\), so joint balance requires \(p=0\). Both spins and arbitrary earlier primitive vectors are included. [Same-side determinant and normalization](six-rod-corner-products.md) · [Frame and index-two checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/axis_corner_unimodular.py)
 
 ## The change of axial frame
 
@@ -39,11 +39,11 @@ The exterior frames in (203)–(214) define the mass normalization and the displ
 
 ## Exact controls
 
-With \(L,H,(1,2),R\), choose \(u=(0,1)\) at the finite rod, \(h=1,d=5/3,\ f_1^A=-2/3\), and zero spins, velocities and time jumps. Equations (212),(214) give \(f_1^L=2(d+2f_1^A)\) and \(f_1^R=f_1^A\). All the skew entries and lower gauges vanish. The physical residues are \((-1/4,-1/2,1/2,5/2,-4,2/5)\), with the required endpoint and open-rod signs. The corner product \(32/5\) is four times \(P(d)=8/5\), and \(q/u=10>9\). This corner has lattice index two, demonstrating why the determinant square is necessary outside the smooth-corner class. The signed six-rod example has three unit determinants, and the four-rod winding-zero ring with \(p=0\) balances. [Exact checks](../scripts/axis_corner_unimodular.py) · [Unit-index witness and ring](six-rod-corner-products.md)
+With \(L,H,(1,2),R\), choose \(u=(0,1)\) at the finite rod, \(h=1,d=5/3,\ f_1^A=-2/3\), and zero spins, velocities and time jumps. Equations (212),(214) give \(f_1^L=2(d+2f_1^A)\) and \(f_1^R=f_1^A\). All the skew entries and lower gauges vanish. The physical residues are \((-1/4,-1/2,1/2,5/2,-4,2/5)\), with the required endpoint and open-rod signs. The corner product \(32/5\) is four times \(P(d)=8/5\), and \(q/u=10>9\). This corner has lattice index two, demonstrating why the determinant square is necessary outside the smooth-corner class. The signed six-rod example has three unit determinants, and the four-rod winding-zero ring with \(p=0\) balances. [Exact checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/axis_corner_unimodular.py) · [Unit-index witness and ring](six-rod-corner-products.md)
 
 
 ## Arbitrary-list Lean lemmas
 
-For an arbitrary list of preceding finite axes followed by a terminal one, the cleared original matrices now give the signed outer Gram moment, the terminal pressure product, and the time estimate ((h+s_k)/(1+s_k)≤1-(f_0^R)^2). The terminal ratio inequality above and the resulting zero-slope condition at a balanced terminal corner are also Lean theorems from the same original arbitrary-list data. [Terminal obstruction](../lean/BlackLens/SameSideChainTerminal.lean)
+For an arbitrary list of preceding finite axes followed by a terminal one, the cleared original matrices now give the signed outer Gram moment, the terminal pressure product, and the time estimate ((h+s_k)/(1+s_k)≤1-(f_0^R)^2). The terminal ratio inequality above and the resulting zero-slope condition at a balanced terminal corner are also Lean theorems from the same original arbitrary-list data. [Terminal obstruction](../lean/VacuumBlackHoles/SameSideChainTerminal.lean)
 
-The polynomial proof sums the simple-pole residues over the entire node set and isolates the terminal pole. [Gram moment](../lean/BlackLens/SameSideChainMoments.lean) · [Terminal pressure](../lean/BlackLens/SameSideChainPressure.lean) · [Time estimate](../lean/BlackLens/SameSideChainTime.lean)
+The polynomial proof sums the simple-pole residues over the entire node set and isolates the terminal pole. [Gram moment](../lean/VacuumBlackHoles/SameSideChainMoments.lean) · [Terminal pressure](../lean/VacuumBlackHoles/SameSideChainPressure.lean) · [Time estimate](../lean/VacuumBlackHoles/SameSideChainTime.lean)

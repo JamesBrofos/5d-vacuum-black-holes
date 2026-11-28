@@ -11,7 +11,7 @@ The branch common to both corner equations at leading order has
 \[
  (v,c,U,V,F,G,b)=(1,1/2,-3/2,0,1,3/4,3/2).
 \]
-This chart shrinks the two finite axes and the horizon, sending \(j_1,\omega_1\) to 1 while their second components tend to 0. The two finite jumps vanish. Its \(s=0\) endpoint has zero horizon length. [Exact calculation](../scripts/five_rod_extremal_surfaces.py)
+This chart shrinks the two finite axes and the horizon, sending \(j_1,\omega_1\) to 1 while their second components tend to 0. The two finite jumps vanish. Its \(s=0\) endpoint has zero horizon length. [Exact calculation](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_extremal_surfaces.py)
 
 ## Two branches through the same limit
 
@@ -47,6 +47,6 @@ Substituting the same two analytic jets into the winding-zero matrices gives \(S
 
 ## A finite point below the discovery threshold
 
-**Rational interval computation.** At \(s=10^{-9}\), the inner-balanced branch has all eight endpoint signs, full matrix symmetry, and both relative gaps below \(10^{-8}\) in magnitude. Nevertheless \(2.49<B_{ER}<2.51\). The outer-balanced branch has the corresponding finite-point test with the corners exchanged. The large corner residues make the relative residual small. The data therefore require certification of the raw balance equations at a threshold hit. [Interval code](../scripts/five_rod_extremal_point.py) · [High-precision continuation](../data/five-rod-surfaces/extremal.csv)
+**Rational interval computation.** At \(s=10^{-9}\), the inner-balanced branch has all eight endpoint signs, full matrix symmetry, and both relative gaps below \(10^{-8}\) in magnitude. Nevertheless \(2.49<B_{ER}<2.51\). The outer-balanced branch has the corresponding finite-point test with the corners exchanged. The large corner residues make the relative residual small. The data therefore require certification of the raw balance equations at a threshold hit. [Interval code](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_extremal_point.py) · [High-precision continuation](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/data/five-rod-surfaces/extremal.csv)
 
 The interval verifier takes the radius \(2^{-490}\) about the root approximation rounded down to a dyadic grid of spacing \(2^{-650}\) in the seven chart variables. It evaluates the numerators, their Jacobian and a dyadic approximate inverse by outward-rounded rational interval arithmetic with denominator \(2^{1024}\). The row sums of \(I-AP'\) are each below \(1/1000\); the verified Newton correction and that row bound take the box strictly into itself. The same bound implies \(AP'\) is invertible throughout the box, hence the square matrix \(A\) is invertible. The contraction gives a root of the seven numerator equations. All normalizing denominators and four rank-one pivots exclude zero. Direct interval evaluation on the reconstructed physical matrices gives the eight strict signs, twenty strictly positive signed Bernstein coefficients, and the stated positive interval for the other raw gap. The numerical survey's relative coefficient margin is inconclusive at this scale, since some positive coefficients are many orders smaller than their neighbours. The interval signs prove positivity on the entire five rods.

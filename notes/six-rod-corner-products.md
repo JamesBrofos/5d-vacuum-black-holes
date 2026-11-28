@@ -6,7 +6,7 @@
    =\det(v_{A_i},v_{A_{i+1}})^2 P(s_i),\qquad
  P(s)=1+\frac1s+\frac{j_2 b}{s(h+s)} .
 \]
-The determinant has magnitude one at a smooth corner. For six rods with slopes \(n,n-1,n-2\), the three products are precisely \(P(d),P(d+e),P(d+e+g)\), where \(d,e,g\) are the successive finite lengths. Both angular momenta remain free in these identities. [General solution, (106), (119), (143)–(147), (203)–(204)](https://arxiv.org/abs/2008.12761) · [Exact six-rod checker](../scripts/six_rod_corner_products.py)
+The determinant has magnitude one at a smooth corner. For six rods with slopes \(n,n-1,n-2\), the three products are precisely \(P(d),P(d+e),P(d+e+g)\), where \(d,e,g\) are the successive finite lengths. Both angular momenta remain free in these identities. [General solution, (106), (119), (143)–(147), (203)–(204)](https://arxiv.org/abs/2008.12761) · [Exact six-rod checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/six_rod_corner_products.py)
 
 ## The mixed matrix is regular at its own corner
 
@@ -60,4 +60,4 @@ The left time skew \(j_2=-2h r_L^+b\) follows for any \(k\) from the same first-
 \]
 All six open rods satisfy the determinant signature condition, including both semi-infinite axes. The checker proves this by counting real roots of the signed spectral numerators on each rod and evaluating at one rational interior point. The three products are \(72/5,80/13,88/21\). The final ratio is \(3200/231>9\); the outer Gram determinant is \(-109/140\).
 
-With a single surviving finite axis at \(n=0\), the reference balanced ring has \(m=0\) and \(q=u=4/3\); its product \(16/9\) obeys the same formula. The checker also tests two nonzero spins at a six-rod off-shell point. Its spatial determinant still has the displayed rational form, whereas a physical corner product fails when matrix symmetry and the gauges are dropped. Joint balance for the six-rod sequence \(2,1,0\) remains an open case of this argument. [Exact checks](../scripts/six_rod_corner_products.py)
+With a single surviving finite axis at \(n=0\), the reference balanced ring has \(m=0\) and \(q=u=4/3\); its product \(16/9\) obeys the same formula. The checker also tests two nonzero spins at a six-rod off-shell point. Its spatial determinant still has the displayed rational form, whereas a physical corner product fails when matrix symmetry and the gauges are dropped. Joint balance for the six-rod sequence \(2,1,0\) remains an open case of this argument. [Exact checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/six_rod_corner_products.py)

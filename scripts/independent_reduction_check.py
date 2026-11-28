@@ -8,7 +8,7 @@ arXiv:2012.00381, and checks:
 1. The order of the transition matrices. The 2020 continuity argument gives
    P_a = X_a(z_a, k)^{-1} X_{a+1}(z_a, k) (2020, equation Padef). With the order printed
    in 2021 equation (12), the left axis entry has no pole at z1, which is impossible.
-2. All six endpoint residues against `lean/BlackLens/Residues.lean`, at random rational
+2. All six endpoint residues against `lean/VacuumBlackHoles/Residues.lean`, at random rational
    points (only the asymptotic relations (25) are used, so the formulas must agree
    everywhere), and at the static, balanced-ring and three-residue witness points.
 3. The paper's identities D = 2 lam_H lam_D r_D^- and C = -2 lam_D (lam_H + lam_D)
@@ -182,7 +182,7 @@ def residues_at(point: dict) -> tuple:
 
 
 def lean_residues(point: dict) -> tuple:
-    """The six residue formulas of lean/BlackLens/Residues.lean."""
+    """The six residue formulas of lean/VacuumBlackHoles/Residues.lean."""
     nn, ld, lh = point[n], point[lam_d], point[lam_h]
     a0, a1, b1, b2, o1, o2 = (point[s] for s in (f0, f1, j1, j2, w1, w2))
 

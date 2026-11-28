@@ -1,6 +1,6 @@
 # A certified rotating solution of one five-rod corner equation
 
-**Exact computation with rational intervals.** Take the same-side rod family at \(n=1\), with \(\lambda_D=1/100\), \(\lambda_E=9/7\) and \(j_2=0\). The [matrix equations](five-rod-system.md) admit a rotating point with \(B_{ER}=0\), \(152<B_{DE}<153\), the eight required endpoint signs, and the required determinant signs on all five open rods. The inner corner violates balance. The proof certifies the point identified in the [numerical search](five-rod-search.md). [Rational interval calculation](../scripts/five_rod_rotating_corner.py)
+**Exact computation with rational intervals.** Take the same-side rod family at \(n=1\), with \(\lambda_D=1/100\), \(\lambda_E=9/7\) and \(j_2=0\). The [matrix equations](five-rod-system.md) admit a rotating point with \(B_{ER}=0\), \(152<B_{DE}<153\), the eight required endpoint signs, and the required determinant signs on all five open rods. The inner corner violates balance. The proof certifies the point identified in the [numerical search](five-rod-search.md). [Rational interval calculation](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_rotating_corner.py)
 
 Write the seven unknowns in the order \(q=(j_1,\omega_1,\omega_2,f_0^D,f_1^D,f_0^E,f_1^E)\). Their approximate values are
 \[

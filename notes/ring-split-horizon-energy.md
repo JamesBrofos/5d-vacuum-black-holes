@@ -46,4 +46,4 @@ Substitution in either equation of (1) gives an exact quadratic equation for the
 \]
 The denominator is positive because \(B_0=-1\). This minimum must be no greater than the corresponding right side of (1). The single-corner black ring has only one coupled ordinary weight and the general equalities still apply.
 
-The [native checker](../scripts/ring_split_horizon_energy.py) verifies the endpoint sums and the horizon-projected ordinary residues for both balanced four-rod spin controls, static split six- and eight-rod data and a pair of certified rotating six-rod controls. For the two-spin black ring the midpoint energy is \(32/147\); its determinant multiplier is \(75/32\).
+The [native checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_split_horizon_energy.py) verifies the endpoint sums and the horizon-projected ordinary residues for both balanced four-rod spin controls, static split six- and eight-rod data and a pair of certified rotating six-rod controls. For the two-spin black ring the midpoint energy is \(32/147\); its determinant multiplier is \(75/32\).

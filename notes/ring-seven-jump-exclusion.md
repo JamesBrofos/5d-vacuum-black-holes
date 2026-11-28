@@ -17,7 +17,7 @@ The induced earlier mixed moment and prefix term are therefore
  M=\frac{e}{a+b+e}\left[d(1+(1-z)t_e)-\frac{Sau}{b+e}(1+(1-z)t)\right],\qquad
  G=a[1+(1+c)u]+b(1+t)+xp t^2+dE_1^2 .                              \tag{1}
 \]
-Here \(E_1^2\) is the nonnegative lower square on the last finite axis at \(h+d\). At \(X\) this square is \(p t^2\). These expressions follow either by multiplying the three spatial transfer factors or by projecting the dependent row at each node. [Symbolic factorization and interval checks](../scripts/ring_seven_prefix_exclusion.py)
+Here \(E_1^2\) is the nonnegative lower square on the last finite axis at \(h+d\). At \(X\) this square is \(p t^2\). These expressions follow either by multiplying the three spatial transfer factors or by projecting the dependent row at each node. [Symbolic factorization and interval checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_seven_prefix_exclusion.py)
 
 The triple of rows \(C,D,E\) has affine kernel \(V(y)=(y-X,bt-c(y-X),Y-y)\). With \(H_{<X}\) the sum of residues strictly below \(X\), set \(\Phi(i,j)=V(i)^TH_{<X}V(j)\). At \(0\) the square has negative sign; the contribution at \(h\) vanishes when \(i=h\); the earlier ordinary pole \(h+d\) has a positive square multiplied by \((h-(h+d))(Y-(h+d))<0\). Thus \(\Phi(h,Y)\le0\). Subtraction of the three later ordinary residues from the coefficient at infinity gives
 \[

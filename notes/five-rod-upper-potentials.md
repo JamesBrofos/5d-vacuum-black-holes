@@ -29,7 +29,7 @@ limit of the regularized adapted matrix is \(c v^T\), since this product
 occurs on the left of (119). Its row \(\mu\) is \(f_\mu^R\) times row 2.
 In both cases, the punctured-neighborhood entry limits and the nonzero
 diagonal residue give the claimed potential limit by division.
-[Entry limits](../lean/BlackLens/FiveRodReductionEndpoints.lean)
+[Entry limits](../lean/VacuumBlackHoles/FiveRodReductionEndpoints.lean)
 
 The algebra applies also at \(n=0\). One off-shell rational check takes
 \((d,e,j_1,j_2,\omega_1,\omega_2,f_0^D,f_1^D,f_0^E,f_1^E)
@@ -37,7 +37,7 @@ The algebra applies also at \(n=0\). One off-shell rational check takes
 of the five nonzero diagonal residues and the ten entries in these ratios
 gives the stated proportionalities. The rotating \(n=3\) off-shell
 control in the charge script satisfies the same ten tests.
-[Rod products](../scripts/five_rod_system.py) · [Charge controls](../scripts/five_rod_charge.py)
+[Rod products](../scripts/five_rod_system.py) · [Charge controls](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_charge.py)
 
 The nonzero diagonal hypothesis is necessary. At \(n=0\) take
 \(d=e=j_1=f_1^E=1\), \(\omega_1=1/2\), and all other free entries zero.

@@ -21,7 +21,7 @@ Both terms at \(Y\) are nonnegative and the cross term is zero at that separatin
 \[
                      (u-v)^2<R_*(1-u-v-R_*).                         \tag{2}
 \]
-[Angular lattice moments](ring-split-lattice-moments.md) · [First finite-axis Gram budget](ring-finite-axis-spin.md) · [Native tests at both right turns](../scripts/ring_seven_projected_zero.py)
+[Angular lattice moments](ring-split-lattice-moments.md) · [First finite-axis Gram budget](ring-finite-axis-spin.md) · [Native tests at both right turns](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_seven_projected_zero.py)
 
 There is a second upper bound on this same difference. In the reflected right chart let \(z_R\) be the first normalized spatial jump in the exterior complementary frame. The outer finite rod has physical spin \((c-b)\sigma=\pm\sigma\). With just two right finite axes, its only time/angle moment comes from the inner ordinary node, because the horizon weight vanishes. The reflected exterior angular row has amplitude \(-z_R\sqrt{r'}\) there, so \(|\sigma-Wq\alpha|=|z_R|\sigma\). The two-corner Schur bound at this outer winding is \(z_R^2\le\tau_R^2+1/r'-(1+c z_R)^2/(q-1)\). It follows that
 \[
@@ -33,4 +33,4 @@ To finish set \(t=u/v>0\), \(k=R_*/v\in(0,1)\), \(x=t-1\). Eliminating \(\lambda
 \[
        k^2(k+2-x^2)+(1-k)t x^2<0.
 \]
-Both terms are nonnegative, and the first is strictly positive: (3) gives \(x^2<k^2+1/7<k+2\). This excludes every winding. The proof uses two ordinary nodes on each side; neither balanced four-rod control has them. [Signed primitive Lean control](../lean/BlackLens/SplitRingWitness.lean) · [Balanced two-spin Lean control](../lean/BlackLens/TwoSpinRingWitness.lean)
+Both terms are nonnegative, and the first is strictly positive: (3) gives \(x^2<k^2+1/7<k+2\). This excludes every winding. The proof uses two ordinary nodes on each side; neither balanced four-rod control has them. [Signed primitive Lean control](../lean/VacuumBlackHoles/SplitRingWitness.lean) · [Balanced two-spin Lean control](../lean/VacuumBlackHoles/TwoSpinRingWitness.lean)

@@ -28,7 +28,7 @@ Since \(z\ne0\), \(f/b=-Yz/(sr)\). In particular \(f\) has sign opposite to \(z\
 \]
 As \((a-z)f<0\), the last reading gives \(Z/q>Se/(b+e)>e\), because \(d>0\). This contradicts (1). All sign choices for \(a\) and \(j_1\) are included. The proof uses the vacuum time moment, all three finite directions, and the primitive normalization of the mixed residues. It does not assume balance at the first ordinary corner.
 
-This is an exact six-rod argument. More finite rods introduce a nontrivial angular prefix in (2). Nonzero \(j_2\) introduces a horizon-row term before the angular block. Those are the two remaining extensions of this argument. [Exact native multiplication and controls](../scripts/ring_six_one_spin.py)
+This is an exact six-rod argument. More finite rods introduce a nontrivial angular prefix in (2). Nonzero \(j_2\) introduces a horizon-row term before the angular block. Those are the two remaining extensions of this argument. [Exact native multiplication and controls](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_six_one_spin.py)
 
 ## Scope for six rods and an on-shell control
 
@@ -38,4 +38,4 @@ For an exact control take the returning winding with \(a=1\), all four finite le
 \[
   32z^6-96z^5-2z^4-45z^3-31z^2+64z-12=0 .
 \]
-The checker solves the lower gauge equations in triangular form and reduces every symmetry residual modulo this polynomial. Sturm counts give all endpoint signs and nonzero raw gaps of signs (−,+,+). After mapping each open rod to the positive half-line, all nonzero numerator coefficients have the required sign, including on both infinite rods. This supplies signed native data on the exact winding used in the proof. The [Lean static multi-axis control](../lean/BlackLens/PrimitiveRingChainWitness.lean) and [two-spin ring](../lean/BlackLens/TwoSpinRingWitness.lean) separately check nonempty native classes. The six-rod exclusion is an independently reviewed hand proof with exact native computation.
+The checker solves the lower gauge equations in triangular form and reduces every symmetry residual modulo this polynomial. Sturm counts give all endpoint signs and nonzero raw gaps of signs (−,+,+). After mapping each open rod to the positive half-line, all nonzero numerator coefficients have the required sign, including on both infinite rods. This supplies signed native data on the exact winding used in the proof. The [Lean static multi-axis control](../lean/VacuumBlackHoles/PrimitiveRingChainWitness.lean) and [two-spin ring](../lean/VacuumBlackHoles/TwoSpinRingWitness.lean) separately check nonempty native classes. The six-rod exclusion is an independently reviewed hand proof with exact native computation.

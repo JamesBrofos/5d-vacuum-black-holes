@@ -49,7 +49,7 @@ If \(s_0>0\), the terminal inequality \(q>1+Yr/Z\) excludes \(s_0=S_0\), since t
 \]
 The bounds contradict the [strict one-spin scalar comparison](ring-one-spin-terminal-jump.md) for every \(0<x_0<y_0<1\). This limiting argument is independent of the directions before \(D\). [Bounded positive-size argument](ring-six-size-spin.md)
 
-This proves the positive floor on \(\gamma\). Since \(|\omega_1|\ge1-1/\sqrt q\) and \(q\ge\sqrt{1+1/32}\), the [horizon amplitude bound](ring-one-sided-collapse.md) gives a positive lower bound for \(T\). Finally \(j_2^2=T\gamma(h+\gamma)\) gives the asserted spin floor. The remaining regime can retain a positive exterior finite length and two nonzero spins near a degenerate horizon. [Native and scalar controls](../scripts/ring_one_sided_collapse.py)
+This proves the positive floor on \(\gamma\). Since \(|\omega_1|\ge1-1/\sqrt q\) and \(q\ge\sqrt{1+1/32}\), the [horizon amplitude bound](ring-one-sided-collapse.md) gives a positive lower bound for \(T\). Finally \(j_2^2=T\gamma(h+\gamma)\) gives the asserted spin floor. The remaining regime can retain a positive exterior finite length and two nonzero spins near a degenerate horizon. [Native and scalar controls](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_one_sided_collapse.py)
 
 ## The penultimate coordinate also stays separated from the horizon
 

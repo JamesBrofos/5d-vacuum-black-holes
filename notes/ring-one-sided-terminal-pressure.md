@@ -31,4 +31,4 @@ In particular \(0\le B\le k\). For \(y\ge1/2\), \(z\ge\sqrt{1-k}>k\), and \(\lam
 \]
 Consequently \((1-\sqrt k)^2\le(1+k^2)Ac\). For \(y\ge1/2\) its left side is strictly greater than \(1/4\), while its right side is less than \((17/16)(29/25)(1/5)=493/2000<1/4\). This proves \(q>2\). With \(\gamma<1/4\), the pressure equation now gives \(3S^2<S+1/4\), hence \(S<1/2\).
 
-The balanced four-rod Pomeransky–Sen'kov ring has a single ordinary node. The proof needs the distinct first pole and the terminal triple. [Original-matrix checks of the mixed inequalities](../scripts/ring_terminal_cross_kernel.py)
+The balanced four-rod Pomeransky–Sen'kov ring has a single ordinary node. The proof needs the distinct first pole and the terminal triple. [Original-matrix checks of the mixed inequalities](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_terminal_cross_kernel.py)

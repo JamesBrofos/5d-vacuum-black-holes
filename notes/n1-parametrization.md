@@ -149,4 +149,4 @@ The original equations give $h=1/15,\ D=24/25,\ C=1463/1200$ and the six residue
 
 At the balanced $n=0$ control, $d=9/7, h=3/7, D=9/49, C=0$, $w=a=1/2$ and $r=4/3$. Here $F=0$, $H=0$, even though the actual $h/t=3$. The specialization to $n=1$ in the defining rod factor and in the two Ernst equations is essential.
 
-[Exact polynomial and reconstruction checks](../scripts/check_n1_parametrization.py)
+[Exact polynomial and reconstruction checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/check_n1_parametrization.py)

@@ -10,7 +10,7 @@ Positive-length data satisfying the five-rod matrix equations obey
  (-2r_D^+)(2r_E^-)=P(d),\qquad
  (-2r_E^+)(2r_R^-)=P(d+e).
 \]
-Consequently the endpoint signs make both products positive. The two corner conditions become \(2r_E^-=\sqrt{P(d)}\) and \(2r_R^-=\sqrt{P(d+e)}\). An additional gauge identity shows that when \(E\) collapses to finite four-rod data with \(h,d,P(d)>0\) in the limit, the limiting inferior of \(\max(|b_{DE}|,|b_{ER}|)\) is at least \(3/5\). This includes the balanced ring approached by shrinking \(E\) at \(n=0\), with both spins allowed along the approach. [Five-rod equations](five-rod-system.md) · [Exact script and data test](../scripts/five_rod_joint_identity.py)
+Consequently the endpoint signs make both products positive. The two corner conditions become \(2r_E^-=\sqrt{P(d)}\) and \(2r_R^-=\sqrt{P(d+e)}\). An additional gauge identity shows that when \(E\) collapses to finite four-rod data with \(h,d,P(d)>0\) in the limit, the limiting inferior of \(\max(|b_{DE}|,|b_{ER}|)\) is at least \(3/5\). This includes the balanced ring approached by shrinking \(E\) at \(n=0\), with both spins allowed along the approach. [Five-rod equations](five-rod-system.md) · [Exact script and data test](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_joint_identity.py)
 
 ## Spatial projection of the full matrix equation
 
@@ -31,7 +31,7 @@ Specifically, \(M\) is the spatial block of \(T_H^{-1}X_L C_0 X_R^T\), where \(T
  \det M(y)=-\frac{y-Z}{y}\,[y^2+(1-h)y+j_2 f_0^L],
  \qquad \det[p(Z),q]=(d+e)P(d+e).
 \]
-Here the square brackets in the determinant form a matrix with the two indicated columns. [Endpoint factors](five-rod-system.md) · [Symbolic matrix check](../scripts/five_rod_joint_identity.py)
+Here the square brackets in the determinant form a matrix with the two indicated columns. [Endpoint factors](five-rod-system.md) · [Symbolic matrix check](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_joint_identity.py)
 
 In the same two-dimensional frame put
 \[
@@ -95,7 +95,7 @@ Let \(G_1=2deYB_{DE}\), \(G_2=2e(d+e)ZB_{ER}\). A superscript \(0\) means evalua
 \]
 The exact script gives the two spatial expressions and verifies this identity symbolically. At \(n=1,j_2=0\) the weights are \(j_1X,\ j_1(X+t)\); after removing the common scalar the right-hand side is exactly the polynomial \(N\) in the earlier identity. At general spins, the second independent time variable \(\omega_1\) remains at fixed \(h\) in the spatial block. [Earlier corner identity](five-rod-corners.md)
 
-**Numerical test.** The surface data contain opposite-sign weights \(a,b\) at each of the eight windings. For example, the accepted winding-one Sobol sample at \((d,e,j_1,j_2)\simeq(0.56658034,2.28819165,-0.69130357,-0.09139918)\) gives \(a\simeq0.23066,\ b\simeq-0.17311\), with symmetry residual below \(2\times10^{-14}\). Consequently this off-shell combination gives no general positive-weight certificate on the sampled branches. The script option \(--samples\) prints current counts. [Sample data](../data/five-rod-surfaces/n+1.csv) · [Data definitions](five-rod-surface-map.md)
+**Numerical test.** The surface data contain opposite-sign weights \(a,b\) at each of the eight windings. For example, the accepted winding-one Sobol sample at \((d,e,j_1,j_2)\simeq(0.56658034,2.28819165,-0.69130357,-0.09139918)\) gives \(a\simeq0.23066,\ b\simeq-0.17311\), with symmetry residual below \(2\times10^{-14}\). Consequently this off-shell combination gives no general positive-weight certificate on the sampled branches. The script option \(--samples\) prints current counts. [Sample data](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/data/five-rod-surfaces/n+1.csv) · [Data definitions](five-rod-surface-map.md)
 
 ## Exact controls
 

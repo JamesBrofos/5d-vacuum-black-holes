@@ -11,7 +11,7 @@ Here \(r\) is twice the residue of the adapted right-axis entry at the corner. T
 \[
  \rho=1+r\left(\frac{n^2}{F}-1\right),\qquad 0<F<1.
 \]
-In particular the term \(n^2/F\) exceeds one, even for \(|n|=1\). The identity and the sign estimates are proved in [the Lean certificate](../lean/BlackLens/LensCertificate.lean), using the [physical normalization](../lean/BlackLens/LensNormalization.lean).
+In particular the term \(n^2/F\) exceeds one, even for \(|n|=1\). The identity and the sign estimates are proved in [the Lean certificate](../lean/VacuumBlackHoles/LensCertificate.lean), using the [physical normalization](../lean/VacuumBlackHoles/LensNormalization.lean).
 
 ## Origin of the square
 

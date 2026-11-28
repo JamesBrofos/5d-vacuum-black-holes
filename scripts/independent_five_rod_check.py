@@ -12,7 +12,7 @@ Claude Code wrote this check without reading or importing the study's five-rod s
    identically in k fixes three of their four components at the Lean witness. The last
    (a common shift of both spatial components) is fixed by requiring the exterior
    potentials to vanish at their own infinities. The values agree with `leftPotential`
-   and `rightPotential` in `lean/BlackLens/FiveRodMatrices.lean`.
+   and `rightPotential` in `lean/VacuumBlackHoles/FiveRodMatrices.lean`.
 3. At the rotating witness of `FiveRodSliceWitness.lean` and the static control of
    `FiveRodReductionControls.lean`, the eight endpoint residues equal the values Lean
    proves. At the rotating witness the six lower gauges vanish, C0 Q is symmetric, and

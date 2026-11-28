@@ -23,6 +23,6 @@ The last two follow by reading the spatial directions in the first row of the to
 \[
   f_1^R-f_1^L=\{\alpha[Z(1+S)+\gamma]-j_1 Z\}/j_2 .
 \]
-The spatial entries of the original jump sum give \(f_1^R-f_1^L=j_2\omega_1+j_1\omega_2+f_1^A-b+f_1^E\). This recovers \(f_1^A\), hence every parameter of the original diagram. The [checker](../scripts/ring_returning_reconstruction.py) recovers thirteen parameters on three sign-certified rotating native solutions without imposing balance.
+The spatial entries of the original jump sum give \(f_1^R-f_1^L=j_2\omega_1+j_1\omega_2+f_1^A-b+f_1^E\). This recovers \(f_1^A\), hence every parameter of the original diagram. The [checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_returning_reconstruction.py) recovers thirteen parameters on three sign-certified rotating native solutions without imposing balance.
 
 At full balance, both magnitudes at each node are fixed by the pressure: \(p_i=l_i=\sqrt{1+1/s_i+\gamma/(x_i s_i)}\), \(s_i=x_i-h\). Thus any fully balanced solution is reconstructed from the seven real numbers \((h,d,b,e,\gamma,z,t)\) and the spin signs. The native matrix equations still have to be tested on the reconstruction. A sign reversal of both asymptotic angular coordinates allows one to take \(\omega_1>0\) and to test both signs of \(j_2\). The reflected slope \(-1\) is obtained by reversing one angular coordinate with the corresponding rod orientations. The genuine four-rod ring has a single finite axis and supplies no middle spatial jump \(t\).

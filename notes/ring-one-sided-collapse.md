@@ -71,7 +71,7 @@ Finally the same two sums give an exact distance-weighted square
 \]
 since \(\kappa\le4D_1=O(Z)\). The last summand is \(q(\delta-Z)^2/Z\). Hence \(\delta=Z[1+O(1/\sqrt q)]\) and \(1-w\le2\delta=O(Z)\).
 
-The four-rod control distinguishes the first and last poles. On the regular Pomeransky–Sen’kov family with the LT parameter \(t=2\), let \(v=\omega_1^2\uparrow1\). Then \(S=(1-v)/[v(2+v)],\ h=(1-v)/(2+v)\) and \(\gamma=v(1+v)/(2+v)^2\to2/9\). Its sole ordinary pole consumes both of the weights used separately in (1)–(3). [Balanced family](../scripts/ring_family.py) · [Exact identities and native controls](../scripts/ring_one_sided_collapse.py)
+The four-rod control distinguishes the first and last poles. On the regular Pomeransky–Sen’kov family with the LT parameter \(t=2\), let \(v=\omega_1^2\uparrow1\). Then \(S=(1-v)/[v(2+v)],\ h=(1-v)/(2+v)\) and \(\gamma=v(1+v)/(2+v)^2\to2/9\). Its sole ordinary pole consumes both of the weights used separately in (1)–(3). [Balanced family](../scripts/ring_family.py) · [Exact identities and native controls](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_one_sided_collapse.py)
 
 ## A shrinking first axis even when outer lengths persist
 

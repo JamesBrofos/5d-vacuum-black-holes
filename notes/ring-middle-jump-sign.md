@@ -23,7 +23,7 @@ The first gives \(e/Z>(Zq+Yr)/(1+Z+Y)\). Since \((Zq+Yr)/(q+r)>Y\), the second g
 \]
 The denominator is below four because \(Z<17/16\) and \(Y<5/16\). [Native terminal estimates](ring-terminal-time-value.md)
 
-Finally, if \(t\le0\), then \(1-m=b[1+(1-z)t]/(b+e)\le b/(b+e)<s/S\). Since \(1+t>0\), it follows that \(D>s(r-q)>\gamma/4\), contrary to the middle-frame bound. The two ordinary corners of \(D\) and the separate terminal node enter independently; the balanced singly and doubly spinning four-rod controls have no such middle rod. [Exact pressure differences](../scripts/ring_middle_jump_sign.py) · [Original-matrix controls for the two horizon squares](../scripts/ring_six_middle_kernel.py)
+Finally, if \(t\le0\), then \(1-m=b[1+(1-z)t]/(b+e)\le b/(b+e)<s/S\). Since \(1+t>0\), it follows that \(D>s(r-q)>\gamma/4\), contrary to the middle-frame bound. The two ordinary corners of \(D\) and the separate terminal node enter independently; the balanced singly and doubly spinning four-rod controls have no such middle rod. [Exact pressure differences](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_middle_jump_sign.py) · [Original-matrix controls for the two horizon squares](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_six_middle_kernel.py)
 
 ## The terminal and penultimate pressures are comparable
 

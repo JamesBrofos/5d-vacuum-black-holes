@@ -1,6 +1,6 @@
 # Joint balance at winding one with a single angular momentum
 
-**Statement for review, exact computation.** For the ordered rods \(L,H,(1,1),(0,1),R\), suppose \(j_2=0\) and \(h=\lambda_H=1-\omega_1j_1,d=\lambda_D,e=\lambda_E\) are positive. The two finite spatial gauge equations, the two skew equations through index 2 at the last pole, and the strict signs \(r_E^->0,r_R^->0\) already exclude \(B_{DE}=B_{ER}=0\). Consequently the full symmetric, endpoint-admissible slice cannot be jointly balanced. The corner conditions here are necessary for smoothness by Lucietti and Tomlinson (2020), Appendix B.1, and (2021), (31)–(37). The proof allows both signs of \(j_1\), including zero. [Boundary equations](five-rod-system.md) · [Exact polynomial checks](../scripts/five_rod_slice.py)
+**Statement for review, exact computation.** For the ordered rods \(L,H,(1,1),(0,1),R\), suppose \(j_2=0\) and \(h=\lambda_H=1-\omega_1j_1,d=\lambda_D,e=\lambda_E\) are positive. The two finite spatial gauge equations, the two skew equations through index 2 at the last pole, and the strict signs \(r_E^->0,r_R^->0\) already exclude \(B_{DE}=B_{ER}=0\). Consequently the full symmetric, endpoint-admissible slice cannot be jointly balanced. The corner conditions here are necessary for smoothness by Lucietti and Tomlinson (2020), Appendix B.1, and (2021), (31)–(37). The proof allows both signs of \(j_1\), including zero. [Boundary equations](five-rod-system.md) · [Exact polynomial checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_slice.py)
 
 ## Two products of corner residues
 
@@ -75,9 +75,9 @@ For reproducibility define \(W\) as the quotient of the computed resultant by th
 \[
  (1+m)^{10}(1+l)^{12}W\!\left(\frac{ml}{(1+m)(1+l)},\frac{l}{1+l}\right)
 \]
-are all nonnegative, with 87 nonzero coefficients between 4 and 115572. The exact check constructs this polynomial term by term. Thus \(W>0\), the resultant is nonzero, and joint balance is impossible. [Reproduction](../scripts/five_rod_slice.py)
+are all nonnegative, with 87 nonzero coefficients between 4 and 115572. The exact check constructs this polynomial term by term. Thus \(W>0\), the resultant is nonzero, and joint balance is impossible. [Reproduction](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_slice.py)
 
-**Lean, provisional: awaiting user review.** Lean sets \(a=(2r_E^-)^{-1}\), \(b=(2r_R^-)^{-1}\). The corner products on joint balance give the same length identities for \(a^2,b^2\). It keeps the equation \(a^2zM=d(e-au)\) in cleared form, which covers \(z=0\) as well. For the integer elimination Lean verifies a Bézout identity in the coefficients of \(z^0,\ldots,z^9\); the two multiplier polynomials have degrees three and five. Its right side is the displayed resultant with a common nonzero factor removed. The factor signs and the substitutions into both original spatial equations are also checked in Lean. [Scalar theorem](../lean/BlackLens/FiveRodSlice.lean) · [Polynomial certificate](../lean/BlackLens/FiveRodSliceElimination.lean) · [Signs](../lean/BlackLens/FiveRodSliceSigns.lean)
+**Lean.** Lean sets \(a=(2r_E^-)^{-1}\), \(b=(2r_R^-)^{-1}\). The corner products on joint balance give the same length identities for \(a^2,b^2\). It keeps the equation \(a^2zM=d(e-au)\) in cleared form, which covers \(z=0\) as well. For the integer elimination Lean verifies a Bézout identity in the coefficients of \(z^0,\ldots,z^9\); the two multiplier polynomials have degrees three and five. Its right side is the displayed resultant with a common nonzero factor removed. The factor signs and the substitutions into both original spatial equations are also checked in Lean. [Scalar theorem](../lean/VacuumBlackHoles/FiveRodSlice.lean) · [Polynomial certificate](../lean/VacuumBlackHoles/FiveRodSliceElimination.lean) · [Signs](../lean/VacuumBlackHoles/FiveRodSliceSigns.lean)
 
 ## Signs and controls
 
@@ -94,7 +94,7 @@ For discrete samples, normalize \(N\) by the positive sum
 \[
  2deu|X|(|r_D^+|+|r_E^-|)+2esp|X+t|(|r_E^+|+|r_R^-|).
 \]
-The sign script reports the counts of all sign triples and the minimum of this signed quantity over every accepted \(n=1,j_2=0\) row in the current data file. The two gaps can have opposite signs, as on the samples near the partially balanced ring. [Numerical data](../data/five-rod-surfaces/n+1.csv) · [Sampling conventions](five-rod-surface-map.md)
+The sign script reports the counts of all sign triples and the minimum of this signed quantity over every accepted \(n=1,j_2=0\) row in the current data file. The two gaps can have opposite signs, as on the samples near the partially balanced ring. [Numerical data](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/data/five-rod-surfaces/n+1.csv) · [Sampling conventions](five-rod-surface-map.md)
 
 ## A rotating witness over a quadratic field
 
@@ -107,7 +107,7 @@ The finite potentials are \(j_1 f_0^D=23/195,\ f_1^D=-19/120,\ j_1 f_0^E=-2/195,
 \[
  (-13/36,-117/1387,1/2,13/2,-1,73/52,-9/4,19/36).
 \]
-They give \(B_{DE}=-21/52\) and \(B_{ER}=31/18\). To check the open rods, substitute, in order, \(-y,hy/(1+y),(h+(h+d)y)/(1+y),(h+d+(h+d+e)y)/(1+y),h+d+e+y\), with \(y>0\), into the signed spectral diagonal entries. Exact simplification over \(\mathbb Q(\sqrt{36062})\) gives positive numerator and denominator polynomials on all five rods. The script checks that each nonzero coefficient has the same strict sign and that the leading denominator sign normalizes it to positive. This witness also shows that the inner gap can be negative on the exact singly spinning slice. [Exact witness checks](../scripts/five_rod_slice_witness.py)
+They give \(B_{DE}=-21/52\) and \(B_{ER}=31/18\). To check the open rods, substitute, in order, \(-y,hy/(1+y),(h+(h+d)y)/(1+y),(h+d+(h+d+e)y)/(1+y),h+d+e+y\), with \(y>0\), into the signed spectral diagonal entries. Exact simplification over \(\mathbb Q(\sqrt{36062})\) gives positive numerator and denominator polynomials on all five rods. The script checks that each nonzero coefficient has the same strict sign and that the leading denominator sign normalizes it to positive. This witness also shows that the inner gap can be negative on the exact singly spinning slice. [Exact witness checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_slice_witness.py)
 
 ## A rational rotating witness
 
@@ -125,8 +125,8 @@ Direct substitution yields \(h=3242529/5793154\), vanishing skew residues and lo
  (-1325/4312,-3242529/10067456,1/2,804399944/314525313,
  -10/9,103880/139847,-539/388,70225/181188).
 \]
-The gaps are \(463550/1258623\) and \(8801629/8787618\). The five rational chart substitutions above give signed diagonal entries positive for all \(y>0\), including both semi-infinite axes. This supplies original rotating data over \(\mathbb Q\) at positive rod lengths. [Exact witness checks](../scripts/five_rod_slice_witness.py)
+The gaps are \(463550/1258623\) and \(8801629/8787618\). The five rational chart substitutions above give signed diagonal entries positive for all \(y>0\), including both semi-infinite axes. This supplies original rotating data over \(\mathbb Q\) at positive rod lengths. [Exact witness checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_slice_witness.py)
 
-**Exact computation.** With the same fixed lengths as the rotating anchor and \(j_1=29/25,j_2=0\), a rational contraction certifies another matrix-symmetric solution. It meets every endpoint and open-rod sign and has \(-0.000307<N<-0.000305\). Thus the unconditional sign proposed for \(N\) fails even after all twelve symmetry conditions are imposed. A rational static interior witness is \(d=1,e=4/5,f_1^D=-2/3,f_1^E=1/5\) with zero spins, velocities and time jumps. Its gaps are \((1/12,25/24)\). [Exact witness calculations](../scripts/five_rod_slice_witness.py)
+**Exact computation.** With the same fixed lengths as the rotating anchor and \(j_1=29/25,j_2=0\), a rational contraction certifies another matrix-symmetric solution. It meets every endpoint and open-rod sign and has \(-0.000307<N<-0.000305\). Thus the unconditional sign proposed for \(N\) fails even after all twelve symmetry conditions are imposed. A rational static interior witness is \(d=1,e=4/5,f_1^D=-2/3,f_1^E=1/5\) with zero spins, velocities and time jumps. Its gaps are \((1/12,25/24)\). [Exact witness calculations](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_slice_witness.py)
 
 The fresh review reproduced the cleared transfers independently and verified the argument through the Sylvester determinant, including degree drops. The sign-only example violates both spatial gauges (\(22/9,-157/112\)) and both retained skew entries (\(421/132,247/264\)). An interior zero-winding control has \(d=1/6,e=1/2,f_1^D=-1/12,f_1^E=1/6\), with all time variables zero. Its gauge and skew entries vanish and all eight signs hold, but substituting its data into the winding-one lower-E gauge identity gives a discrepancy of \(-1/4\).

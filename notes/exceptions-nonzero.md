@@ -74,13 +74,13 @@ $$\left(\frac{1940253}{40000000},-\frac{13}{380},-\frac{646751}{40000000},
 \frac{949943}{1000000},-\frac{57}{500000},\frac{19}{20},-\frac{213}{380}\right).$$
 The exact ratio is $11693834/5839863$. All six endpoint signs hold.
 
-The [endpoint sampling check](../scripts/check_exceptions_nonzero.py) evaluates the original four moduli equations, both rod lengths, and all six residues at two smaller distances from $v=1$. It uses rational arithmetic and prints the ratio excess to 60 digits. Each sample is admissible. The entries give $C/[d(h+d)]-2$ rounded to nine significant figures.
+The [endpoint sampling check](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/check_exceptions_nonzero.py) evaluates the original four moduli equations, both rod lengths, and all six residues at two smaller distances from $v=1$. It uses rational arithmetic and prints the ratio excess to 60 digits. Each sample is admissible. The entries give $C/[d(h+d)]-2$ rounded to nine significant figures.
 
 | $n$ | $1-v=10^{-8}$ | $1-v=10^{-24}$ |
 | --- | --- | --- |
 | 3 | $2.41162435\times10^{-7}$ | $2.41162393\times10^{-23}$ |
 | 10 | $2.48739063\times10^{-6}$ | $2.48738462\times10^{-22}$ |
 
-At the balanced $n=0$ ring with $w=1/2$, $1-w(w-nf_0^D)=3/4$ and $C/[d(h+d)]=0$. The coordinates $k$ and $v$ require $n\ne0$. All identities, the two coefficient tables and the rational example are checked in [the exact calculation](../scripts/check_exceptions_nonzero.py).
+At the balanced $n=0$ ring with $w=1/2$, $1-w(w-nf_0^D)=3/4$ and $C/[d(h+d)]=0$. The coordinates $k$ and $v$ require $n\ne0$. All identities, the two coefficient tables and the rational example are checked in [the exact calculation](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/check_exceptions_nonzero.py).
 
-The conditions just tested are the approved algebraic ones. For the rational $n=3$ witness the matrices reconstructed from the common-endpoint transfers violate the symmetry (16). For $x=2k$ and $P(x)=x(x-h)(x-h-d)$, the zero-based $(0,2)$ entry of $P(x)(F_L-F_L^T)$ is the constant $-11373279997779/1520000000000000$. At the balanced $n=0$ control the same entry vanishes. The witness establishes a bound on the endpoint-admissible set. It does not establish existence of an unbalanced spacetime with that ratio. [Exact matrix calculation](../scripts/check_exception_symmetry.py)
+The conditions just tested are the approved algebraic ones. For the rational $n=3$ witness the matrices reconstructed from the common-endpoint transfers violate the symmetry (16). For $x=2k$ and $P(x)=x(x-h)(x-h-d)$, the zero-based $(0,2)$ entry of $P(x)(F_L-F_L^T)$ is the constant $-11373279997779/1520000000000000$. At the balanced $n=0$ control the same entry vanishes. The witness establishes a bound on the endpoint-admissible set. It does not establish existence of an unbalanced spacetime with that ratio. [Exact matrix calculation](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/check_exception_symmetry.py)

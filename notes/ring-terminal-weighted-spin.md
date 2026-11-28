@@ -60,7 +60,7 @@ Now \(\lvert\omega_1\rvert\sqrt{1-y^2}\ge |\omega_1\alpha|\ge1-\sqrt y\), provin
 
 Suppose \(\gamma\le h^2/1024\). Since \(0<h<1\), the horizon skew gives \(|j_2|\le\sqrt{\gamma(h+\gamma)}\le\sqrt{2}\,h^{3/2}/32\). The terminal time-value proof gives \(y(1-y)>\sqrt h\). If \(y\le1/2\), the left side of (1) is at least \((\sqrt2-1)(1-1/\sqrt2)h\); its right side is at most \((2\sqrt2/32+1/1024)h\), since \(y>\sqrt h\) and \(Z>h\). These constants are strictly ordered in the opposite direction. If \(y\ge1/2\), then \(1-\sqrt y>\sqrt h/2\) and \(Z>S_*\ge1/3\). The corresponding lower and upper bounds are \((\sqrt2-1)h^{3/2}/2\) and \([(1+\sqrt2)\sqrt2/32+3/1024]h^{3/2}\), again incompatible. This proves the stated strict bound.
 
-The inequalities leave a two-spin range. In particular a large exterior angular-potential difference cannot be discarded solely by setting \(j_2\) small. The last inequality in (1) tracks the part of that difference controlled by the signed horizon and right-exterior norms. [Native recurrence and algebra controls](../scripts/ring_terminal_weighted_spin.py)
+The inequalities leave a two-spin range. In particular a large exterior angular-potential difference cannot be discarded solely by setting \(j_2\) small. The last inequality in (1) tracks the part of that difference controlled by the signed horizon and right-exterior norms. [Native recurrence and algebra controls](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_terminal_weighted_spin.py)
 
 ## Coupling the two terminal horizon readings
 

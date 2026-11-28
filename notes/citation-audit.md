@@ -19,7 +19,7 @@ At \(t=c+1/c\) the second spin vanishes, \(x=1\) and \(\nu=0\). The separate equ
 
 ## Earlier horizon-index manuscript
 
-The locators below refer to the earlier horizon-index manuscript (available with `git show 5743ee9:black-lens-summary.tex`) and the declaration comments in [PublishedGeometricInputs.lean](../lean/BlackLens/PublishedGeometricInputs.lean). Page numbers count PDF pages from one, including any cover and contents, except for the 1986 journal article, where 304 is the printed journal page. Each source heading pins a version. Quotation marks delimit short source phrases. Mathematical excerpts transcribe the displayed formulas, with indices and spacing typeset for readability. Repeated uses of the same result are grouped by the claim they support.
+The locators below refer to the earlier horizon-index manuscript (available with `git show 5743ee9:black-lens-summary.tex`) and the declaration comments in [PublishedGeometricInputs.lean](../lean/VacuumBlackHoles/PublishedGeometricInputs.lean). Page numbers count PDF pages from one, including any cover and contents, except for the 1986 journal article, where 304 is the printed journal page. Each source heading pins a version. Quotation marks delimit short source phrases. Mathematical excerpts transcribe the displayed formulas, with indices and spacing typeset for readability. Repeated uses of the same result are grouped by the claim they support.
 
 ## Hollands and Yazadjiev on the orbit space
 

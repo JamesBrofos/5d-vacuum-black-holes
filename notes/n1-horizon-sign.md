@@ -17,4 +17,4 @@ $$
 $$
 The coefficient of $r_H^+$ is strictly negative, and each term on the right is positive. This forces $r_H^+<0$, contradicting (20). Consequently the generic condition $1-\omega_1(\omega_1-f_0^D)\ne0$ holds everywhere on the admissible $n=1$ set. In particular one may clear powers of this factor by its square in a positivity certificate.
 
-At the balanced $n=0$ control, $w=a=1/2$ gives $1-wa=3/4$ and $r_H^+=1/2$. The exceptional reconstruction uses the $n=1$ equations throughout. [Exact polynomial identity](../scripts/n1_horizon_sign.py)
+At the balanced $n=0$ control, $w=a=1/2$ gives $1-wa=3/4$ and $r_H^+=1/2$. The exceptional reconstruction uses the $n=1$ equations throughout. [Exact polynomial identity](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/n1_horizon_sign.py)

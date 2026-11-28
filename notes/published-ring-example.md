@@ -101,5 +101,5 @@ The map from \(S^1\times S^2\) using the polar variable above covers
 the entire closed horizon interval.
 The full Lean instance pairs these three checked boundary fields with
 the topological exclusion of all finite cyclic lens presentations of the
-ring. [Balanced ring instance](../lean/BlackLens/PublishedExampleWitnesses.lean)
-· [Boundary fields](../lean/BlackLens/PublishedRingExample.lean)
+ring. [Balanced ring instance](../lean/VacuumBlackHoles/PublishedExampleWitnesses.lean)
+· [Boundary fields](../lean/VacuumBlackHoles/PublishedRingExample.lean)

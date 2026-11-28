@@ -80,7 +80,7 @@ Two discrete symmetries, g_1 and g_2 in section 4, map n to −n. Together they 
 | Singly spinning, j_2 = −n j_1 | Proved for n = ±1 and for n² > 1, using parametrizations by (λ_D, ω_1) and (t, λ_D) | Section 3.3 |
 | Large n | Heuristic only: assumes the parameters have expansions in 1/n | Section 3.4 |
 | Small λ_D, the Myers–Perry limit | Heuristic only: C → (1 − ω_1²)²/(1 − ω_1²ω_2²) > 0 | End of section 3.4 |
-| Doubly spinning with n = ±1 | This study proves C > λ_D(λ_H + λ_D) on the entire admissible set, with reflection preserving all six residues. | [n = 1 theorem](../lean/BlackLens/DoublySpinningOne.lean), [reflection](../lean/BlackLens/Reflection.lean) |
+| Doubly spinning with n = ±1 | This study proves C > λ_D(λ_H + λ_D) on the entire admissible set, with reflection preserving all six residues. | [n = 1 theorem](../lean/VacuumBlackHoles/DoublySpinningOne.lean), [reflection](../lean/VacuumBlackHoles/Reflection.lean) |
 | General doubly spinning case in the paper | The unbalanced samples in Figures 2–3 use spacing 0.02 and all give C > 0. A separate search imposing C = 0 for n = 1, 2, 3, 10 and 100 uses spacing 0.015 and finds a violated inequality for every sampled solution | Section 4 |
 
 This study subsequently obtained a [uniform sign certificate](all-rods.md) and [exact sharp constants](exceptions-nonzero.md) on the endpoint-admissible algebraic set.

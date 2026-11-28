@@ -1,6 +1,6 @@
 # No singly spinning joint balance at nonpositive winding
 
-**Exact computation.** In the same-side order, suppose \(j_2=0\), \(d,e,h>0\), the matrix symmetry and finite gauges hold, and \(r_E^-,r_R^->0\). For every integer \(n\le0\), the two corners cannot both balance. The negative-winding certificate in fact applies to real \(n\le-1\). At \(n=0\) the second finite axis has direction \((-1,1)\). The balanced vacuum ring obtained by deleting that rod has only one corner. [Source equations](five-rod-system.md) · [Exact elimination](../scripts/five_rod_winding_elimination.py)
+**Exact computation.** In the same-side order, suppose \(j_2=0\), \(d,e,h>0\), the matrix symmetry and finite gauges hold, and \(r_E^-,r_R^->0\). For every integer \(n\le0\), the two corners cannot both balance. The negative-winding certificate in fact applies to real \(n\le-1\). At \(n=0\) the second finite axis has direction \((-1,1)\). The balanced vacuum ring obtained by deleting that rod has only one corner. [Source equations](five-rod-system.md) · [Exact elimination](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_winding_elimination.py)
 
 Put \(s=d+e,Y=h+d,Z=Y+e,x=f_1^D,t=f_1^E,u=d+nx\), and define \(a=\sqrt{d/(1+d)},b=\sqrt{s/(1+s)},z=t/e\). Thus \(0<a<b<1\). The two product identities give \(-2r_D^+=2r_E^-=1/a\) and \(-2r_E^+=2r_R^-=1/b\) under joint balance. The lower E spatial gauge and the right residue from the spatial block then give
 \[

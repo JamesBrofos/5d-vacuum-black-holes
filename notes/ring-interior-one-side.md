@@ -37,7 +37,7 @@ For a nearly balanced sequence with \(h\to0\) and \(\delta\to0\), there is a uni
 \]
 In particular \(d=O(h^2)\), and substituting this in the first term improves the coefficient to \(\limsup d/h^2\le1\). If \(S\to S_0>0\), the same substitution gives \(\limsup\sqrt d/h\le1-\sqrt{S_0/(1+S_0)}\), with limit zero also when \(S\to\infty\). Thus every such singly spinning sequence loses its horizon-adjacent finite axis. The other finite lengths are not controlled by this estimate.
 
-For one finite axis the two endpoint masses denote the same term of the sum, and the singly spinning balance law is exactly \(h+d=\sqrt{d(d+1)}\). At the balanced four-rod ring \((h,d)=(3/7,9/7)\) the mass is one. At nonzero \(j_2\) the mixed mass \(c_i d_i\) contains \(j_2 b_i c_i/s_i\); its sign at general corners needs a further estimate. [Exact checks](../scripts/ring_interior_one_side.py)
+For one finite axis the two endpoint masses denote the same term of the sum, and the singly spinning balance law is exactly \(h+d=\sqrt{d(d+1)}\). At the balanced four-rod ring \((h,d)=(3/7,9/7)\) the mass is one. At nonzero \(j_2\) the mixed mass \(c_i d_i\) contains \(j_2 b_i c_i/s_i\); its sign at general corners needs a further estimate. [Exact checks](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_interior_one_side.py)
 
 ## What a noncollapsing first axis would require with two spins
 
@@ -133,4 +133,4 @@ Suppose \(h\to0\), the last two relative gaps tend to zero, the last finite axis
 
 ## Checks and scope
 
-The limiting, shifted-moment and penultimate-axis arguments above received independent mathematical review. The six-rod continuation worksheet remains exploratory. The primitive static example has the ordered directions (L,R,L) on the right. Lean verifies its native signs, zero index and failure of full balance. [Primitive control](../lean/BlackLens/PrimitiveRingChainWitness.lean) · [Balanced two-spin control](../lean/BlackLens/TwoSpinRingWitness.lean)
+The limiting, shifted-moment and penultimate-axis arguments above received independent mathematical review. The six-rod continuation worksheet remains exploratory. The primitive static example has the ordered directions (L,R,L) on the right. Lean verifies its native signs, zero index and failure of full balance. [Primitive control](../lean/VacuumBlackHoles/PrimitiveRingChainWitness.lean) · [Balanced two-spin control](../lean/VacuumBlackHoles/TwoSpinRingWitness.lean)

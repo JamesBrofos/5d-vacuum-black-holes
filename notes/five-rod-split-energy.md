@@ -13,7 +13,7 @@ If both corners balance with nonzero integer \(a,b\), this forces
 \[
  h+(h+d)(a^2+2|a|)+(h+e)(b^2+2|b|)\le1 . \tag{2}
 \]
-In particular \(h<[1+a^2+2|a|+b^2+2|b|]^{-1}\le1/7\) for a split lens. The bound holds for both angular momenta and every positive ratio of finite lengths. It leaves a small-horizon region open. [Single-spin moments](five-rod-split-one-spin.md) · [Original split bases](five-rod-split.md) · [Exact symbolic checker](../scripts/five_rod_split_energy.py)
+In particular \(h<[1+a^2+2|a|+b^2+2|b|]^{-1}\le1/7\) for a split lens. The bound holds for both angular momenta and every positive ratio of finite lengths. It leaves a small-horizon region open. [Single-spin moments](five-rod-split-one-spin.md) · [Original split bases](five-rod-split.md) · [Exact symbolic checker](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/five_rod_split_energy.py)
 
 ## The time column and the mass
 

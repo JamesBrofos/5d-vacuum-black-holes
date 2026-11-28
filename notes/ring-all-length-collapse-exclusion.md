@@ -25,4 +25,4 @@ Let \(U_E=j_2+z[j_1-\alpha(1+S)]\). At \(Z\) the [weighted spin recurrence](ring
 \]
 Here \(c_Z^2=y\) and \(w_Z^2\le1-\omega_1^2\), giving \(w_Z/c_Z=O(Z^{1/4})\). Thus \(U_E=O(Z)\) and \(|f|=O(e)=o(Z)\). But the same time minor gives \(f^2>Z(1-y^2)y^2\), since \(x<y\). Its right side is bounded below by a positive multiple of \(Z^2\), the required contradiction.
 
-The argument is uniform because the sums use only the two distinct terminal nodes and the first ordinary node where it enters the exterior estimates; no constant depends on how many additional summands the sums contain. [Checks of both last summands in the original matrices](../scripts/ring_one_sided_collapse.py)
+The argument is uniform because the sums use only the two distinct terminal nodes and the first ordinary node where it enters the exterior estimates; no constant depends on how many additional summands the sums contain. [Checks of both last summands in the original matrices](https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/research-record/scripts/ring_one_sided_collapse.py)
