@@ -1,17 +1,15 @@
 # Five-rod two-spin study · 28 November 2026
 
-**Run in progress.** The run started at 12:05:01 UTC and is scheduled to end at 22:05:01 UTC. Branch `two-spin-2026-11-28` starts at `b373bc4`. The launch commit `bcb9e0d` adds the brief and independent matrix checker.
+**Exact result, independently reviewed.** In the order \(L,H,(n,1),(n-1,1),R\), the outer corner cannot balance at **any integer winding \(n\ne1\)**, with both angular momenta unrestricted. This excludes a regular vacuum black lens with this rod order under the nondegenerate rod framework of the 2020 paper. The proof applies spectral symmetry and endpoint signs to three rows of the original right-axis matrix. [Outer-corner proof](notes/five-rod-outer-gram.md)
 
-**Starting point.** Joint balance with two unrestricted spins is open at every winding. At winding one the complementary relative gap has infimum zero on either balance surface. At winding zero the same is known on the inner surface. Both statements allow two nonzero spins. They concern limiting cone-angle matching at extremality. The complementary raw gap stays strictly positive on the certified approaches. [Previous report](REPORT-2026-11-28.md)
+| Winding | Two-spin status |
+|---|---|
+| \(n\le-1\) or \(n\ge2\) | Outer relative gap strictly positive. Covers every lens winding in this family. |
+| \(n=0\) | Outer balance excluded at positive lengths. The relative gap can approach zero at extremality. |
+| \(n=1\) | Joint balance open. Either corner separately balances with both spins nonzero. The complementary relative infimum is zero on each surface. |
 
-| Winding | −3 | −2 | −1 | 0 | 1 | 2 | 3 | 4 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Previous numerical minimum of `abs(b_ER)` on inner balance | .896271 | .824681 | .648456 | .040558 | .023740 | .671629 | .826424 | .900069 |
+**Singly spinning Lean port.** The literal all-integer extension of the winding-one theorem is false. An exact winding-two point in ℚ(√55) balances both corners under the two-sign, four-matrix-entry hypotheses. Its lower D residue is negative, its left axis sign fails and the spectral matrix lacks full symmetry. The corrected port retains the lower D sign at positive lens windings. [Counterexample and matrix bridge](notes/five-rod-all-winding-matrices.md)
 
-The previous survey reached outer balance only at winding one, with smallest sampled `abs(b_DE)` of .020745. Other windings have no sample in this table. [Surface data and coverage](notes/five-rod-surface-map.md)
+**Other exact results.** The first time skew signs both corner-pressure corrections. The lower D gauge and compactness of the spatial variables exclude small-second-spin joint limits uniformly on compact sets of positive lengths. [Time skew](notes/five-rod-time-pressure.md) · [Compactness theorem](notes/five-rod-small-second-spin.md)
 
-**Current work.** A tests the joint discriminant and lower gauge on lens data starting at winding two. B studies the extremal neighborhood and the winding-zero and winding-one interiors. C ports the all-winding singly spinning obstruction to Lean. [Run brief](briefs/2026-11-28-two-spin.md)
-
-**C · Exact computation, independently reviewed.** An explicit winding-two point in ℚ(√55) satisfies both corner balances and every matrix hypothesis of the winding-one theorem with winding replaced by two. It violates the lower D and left axis signs and full spectral symmetry. The requested all-integer implication with those exact hypotheses is false. The matrix bridge for a corrected theorem retains the lower D sign at winding two and above. [Counterexample and bridge](notes/five-rod-all-winding-matrices.md)
-
-**A · Exact computation and limiting argument, independently reviewed.** On compact positive length triples at any lens winding, the larger relative gap stays bounded away from zero when j₂ω₁, j₂ω₂ and j₂f₀ᴸ are sufficiently small. The first time skew signs both pressure corrections, and the lower D gauge controls the sign of the spatial jump combination. [Small-spin theorem](notes/five-rod-small-second-spin.md) · [Time skew](notes/five-rod-time-pressure.md)
+**Run active.** The run started at 12:05:01 UTC and is scheduled through 22:05:01 UTC on `two-spin-2026-11-28`, based on `b373bc4`. The independent checker and 3,206-job Lean build passed at launch. A is formalizing the lens theorem. B is studying the remaining winding-one question. C is porting the corrected singly spinning result. [Run brief](briefs/2026-11-28-two-spin.md) · [Research log](log/2026-11-28.md#two-spin-run)
