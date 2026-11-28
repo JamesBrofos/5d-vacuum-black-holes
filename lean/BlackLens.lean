@@ -388,6 +388,7 @@ import BlackLens.RingSmallerExteriorOrdering
 import BlackLens.RingExteriorSpinEstimates
 import BlackLens.RingNativeLargeTime
 import BlackLens.RingFirstTimeMeasuredReduction
+import BlackLens.RingUniversalFirstTime
 import BlackLens.RingSmallerSideReflection
 import BlackLens.RingFirstPressureScaleOrder
 import BlackLens.RingFiveRodClassification
@@ -409,6 +410,7 @@ import BlackLens.RingSplitPressureLeftSpin
 import BlackLens.RingSplitLeftMeasuredNorm
 import BlackLens.RingSplitSharpReturn
 import BlackLens.RingSplitSmallTimeExclusion
+
 /-!
 # Black lens study
 
