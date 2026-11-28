@@ -20,5 +20,5 @@ The general matrix reduction covers all eight residues, both-end gauge limits an
 |---|---|
 | A | Completed the entire five-rod all-spin theorem and witness. Extension to a zero final slope with more rods underway. |
 | B | Winding-zero rate and exterior identification complete. Reviewed full-neighborhood √h rate at winding one, with explicit constants. Both winding interiors now have exact exclusions. |
-| C | Corrected all-integer port and independent cofactors completed. Full branch build in progress. Next formalize the signed analytic boundary families. |
+| C | Corrected all-integer port and independent cofactors completed. The 3,127-job targeted build passed. C is formalizing signed analytic boundary families. |
 | D | Active. General chain products and nonzero final slope exclusion reviewed. Opposite-side single-spin exclusion reviewed for all slopes. Six-rod n=2 and full split rotation remain under study. |

@@ -78,6 +78,9 @@ import BlackLens.SameSideMatrices
 import BlackLens.SameSideCoefficients
 import BlackLens.SameSideOuterMoment
 import BlackLens.SixRodWitness
+import BlackLens.FiveRodZeroElimination
+import BlackLens.FiveRodZeroWinding
+import BlackLens.FiveRodAllWinding
 
 /-!
 # Black lens study
