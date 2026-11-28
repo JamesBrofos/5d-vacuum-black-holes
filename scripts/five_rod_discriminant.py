@@ -1,5 +1,10 @@
 """Eliminate both spatial jumps at joint balance; check all large-rod limits."""
 
+import argparse
+import csv
+from decimal import Decimal, localcontext
+from pathlib import Path
+
 import sympy as sp
 
 from five_rod_joint_identity import SpatialCorners, pressure
@@ -47,7 +52,43 @@ def limits():
     assert val.is_negative
 
 
+def sample_test(directory):
+    """Evaluate the projected test at the published decimal surface coordinates."""
+    with localcontext() as ctx:
+        ctx.prec = 60
+        for winding in range(-3,5):
+            counts = [0,0,0]
+            total = 0
+            with (directory / f"n{winding:+d}.csv").open() as stream:
+                for point in csv.DictReader(stream):
+                    n = Decimal(winding)
+                    d,e,j,k,w,v,f,g = [Decimal(point[key]) for key in
+                                         ("d","e","j1","j2","w1","w2","f0D","f0E")]
+                    h = 1-j*w-k*v
+                    s,Y,Z = d+e,h+d,h+d+e
+                    r,u = [(1+1/i+k*(v-f-g)/(i*(h+i))).sqrt() for i in (d,s)]
+                    A,Ap = [n+w*(n*j+k)/y for y in (Y,Z)]
+                    B,Bp = [n-1+w*((n-1)*j+k)/y for y in (Y,Z)]
+                    H = e*Ap/s
+                    ell,m = (d*Y,s*Z) if winding==0 else (d*Ap,s*A)
+                    offset = ell*B-m*Bp
+                    terms = ((ell*r+offset)**2,4*ell*m*r*(u-H))
+                    value = terms[0]-terms[1]
+                    norm = sum(abs(x) for x in terms)
+                    if norm and value < -Decimal("1e-12")*norm:
+                        counts[0] += 1
+                        counts[1] += point["kind"] == "DE"
+                        counts[2] += point["kind"] == "ER"
+                    total += 1
+            print(winding,total,*counts)
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--samples",type=Path)
+    args = parser.parse_args()
     square()
     limits()
     print("Both sign-free polynomial squares and both winding limits passed.")
+    if args.samples:
+        sample_test(args.samples)
