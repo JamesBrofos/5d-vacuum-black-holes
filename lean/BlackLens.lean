@@ -223,6 +223,14 @@ import BlackLens.SpacetimeMinkowskiEnd
 import BlackLens.HorizonLensQuotient
 import BlackLens.HorizonSectionTopology
 import BlackLens.SpacetimeHorizonSection
+import BlackLens.GeneralExteriorEquality
+import BlackLens.PublishedExampleSections
+import BlackLens.PublishedSphereLift
+import BlackLens.PublishedExampleTopology
+import BlackLens.PublishedSphereExample
+import BlackLens.PublishedRingExample
+import BlackLens.PublishedExampleWitnesses
+import BlackLens.PublishedGeometricInputs
 
 /-!
 # Black lens study
