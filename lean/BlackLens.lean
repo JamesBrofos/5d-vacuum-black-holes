@@ -294,6 +294,8 @@ import BlackLens.RingReversalLayout
 import BlackLens.RingReversalGram
 import BlackLens.RingReversalSigned
 import BlackLens.RingEitherMomentumClassification
+import BlackLens.RingOneSpinFamily
+import BlackLens.RingOneSpinExteriorClassification
 
 /-!
 # Black lens study
