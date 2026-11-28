@@ -19,8 +19,15 @@ def certify(d):
     row=d['best']['closest']
     target=d['target_kind']
     mixed=isinstance(target,str) and target.startswith('corner and product ')
-    dual=target=='two projected exterior masses'
-    count=1 if target=='residue product' else 2 if mixed or dual else len(target)
+    dual=target in ('two projected exterior masses','two projected exterior masses and unit product')
+    if dual:
+        from ring_dual_spin_search import dual_values
+        from ring_dual_product import TARGET, values as dual_product
+        def projected(k,data):
+            return dual_product(k,data) if target==TARGET else dual_values(k,data)[:2]
+        count=3 if target==TARGET else 2
+    else:
+        count=1 if target=='residue product' else 2 if mixed else len(target)
     model=Diagram('one-sided exact partial balance',tuple(map(tuple,d['left'])),tuple(map(tuple,d['right'])))
     job=GaugeContinuation(model)
     k=job.kernel
@@ -33,8 +40,7 @@ def certify(d):
     params=(geom[:m],h,geom[-1])
     # Choose independent geometry coordinates using a conditioned midpoint minor.
     if dual:
-        from ring_dual_spin_search import dual_values
-        _,J=derivatives(job,y,params,lambda model,data:dual_values(model,data)[:2])
+        _,J=derivatives(job,y,params,projected)
         J=J[:,[*range(m),m+1]]
     else:
         _,J=derivatives(job,y,params)
@@ -57,7 +63,7 @@ def certify(d):
             data=job.evaluate(z[:n],p)[0]
         r=data['residues'][0]
         if dual:
-            extra=dual_values(k,data)[:2]
+            extra=projected(k,data)
         elif mixed:
             i=k.corners[int(target.rsplit(' ',1)[1])]
             others=[j for j in k.corners if j!=i]
