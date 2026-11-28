@@ -23,6 +23,6 @@ The 61,922-evaluation near-extremal survey produced no discovery. Of 1,248 conti
 
 Three or more finite axes at small positive \(h\). For the surviving split ordering the outer scalar constraints admit a rational point. The interior corners and transported residues must still be imposed. One-sided chains returning to the opposite exterior generator also remain open. The exactly extremal horizon lies outside the positive-length system.
 
-The new primitive search has 174 eligible final fits among 528 on eight layouts. No candidate met the discovery rule. [Coverage](notes/ring-survivor-search.md)
+The primitive search has 174 eligible final fits among 528 on eight layouts; another 76,084 native evaluations gave four interval-certified signed roots. No discovery trigger. On the six-rod survivor either of two corner pairs can balance exactly, and the product of all three ratios can be one with all gaps nonzero. [Coverage](notes/ring-survivor-search.md) · [Contraction on partial-balance surfaces](notes/ring-partial-balances.md)
 
 The one-sided six-rod case reduces to a single pattern, \(L,H,L,(1,1),L,R\), up to reflections. See [penultimate lattice proof and collapse estimates](notes/ring-interior-one-side.md).
