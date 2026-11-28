@@ -96,6 +96,7 @@ import BlackLens.SplitEnergyColumns
 import BlackLens.SplitSpatialMoments
 import BlackLens.SplitTimeAtCorner
 import BlackLens.SplitLatticeMatrices
+import BlackLens.SplitCornerProducts
 
 /-!
 # Black lens study
