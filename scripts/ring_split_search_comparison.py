@@ -17,7 +17,7 @@ from ring_three_corner_enclosure_review import check_open_rods
 def saved():
     groups = defaultdict(list)
     totals = defaultdict(int)
-    for family in ('count', 'three-pressure', 'minimax', 'leave-one', 'edge'):
+    for family in ('count', 'three-pressure', 'minimax', 'leave-one', 'edge', 'lp'):
         for path in sorted((ROOT/'data').glob(f'ring-split-{family}-*.json')):
             data = json.loads(path.read_text())
             stages = data.get('runs', data.get('models', {}))
