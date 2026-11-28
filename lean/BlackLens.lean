@@ -68,6 +68,12 @@ import BlackLens.FiveRodNegativeEquations
 import BlackLens.FiveRodNegativePolynomials
 import BlackLens.FiveRodNegativeSigns
 import BlackLens.FiveRodPolynomialDigits
+import BlackLens.FiveRodIntegerCircuit
+import BlackLens.FiveRodCircuitOperations
+import BlackLens.FiveRodNegativeClearing
+import BlackLens.FiveRodNegativeElimination
+import BlackLens.FiveRodNegativeWinding
+import BlackLens.FiveRodWindingExamples
 
 /-!
 # Black lens study
