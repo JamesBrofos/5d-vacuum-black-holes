@@ -1,6 +1,6 @@
 # Study state
 
-**Updated 13:17 UTC on 28 November 2026.** The two-spin run began at 12:05:01 UTC and runs until 22:05:01 UTC. Branch `two-spin-2026-11-28` starts at `b373bc4`. The starting Lean build passed 3,206 jobs and the independent matrix checker passed. [Current report](REPORT-2026-11-28-two-spin.md) · [Two-spin brief](briefs/2026-11-28-two-spin.md) · [Joint-balance report](REPORT-2026-11-28.md) · [Result register](RESULTS.md)
+**Updated 13:28 UTC on 28 November 2026.** The two-spin run began at 12:05:01 UTC and runs until 22:05:01 UTC. Branch `two-spin-2026-11-28` starts at `b373bc4`. The starting Lean build passed 3,206 jobs and the independent matrix checker passed. [Current report](REPORT-2026-11-28-two-spin.md) · [Two-spin brief](briefs/2026-11-28-two-spin.md) · [Joint-balance report](REPORT-2026-11-28.md) · [Result register](RESULTS.md)
 
 ## Four rods
 
@@ -21,4 +21,4 @@ Across every order with two finite axis rods, exact independently reviewed argum
 | A | Completed the entire five-rod all-spin theorem and witness. Extension to a zero final slope with more rods underway. |
 | B | The optimized winding-zero relative rate is √3 with unrestricted second velocity, attained on h/e=3. Exterior identification complete. Reviewed full-neighborhood √h rate at winding one, with explicit constants. Both winding interiors now have exact exclusions. |
 | C | Corrected all-integer port and independent cofactors completed. The 3,127-job targeted build passed. C is formalizing signed analytic boundary families. |
-| D | Active. General chain products and nonzero final slope exclusion reviewed. Opposite-side single-spin exclusion reviewed for all slopes. Full split rotation now excluded for every lens index. The split bridge passed Lean. The general primitive-pair bridge and six-rod n=2 remain under study. |
+| D | Active. General chain products and nonzero final slope exclusion reviewed. Opposite-side single-spin exclusion reviewed for all slopes. Full split rotation now excluded for every lens index. The split bridge passed Lean. The same-side primitive-pair bridge also passed Lean, completing all five-rod lens orders. Six-rod n=2 remains under study. |
