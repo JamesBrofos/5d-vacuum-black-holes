@@ -236,6 +236,7 @@ import BlackLens.RingRealFrameWitness
 import BlackLens.OneAxisRing
 import BlackLens.RingAdmissibleData
 import BlackLens.RingOneSidedBridge
+import BlackLens.PrimitiveRingChainWitness
 import BlackLens.TwoSpinRingWitness
 import BlackLens.PublishedExampleWitnesses
 import BlackLens.PublishedGeometricInputs
