@@ -158,6 +158,10 @@ import BlackLens.GeneralGramPrincipal
 import BlackLens.GeneralTransferNative
 import BlackLens.GeneralTransferData
 import BlackLens.GeneralTransferMixed
+import BlackLens.GeneralHorizonForm
+import BlackLens.GeneralIndex
+import BlackLens.GeneralIndexFromPoles
+import BlackLens.GeneralIndexWitness
 
 /-!
 # Black lens study
