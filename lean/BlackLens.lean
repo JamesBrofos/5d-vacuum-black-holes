@@ -129,6 +129,11 @@ import BlackLens.SameSidePairPoles
 import BlackLens.SameSidePairTerminalTime
 import BlackLens.SameSideTimeSign
 import BlackLens.SameSidePrimitiveWitness
+import BlackLens.FiveRodExtremalRegular
+import BlackLens.FiveRodExtremalSmooth
+import BlackLens.FiveRodExtremalSecondSpin
+import BlackLens.FiveRodExtremalNearby
+import BlackLens.FiveRodExtremalTwoSpinSequences
 
 /-!
 # Black lens study
