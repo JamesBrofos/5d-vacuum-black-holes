@@ -25,4 +25,6 @@ Two nonzero asymptotic angular momenta and three or more finite axes at small po
 
 The primitive search has 174 eligible final fits among 528 on eight layouts; another 76,084 native evaluations gave four interval-certified signed roots. No discovery trigger. On the six-rod survivor either of two corner pairs can balance exactly, and the product of all three ratios can be one with all gaps nonzero. [Coverage](notes/ring-survivor-search.md) · [Contraction on partial-balance surfaces](notes/ring-partial-balances.md)
 
-A vanishing asymptotic angular momentum excludes extra ring axes at any count, in any placement, by the independently reviewed [native time-jump induction](notes/ring-one-spin-terminal-jump.md). The remaining one-sided two-spin case reduces to a single pattern, \(L,H,L,(1,1),L,R\), up to reflections. See [penultimate lattice proof and collapse estimates](notes/ring-interior-one-side.md).
+A vanishing asymptotic angular momentum excludes extra ring axes at any count, in any placement, by the independently reviewed [native time-jump induction](notes/ring-one-spin-terminal-jump.md). The remaining six-rod one-sided two-spin case reduces to a single pattern, \(L,H,L,(1,1),L,R\), up to reflections. See [penultimate lattice proof and collapse estimates](notes/ring-interior-one-side.md).
+
+Split rings with a solitary axis parallel to the opposite exterior generator are excluded at any spin and any positive length. Their simultaneous all-length relatively balanced collapse is excluded as well. [Reviewed proof](notes/ring-split-solitary-parallel.md)
