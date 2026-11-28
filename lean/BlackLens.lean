@@ -107,6 +107,16 @@ import BlackLens.FiveRodExtremalPoles
 import BlackLens.FiveRodExtremalForward
 import BlackLens.FiveRodExtremalSymmetry
 import BlackLens.FiveRodZeroSignedWitness
+import BlackLens.FiveRodExtremalCalculus
+import BlackLens.FiveRodExtremalTaylor
+import BlackLens.FiveRodExtremalReadings
+import BlackLens.FiveRodExtremalEquations
+import BlackLens.FiveRodExtremalFractions
+import BlackLens.FiveRodExtremalBranches
+import BlackLens.FiveRodExtremalLeading
+import BlackLens.FiveRodExtremalSigned
+import BlackLens.FiveRodExtremalSequences
+import BlackLens.FiveRodExtremalRates
 
 /-!
 # Black lens study
