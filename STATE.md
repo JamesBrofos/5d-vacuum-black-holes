@@ -1,18 +1,14 @@
-# Active split-ring study · 2026-11-28 22:13 UTC
+# Split-ring study complete · 2026-11-28 22:16 UTC
 
-Started at 20:36:16 UTC, deadline 2026-11-29 04:36:16 UTC. Local branch `split-rings-2026-11-28` from `b7010bc`. [Active brief](briefs/2026-11-28-split-rings.md) · [Live report](REPORT-2026-11-28-split.md) · [Earlier report](REPORT-2026-11-28-rings.md) · [Result ledger](RESULTS.md)
+Local branch `split-rings-2026-11-28` started at `b7010bc` at 20:36:16 UTC. The brief's completion condition was satisfied after D. [Brief](briefs/2026-11-28-split-rings.md) · [Report](REPORT-2026-11-28-split.md) · [Ledger](RESULTS.md)
 
-## Current theorem
+## Results
 
-Theorem S passed Lean in stronger form, with two or more smaller-side axes and any nonempty opposite list. Both spins and every positive horizon length are included. The native index-zero reflection theorem excludes all split rings. All three declarations have only the standard axioms. [Native theorem](lean/BlackLens/RingTheoremS.lean) · [Independently reviewed hand proof](notes/ring-split-all-pressure.md)
+- **A · Theorem S.** The native signed system with an admissible lattice cannot balance at any smaller-side count of at least two against any opposite count of at least one. Reflection and the projected-spin bound exclude the possible singleton smaller side of an index-zero split. Both spins can be arbitrary. [Lean theorem](lean/BlackLens/RingTheoremS.lean) · [Reviewed proof](notes/ring-split-all-pressure.md)
+- **B · Lean.** Both native pressure ranges, the universal interior time bound, all five- and six-rod cases, the seven-rod zero-projection case, the arbitrary-opposite doubleton and the three inherited drafts are verified. [First interior time](lean/BlackLens/RingUniversalFirstTime.lean) · [Short-time contradiction](lean/BlackLens/RingSplitSmallTimeExclusion.lean) · [Six-rod exact control](lean/BlackLens/RingSixRodSplitWitness.lean)
+- **C · Reviews and search.** Independent review validated the seven-rod projected-spin gap and both inherited three-corner enclosures. Both enclosures balance on the larger-pivot side. The unrestricted sampled minimax gap fell from 0.324961 to 0.259990 at seven and eight rods; the first-jump-restricted samples rose from 0.328842 to 0.347012. No candidate appeared. [Numerics](notes/ring-split-count-comparison.md)
+- **D · Classification.** The two native shapes are the three-rod spherical diagram and the four-rod ring in either Weyl order. Under the published geometric, realization and uniqueness assumptions the exteriors are Myers–Perry and Pomeransky–Sen'kov, including the singly spinning ring. [Diagram classification](lean/BlackLens/RingFullClassification.lean) · [Physical isometry](lean/BlackLens/RingFullExteriorClassification.lean) · [Independent review of the bridge](notes/ring-full-classification-review.md)
 
-## Established inputs
+## Handoff
 
-The native Lean results exclude lenses, spheres with extra axes, all one-sided index-zero diagrams with extra axes, and every extra-axis diagram with either spin zero. All five-rod ring placements now have one native theorem with controls. The projected spin magnitude on a balanced primitive split ring lies below both exterior spin magnitudes. The six-rod split, arbitrary-opposite smaller-pivot doubleton and seven-rod zero-projection exclusions have independently reviewed hand proofs. The nonprimitive 22/91 control shows why the lattice hypothesis matters. [Prior handoff](REPORT-2026-11-28-rings.md) · [Five-rod theorem](lean/BlackLens/RingFiveRodClassification.lean) · [Doubleton](notes/ring-smaller-doubleton-classification.md)
-
-## Assignments and handoff
-
-- **A · Theorem S.** The independently reviewed proof is complete, including the arbitrary-opposite doubleton. Both pressure ranges, the alternate left-spin contradiction and the sharp native repeated-generator cost pass Lean. [All-count proof](notes/ring-split-all-pressure.md)
-- **B · Lean.** Complete. The universal interior time is strictly short, and the native two-range contradiction eliminates every smaller-side doubleton or longer list. All three inherited drafts build. [First interior time](lean/BlackLens/RingUniversalFirstTime.lean)
-- **C · Reviews and search, complete.** Independent checks passed for the seven-rod projected-spin gap and both three-corner enclosures. In 24 direct minimax paths, the smallest certified worst-corner gap fell from 0.324961 at seven rods to 0.259990 at eight. Inside the necessary first-jump window it rose from 0.328842 to 0.347012. No candidate appeared. [Search and certificates](notes/ring-split-count-comparison.md)
-- **Director and D.** Assemble the complete native classification and physical comparison corollary against the unconditional split theorem. Both dry runs passed independently, and the full library passed before integration. [Classification review](notes/ring-full-classification-review.md)
+All new Lean results are provisional, awaiting user review. Start with the native all-count exclusion and the physical comparison hypotheses, including common marking, physical mass normalization and membership in the uniqueness class. The complete library and both independent reduction scripts pass. The one-sided, singly spinning and real-frame controls remain available in the ledger. The seven-rod zero-projection exclusion is formal. Its separate degree-six algebraic control has an existing exact checker; the optional new Lean version of that individual witness was left outside the library. [Exact seven-rod control](notes/ring-interior-split.md)
