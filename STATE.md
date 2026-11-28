@@ -26,10 +26,10 @@ The complete build passed. New main statements use only `propext`, `Classical.ch
 
 | Task | Assignment |
 | --- | --- |
-| A | Slice specialist, joint balance at n = 1 and j₂ = 0 using matrix symmetry |
-| B | Surface specialist, both corner equations at n = −3 through 4 |
+| A | Exact eliminant and negative-N example complete; fresh review before Lean |
+| B | Both surfaces at n = −3 through 4; following n=1 near-candidates toward an extremal collapse |
 | D | Completed, primary rod comparisons in [literature note](notes/five-rod-literature.md) |
-| C | Identity specialist, eliminate the time potentials at general winding |
-| E | Five-rod reduction in Lean, split rod order, and the best remaining lead |
+| C | Exact general corner products, finite E-collapse separation; fresh review |
+| E | E1 reduction awaiting review; E2 split system and cubic-field examples complete; E3 other single-spin windings |
 
 [Active brief](briefs/2026-11-28-joint-balance.md) · [Current report](REPORT-2026-11-28.md)
