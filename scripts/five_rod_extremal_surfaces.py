@@ -21,12 +21,12 @@ changes = {h:s**2,d:s**2,e:b*s**3,j:1-c*s**2,w:v*s**2,
            x:-s**2+F*s**3,f:s**2-F*s**3+U*s**4,t:G*s**3,g:-G*s**3+V*s**4}
 
 
-def normalized(expr):
+def normalized(expr,substitution=changes):
     """Return two polynomials with a separately tracked power of s."""
     out = []
     order = []
     for part in sp.fraction(sp.cancel(expr)):
-        poly = sp.Poly(part.subs(changes).expand(),s)
+        poly = sp.Poly(part.subs(substitution).expand(),s)
         low = poly.terms()[-1][0][0]
         clean = sum(value*s**(degree[0]-low) for degree,value in poly.terms())
         out.append(clean)
@@ -133,10 +133,10 @@ def branch_polynomials(fractions,k):
     return nums,jac
 
 
-def implicit_jets(polynomials,jac,degree):
+def implicit_jets(polynomials,jac,degree,initial=centre):
     ev = sp.lambdify((s,*unknown),polynomials,cse=True,modules="math")
     z = fmpq_series([0,1])
-    coeff = [[as_flint(q)] for q in centre]
+    coeff = [[as_flint(q)] for q in initial]
     inverse = jac.inv()
     for k in range(1,degree+1):
         values = ev(z,*[fmpq_series(q) for q in coeff])
@@ -159,6 +159,8 @@ def check():
     residues=[make_fraction(q) for q in sys.endpoint_residues()]
     gaps=[make_fraction(q) for q in sys.balance()]
     spectral=[[make_fraction(q) for q in row] for row in sys.diagonal_spectral_residues()]
+    zero_control=five(0,d,e,j,sp.S.Zero,(1-h)/j,w,f,x,g,t)
+    zero_skew=make_fraction(zero_control.symmetry()[3])
     for k,surface in enumerate(("DE","ER")):
         pp,J=branch_polynomials(eq,k)
         jets=implicit_jets(pp,J,24)
@@ -167,6 +169,8 @@ def check():
         rr=[leading(p(phys)) for p in residues]
         bern=determinant_bernstein(spectral,phys)
         other=leading(gaps[1-k](phys))
+        mismatch=leading(zero_skew(phys))
+        assert mismatch==(2,-1)
         assert J.det() == (-864,864)[k]
         assert piv == [(0,1),(0,-1),(1,R(1,4)),(1,1)]
         assert rr == [(0,-R(1,2)),(2,-R(1,2)),(0,R(1,2)),(-2,R(1,2)),
@@ -176,7 +180,7 @@ def check():
         assert all(c>0 for _,c in bern)
         print(surface,"cleared Jacobian",J.det(),"pivots",piv,"residues",rr,flush=True)
         print(surface,"surviving gap",other,"Bernstein",bern,flush=True)
-        print(surface,"first derivatives",[as_sympy(q[1]) for q in jets],flush=True)
+        print(surface,"winding-zero skew control",mismatch,"first derivatives",[as_sympy(q[1]) for q in jets],flush=True)
 
 
 if __name__ == "__main__":

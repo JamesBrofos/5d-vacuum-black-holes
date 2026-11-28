@@ -17,7 +17,7 @@ The minimum on all singly spinning rows is \(-0.399227\). The minimum on the 388
 
 ## Per-winding results
 
-The counts refer to the eight main CSV files. For a missing \(ER\) surface, the last column gives the smallest \(|b_{ER}|\) anywhere in the accepted file. This measures how closely the search approached that surface. A dash indicates that no endpoint- and signature-admissible point passed the outer-balance tolerance. All rows in the last column for \(n\ne1\) had \(b_{ER}>0\). The location tuple is \((h,d/h,e/h)\) for the displayed inner-surface sample, rounded for readability. Minima below refer to the finite sampled set. The two additional infima proved at winding one cover all positive length ratios. [Data and decimal coordinates](../data/five-rod-surfaces) · [Extremal branches](five-rod-extremal-surfaces.md)
+The counts refer to the eight main CSV files. For a missing \(ER\) surface, the last column gives the smallest \(|b_{ER}|\) anywhere in the accepted file. This measures how closely the search approached that surface. A dash indicates that no endpoint- and signature-admissible point passed the outer-balance tolerance. All rows in the last column for \(n\ne1\) had \(b_{ER}>0\). The location tuple is \((h,d/h,e/h)\) for the displayed inner-surface sample, rounded for readability. Minima below refer to the finite sampled set. The additional infima proved at windings zero and one cover all positive length ratios. [Data and decimal coordinates](../data/five-rod-surfaces) · [Extremal branches](five-rod-extremal-surfaces.md)
 
 | \(n\) | All accepted | \(DE\) / \(ER\) samples | Smallest \(\lvert b_{ER}\rvert\) on \(DE\) | Location | Smallest \(\lvert b_{DE}\rvert\) on \(ER\) | Closest to missing \(ER\) |
 |---:|---:|---:|---:|---|---:|---:|
@@ -29,6 +29,8 @@ The counts refer to the eight main CSV files. For a missing \(ER\) surface, the 
 | 2 | 2,413 | 926 / 0 | 0.671629 | (0.001537, 1.354, 0.08518) | — | 0.0820512 |
 | 3 | 2,178 | 712 / 0 | 0.826424 | (0.008595, 0.5470, 0.02407) | — | 0.605914 |
 | 4 | 2,190 | 776 / 0 | 0.900069 | (0.001184, 3.425, 0.2790) | — | 0.802117 |
+
+At \(n=0\) a separate exact inner-balanced branch gives \(\inf |b_{ER}|=0\), with \(e=h=s^2\), \(d\sim s^4\) and \(B_{ER}\to2\). [Winding-zero branch](five-rod-zero-extremal.md)
 
 On the \(n=1\) outer-balanced file, the smallest sampled inner relative gap occurs at \((h,d/h,e/h)=(5.4981\times10^{-5},1.4874,0.017274)\). On the two analytically continued \(n=1\) branches the infimum on each surface is **zero**, while the other raw gap tends to \(5/2\). Already at \(s=10^{-9}\) a rational box on each branch certifies a remaining relative gap between \(2.49\times10^{-9}\) and \(2.51\times10^{-9}\), an exact balanced corner, and a strictly nonzero remaining raw gap. The separate `extremal.csv` preserves the 100-digit continuation (82 significant digits per saved scalar), its floating signature-margin flag, and the signs of all 20 Bernstein coefficients before applying the margin. The rational enclosures prove the whole-rod signs at the threshold points. [Extremal data](../data/five-rod-surfaces/extremal.csv) · [Original threshold snapshot](../data/five-rod-surfaces/relative-threshold-n1.json)
 

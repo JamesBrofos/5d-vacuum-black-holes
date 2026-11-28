@@ -43,7 +43,7 @@ The signed determinant numerators from (17)–(18) are cubics in the same affine
 | \(E\) | \(3s^6,\ 3s^6,\ 3s^6,\ 3s^6\) |
 | \(R\) | \(3s^6,\ (4/3)s^3,\ 1/3,\ 1\) |
 
-The formal chart has fixed winding one and collapses \(D,E,H\) at the same endpoint. The single-collapse control at \(n=0\) is the nondegenerate four-rod balanced ring obtained by deleting \(E\), with \(h=3/7,d=9/7,j_1=8/7,\omega_1=1/2\). Its poles and length scales differ from this triple merger. The angular data at the present boundary, \(j_1=\omega_1=1,j_2=\omega_2=0\), are the extremal singly spinning Myers–Perry limiting data in the common normalization. Exact double-deletion identities for noncoincident spectral parameters identify the surviving rod products when the finite jumps vanish. No regular nondegenerate horizon occurs at \(s=0\). [Collapse controls](five-rod-system.md)
+Substituting the same two analytic jets into the winding-zero matrices gives \(S_{2,01}=-s^2+O(s^3)\) on both, so their full symmetry is specific to winding one. The formal chart collapses \(D,E,H\) at the same endpoint. The single-collapse control at \(n=0\) is the nondegenerate four-rod balanced ring obtained by deleting \(E\), with \(h=3/7,d=9/7,j_1=8/7,\omega_1=1/2\). Its poles and length scales differ from this triple merger. The angular data at the present boundary, \(j_1=\omega_1=1,j_2=\omega_2=0\), are the extremal singly spinning Myers–Perry limiting data in the common normalization. Exact double-deletion identities for noncoincident spectral parameters identify the surviving rod products when the finite jumps vanish. No regular nondegenerate horizon occurs at \(s=0\). [Collapse controls](five-rod-system.md)
 
 ## A finite point below the discovery threshold
 

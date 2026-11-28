@@ -67,25 +67,40 @@ def root_at(pp,z,seed):
     return list(mp.findroot(lambda *a:fun(z,*a),seed,tol=mp.power(10,-mp.mp.dps+16)))
 
 
-def trace(equations,z_values,directory):
+def setup(equations,k,winding):
+    if winding == 1:
+        pp,_=branch_polynomials(equations,k)
+        return pp,centre,point,[*equations[:6],equations[6+k]]
+    from five_rod_extremal_zero import centre0,polynomial_system,state
+    if k!=0:
+        raise ValueError("Only the inner-balanced winding-zero branch is defined.")
+    pp,_=polynomial_system(equations)
+    def point0(z,q):
+        h,d,e,j,w2,f,x,g,t=state(z,q)
+        return [0,d,e,j,z*0,(1-h)/j,w2,f,x,g,t]
+    return pp,centre0,point0,equations
+
+
+def trace(equations,z_values,directory,winding,kinds,certified=False):
     mp.mp.dps=100
     path=directory/"extremal.csv"
-    key_fields=["kind","d"]
+    key_fields=["n","kind","d"]
     existing=set()
     if path.exists():
         with path.open() as stream:
             existing={tuple(row[x] for x in key_fields) for row in csv.DictReader(stream)}
     with path.open("a",newline="",buffering=1) as stream:
-        writer=csv.DictWriter(stream,[*FIELDS,"bernstein_positive"])
+        writer=csv.DictWriter(stream,[*FIELDS,"bernstein_positive"],lineterminator="\n")
         if not path.stat().st_size:
             writer.writeheader()
-        for k,kind in enumerate(("DE","ER")):
-            pp,_=branch_polynomials(equations,k)
-            zz=[mp.mpf(str(sp.N(x,90))) for x in centre]
+        for kind in kinds:
+            k=("DE","ER").index(kind)
+            pp,initial,make_point,_=setup(equations,k,winding)
+            zz=[mp.mpf(str(sp.N(x,90))) for x in initial]
             for text in z_values:
                 z=mp.mpf(text)
                 zz=root_at(pp,z,zz)
-                p=point(z,zz)
+                p=make_point(z,zz)
                 A=five(*p)
                 r=A.endpoint_residues()
                 g=[-r[i]-r[i+1] for i in (4,6)]
@@ -100,17 +115,19 @@ def trace(equations,z_values,directory):
                 coeff=signature_coefficients(A)
                 pos=all(min(c)>0 for c in coeff)
                 margin_pass=all(signature_margin(c) for c in coeff)
-                values=[kind,"extremal-continuation",1,*p[1:],h,d/h,e/h,*r,*g,*rel,
-                        err,margin,int(margin_pass),X,X+t,N,int(pos)]
+                values=[kind,"extremal-continuation",winding,*p[1:],h,d/h,e/h,*r,*g,*rel,
+                        err,margin,int(margin_pass),*( [X,X+t,N] if winding==1 else ["","",""] ),int(pos)]
                 row={field:(val if isinstance(val,(str,int)) else mp.nstr(val,82))
                      for field,val in zip([*FIELDS,"bernstein_positive"],values)}
-                key=tuple(row[x] for x in key_fields)
+                key=tuple(str(row[x]) for x in key_fields)
                 if key not in existing:
                     writer.writerow(row)
                 print(kind,text,"relative",*[mp.nstr(a,12) for a in rel],"raw",
                       *[mp.nstr(a,12) for a in g],"skew",mp.nstr(err,4),
                       "endpoint",mp.nstr(margin,4),"signature",int(margin_pass),flush=True)
                 if min(h,d,e)>0 and err<mp.mpf("1e-8") and margin>0 and max(map(abs,rel))<mp.mpf("1e-8"):
+                    if certified:
+                        continue
                     (directory/"discovery.json").write_text(json.dumps(row,indent=2))
                     raise SystemExit("DISCOVERY threshold met; suspend other work and certify this point.")
 
@@ -167,12 +184,12 @@ class Box:
         return max(abs(self.lo),abs(self.hi))
 
 
-def enclose(equations,text,kind):
+def enclose(equations,text,kind,winding):
     mp.mp.dps=240
     k=("DE","ER").index(kind)
     z=mp.mpf(text)
-    pp,_=branch_polynomials(equations,k)
-    zz=root_at(pp,z,[mp.mpf(str(sp.N(q,235))) for q in centre])
+    pp,initial,make_point,chosen=setup(equations,k,winding)
+    zz=root_at(pp,z,[mp.mpf(str(sp.N(q,235))) for q in initial])
     A=sp.Matrix(pp).jacobian(unknown)
     deriv=sp.lambdify((s,*unknown),A.tolist(),cse=True,modules="math")
     eval_P=sp.lambdify((s,*unknown),pp,cse=True,modules="math")
@@ -190,10 +207,10 @@ def enclose(equations,text,kind):
         correction=sum(B[i][u]*residual[u] for u in range(7)).mag()
         assert row<Box.scale//1000 and correction*Box.scale+radius*row < radius*Box.scale
         lipschitz.append(row)
-    for _,_,den in [*equations[:6],equations[6+k]]:
+    for _,_,den in chosen:
         value=sp.lambdify((s,*unknown),den,modules="math")(z,*x)
         Box.convert(value).inv()
-    p=point(z,x)
+    p=make_point(z,x)
     sys=five(*p)
     for idx,pivot in enumerate((2,0,2,2)):
         mat=-C@sys.adapted(0,sys.z[idx],idx).T@C
@@ -205,13 +222,14 @@ def enclose(equations,text,kind):
     idx=6 if k==0 else 4
     raw=-r[idx]-r[idx+1]
     relative=raw/(-r[idx]+r[idx+1])
-    assert raw.lo*100>249*Box.scale and raw.hi*100<251*Box.scale
+    bound=250 if winding==1 else 200
+    assert raw.lo*100>(bound-1)*Box.scale and raw.hi*100<(bound+1)*Box.scale
     assert relative.lo>0
     print(kind,text,"7 normalized equations enclose a unique root. All 8 signs and 20 Bernstein coefficients verified.")
     digits=10**22
     lo=relative.lo*digits//Box.scale
     hi=-((-relative.hi*digits)//Box.scale)
-    print(f"Other raw gap in (2.49,2.51). Relative gap is in ({lo},{hi})/10^22.")
+    print(f"Other raw gap in ({bound-1},{bound+1})/100. Relative gap is in ({lo},{hi})/10^22.")
     print("Contraction norm at most",raw_float(max(lipschitz)))
     if relative.hi*10**8<Box.scale:
         print("Relative discovery threshold certified; the remaining raw gap excludes joint balance in the box.")
@@ -223,14 +241,23 @@ def raw_float(n):
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("mode",choices=["trace","enclose"])
+    ap.add_argument("mode",choices=["trace","enclose","certify-and-record"])
     ap.add_argument("--s",nargs="+",default=[".02",".006",".002",".0007",".00025",".00008"])
-    ap.add_argument("--surface",choices=["DE","ER"],default="DE")
+    ap.add_argument("--surface",choices=["DE","ER"],default=None)
+    ap.add_argument("--winding",choices=[0,1],type=int,default=1)
     ap.add_argument("--directory",type=Path,default=DEFAULT_DATA)
     args=ap.parse_args()
-    _,equations=build()
-    if args.mode=="trace":
-        trace(equations,args.s,args.directory)
+    if args.winding==1:
+        _,equations=build()
     else:
-        for q in args.s:
-            enclose(equations,q,args.surface)
+        from five_rod_extremal_zero import equations as build_zero
+        _,equations=build_zero()
+    kinds=[args.surface] if args.surface else (["DE","ER"] if args.winding==1 else ["DE"])
+    if args.mode=="trace":
+        trace(equations,args.s,args.directory,args.winding,kinds)
+    else:
+        for kind in kinds:
+            for q in args.s:
+                enclose(equations,q,kind,args.winding)
+            if args.mode=="certify-and-record":
+                trace(equations,args.s,args.directory,args.winding,[kind],certified=True)
