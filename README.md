@@ -1,10 +1,8 @@
 # Black lens study
 
-This study, started on November 27, 2026, uses AI agents to look for a Lean-checked proof that regular vacuum black lenses do not exist. The setting is five-dimensional, asymptotically flat, stationary vacuum black holes with two rotational symmetries, an L(n,1) lens-space horizon and the simplest rod structure.
+The [review manuscript](black-lens-summary.pdf) presents a Lean-checked horizon-index bound for a five-dimensional, asymptotically flat, stationary, biaxisymmetric vacuum black hole with a single nondegenerate horizon. For arbitrary finite axial rod lists and unrestricted angular momenta, the original signed spectral data and balance at every axis corner imply that the index is at most one. Published geometric results give the exclusion of regular lens-space horizons of index at least two under the stated global hypotheses. [Source and figures](black-lens-summary.tex) · [Precise assumptions](notes/general-conjecture.md) · [Lean theorem](lean/BlackLens/GeneralSingleHorizon.lean)
 
-Lucietti and Tomlinson (arXiv:2012.00381, JHEP 2021) reduced the question to whether a system of polynomial equations and inequalities in seven variables has real solutions. They proved nonexistence in three special cases and gave numerical evidence for the general doubly spinning case. This study proves their algebraic nonexistence and positive-balance conjectures for every nonzero integer n, with both angular momenta unrestricted. The balance proof uses only three residue signs from (19), namely r_L⁺ < 0, r_D⁻ > 0 and r_R⁻ > 0. The geometric conclusion inherits the papers’ four-rod and nondegeneracy assumptions. [Lean theorems](lean/BlackLens/Nonexistence.lean)
-
-`notes/problem.md` has the precise statement.
+The study began with the simplest four-rod structure. In that case the moduli equations, positive rod lengths and three axis residue signs imply strict positivity of the balance function for every nonzero winding. [Four-rod problem](notes/problem.md) · [Four-rod theorem](lean/BlackLens/Nonexistence.lean)
 
 ## Starting, pausing and restarting
 
@@ -12,7 +10,7 @@ Lucietti and Tomlinson (arXiv:2012.00381, JHEP 2021) reduced the question to whe
 - **To pause,** tell the director "Pause the study." It stops the specialists, rewrites `STATE.md`, and updates `RESULTS.md` and the log.
 - **To see where things stand,** read `STATE.md` (one page) and `RESULTS.md`.
 
-The route in `STATE.md` has four steps with budgets, $50k in total. The director stops and reports to you after each step. Before step 2 begins, review the main theorem statement in `lean/BlackLens/Statement.lean`, which step 0 produces. Everything later depends on that statement being right.
+The general single-horizon study is complete. The [general report](REPORT-2026-11-28-general.md) records the milestones and exact checks. The [review manuscript](black-lens-summary.pdf) develops the proof from the original rod data.
 
 ## Layout
 
@@ -34,6 +32,7 @@ The route in `STATE.md` has four steps with budgets, $50k in total. The director
 
 ## Building and running
 
+- `latexmk -pdf black-lens-summary.tex` builds the manuscript and its four vector figures.
 - `./check.sh` builds the Lean library, treating warnings (including `sorry`) as errors. It also fails if a module is not imported by `lean/BlackLens.lean` or if a file declares an `axiom`.
 - `uv run python scripts/check_special_cases.py` checks the transcribed equations against the paper.
 - `uv run python scripts/residues.py` checks all six residue formulas against the rod matrices and the published special cases.
@@ -41,4 +40,4 @@ The route in `STATE.md` has four steps with budgets, $50k in total. The director
 
 ## Trust
 
-Lean checks only the algebra. The reduction from the Einstein equations to this algebra comes from the two Lucietti–Tomlinson papers. `notes/problem.md` lists exactly which steps are taken on trust and which still need review.
+Lean checks the algebraic implication from signed normalized rod data. The geometric corollary uses the published reduction of Lucietti and Tomlinson and the orbit-space and topology results of Hollands and Yazadjiev. [General hypotheses and sources](notes/general-conjecture.md) · [Four-rod assumptions](notes/problem.md)

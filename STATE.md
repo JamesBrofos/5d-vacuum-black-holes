@@ -19,4 +19,6 @@ The full library built in 3,436 jobs and the independent five-rod reconstruction
 
 ## Handoff
 
+The study commits are merged into local `main`. A [review manuscript](black-lens-summary.pdf) replaces the one-page abstract and presents the two estimates, geometric hypotheses, examples, and a map to the Lean declarations. Its [LaTeX source](black-lens-summary.tex) includes all four figures.
+
 The result excludes regular lens-space horizons of index at least two in the stated framework. Degenerate horizons and the topology of the domain of outer communication at indices zero and one remain outside the conclusion. For independent review, start with the exterior principal-minor bounds and the horizon determinant bound in the integrated proof, then check the source-to-data implications in the statement. The four-rod exclusion and all five-rod orderings remain in the earlier report. Fixed-family six-rod work ended at the redirect.
