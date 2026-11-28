@@ -58,3 +58,6 @@ The [global residue product](general-index-form.md) identifies \(D_+H_+=R_-H_-\)
 For arbitrary populations on both sides, the two exterior principal minors in the [all-axis argument](general-index-form.md) bound the same normalized endpoint quantities. Their combination gives the [unrestricted theorem and relative gap](general-index-theorem.md).
 
 The unbalanced static split lens \(v_-=(1,1),v_+=(-1,1)\) has index two, \(h=H_-=H_+=1,D_+=R_-=15/4\). Its determinant function \(E\) is identically one. The normalized balanced ring has index zero and \(E=7(49y-48)/[9(7y-12)]\); only its right exterior pole contributes. The rotating three-rod Myers–Perry example with \((\omega_1,\omega_2)=(1/3,-1/2)\) has index one, \(E=1/h^2\), and saturates (1). [Exact controls and variable rod counts](../scripts/general_horizon_form.py)
+
+
+For every cut of the original rod list, the mixed matrix skipping the intervening transitions and its inverse are regular at that cut. The horizon-side inverse transfers the native upper residue on its left and the native lower residue on its right by a regular congruence. Lean proves these signed inverse-pole limits directly, including the mixed determinant in normalized frames. [Original inverse-pole limits](../lean/BlackLens/GeneralTransferInversePoles.lean) · [Mixed determinant](../lean/BlackLens/GeneralTransferDet.lean)

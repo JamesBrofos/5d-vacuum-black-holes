@@ -174,6 +174,13 @@ import BlackLens.GeneralGramRodNodes
 import BlackLens.GeneralGramTimeSquares
 import BlackLens.GeneralGramNativeBounds
 import BlackLens.GeneralRodIndex
+import BlackLens.GeneralTransferPartial
+import BlackLens.GeneralTransferRegular
+import BlackLens.GeneralTransferPolynomial
+import BlackLens.GeneralTransferSources
+import BlackLens.GeneralTransferDual
+import BlackLens.GeneralTransferInversePoles
+import BlackLens.GeneralTransferDet
 
 /-!
 # Black lens study
