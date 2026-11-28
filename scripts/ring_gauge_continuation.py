@@ -44,6 +44,7 @@ class GaugeContinuation:
     def evaluate(self,y,params,jet=False):
         p=unpack(y,*params)
         d=self.kernel.evaluate(p,extra=not jet)
+        d['omega1']=p[self.kernel.m+2]
         if jet:
             return d['gauges'][0]
         self.stats['monitored']+=1
@@ -129,6 +130,13 @@ def trace(scen,min_h,maxsteps):
         assert 0<n<m
         ratios=[arb(1)/(3000*sum(ell[:n]))]*n+[arb(1)/(2*sum(ell[n:]))]*(m-n)
         spin_factor=arb(1)
+    if mode.startswith('terminal scalar '):
+        assert m==3 and not model.left
+        s,S=arb(1)/9999,arb(1)/2499
+        d=end_h**2 if 'short first' in mode else s/8
+        ratios=[a/b for a,b in zip([d,s-d,S-s],ell)]
+        target_ratio=arb('1e-3') if 'larger spin' in mode else arb('1e-6')
+        spin_factor=target_ratio/abs(ratio)
     def params(t):
         s=arb(str(t))
         return ([v*r**s for v,r in zip(ell,ratios)],
