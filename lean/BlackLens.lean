@@ -364,6 +364,7 @@ import BlackLens.RingFirstAxisReturn
 import BlackLens.RingReturnAngularBudgets
 import BlackLens.RingReturnTailCosts
 import BlackLens.RingReturnSpinCosts
+import BlackLens.RingFirstInteriorPressure
 import BlackLens.RingFiveRodClassification
 import BlackLens.RingSplitLongWitness
 import BlackLens.RingSixPressureReadings
