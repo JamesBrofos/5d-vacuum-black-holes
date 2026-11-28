@@ -152,6 +152,7 @@ import BlackLens.SameSideInterpolation
 import BlackLens.SameSideListChain
 import BlackLens.SameSideMatrixPolynomials
 import BlackLens.SameSidePolynomialDegree
+import BlackLens.SameSideChainTerminal
 
 /-!
 # Black lens study

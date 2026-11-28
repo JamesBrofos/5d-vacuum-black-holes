@@ -44,4 +44,6 @@ With \(L,H,(1,2),R\), choose \(u=(0,1)\) at the finite rod, \(h=1,d=5/3,\ f_1^A=
 
 ## Arbitrary-list Lean lemmas
 
-For an arbitrary list of preceding finite axes followed by a terminal one, the cleared original matrices now give the signed outer Gram moment, the terminal pressure product, and the time estimate ((h+s_k)/(1+s_k)≤1-(f_0^R)^2). The polynomial proof sums the simple-pole residues over the entire node set and isolates the terminal pole. [Gram moment](../lean/BlackLens/SameSideChainMoments.lean) · [Terminal pressure](../lean/BlackLens/SameSideChainPressure.lean) · [Time estimate](../lean/BlackLens/SameSideChainTime.lean)
+For an arbitrary list of preceding finite axes followed by a terminal one, the cleared original matrices now give the signed outer Gram moment, the terminal pressure product, and the time estimate ((h+s_k)/(1+s_k)≤1-(f_0^R)^2). The terminal ratio inequality above and the resulting zero-slope condition at a balanced terminal corner are also Lean theorems from the same original arbitrary-list data. [Terminal obstruction](../lean/BlackLens/SameSideChainTerminal.lean)
+
+The polynomial proof sums the simple-pole residues over the entire node set and isolates the terminal pole. [Gram moment](../lean/BlackLens/SameSideChainMoments.lean) · [Terminal pressure](../lean/BlackLens/SameSideChainPressure.lean) · [Time estimate](../lean/BlackLens/SameSideChainTime.lean)
