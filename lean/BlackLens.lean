@@ -393,6 +393,8 @@ import BlackLens.RingTerminalPressureSeparation
 import BlackLens.RingTerminalMassComparison
 import BlackLens.RingTerminalMassReduction
 import BlackLens.RingSplitPressureSectors
+import BlackLens.RingSplitPressureLeftSpin
+import BlackLens.RingSplitSharpReturn
 /-!
 # Black lens study
 
