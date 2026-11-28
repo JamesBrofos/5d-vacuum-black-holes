@@ -403,6 +403,7 @@ import BlackLens.RingFirstInteriorShiftScalar
 import BlackLens.RingFirstInteriorShiftRows
 import BlackLens.RingFirstInteriorShiftValue
 import BlackLens.RingFirstInteriorShiftCost
+import BlackLens.RingFirstInteriorShiftReading
 import BlackLens.RingSplitPressureSectors
 import BlackLens.RingSplitPressureLeftSpin
 import BlackLens.RingSplitLeftMeasuredNorm
