@@ -1,20 +1,23 @@
-# Single-horizon classification at the ring boundary
+# Single-horizon ring classification · paused 28 November 2026
 
-**A fully balanced one-sided ring has exactly one finite axis.** The theorem covers any number of primitive rods with smooth lattice junctions, both spins, and all positive horizon lengths. In the published analytic, stationary, biaxially symmetric vacuum class, this leaves the four-rod Pomeransky–Sen’kov family whenever all finite axes lie on one side. Lean proves the result from the native signed system, including both orientations and both balanced control examples. In the hand proof, the distance-weighted mixed angular moment and the mandatory last ordinary pole give incompatible bounds on the same spin. [Native theorem and geometric diagram](lean/BlackLens/RingOneSidedAllSpins.lean) · [Hand proof](notes/ring-one-sided-terminal-mass.md) · [Four-rod identification](notes/one-axis-ring.md)
+**Every fully balanced primitive one-sided ring has exactly one finite axis. If either physical spin vanishes, the classification holds for every placement.** These are native Lean theorems. In the published analytic vacuum class with a single nondegenerate horizon, their geometric corollaries give Myers–Perry or Pomeransky–Sen’kov in those sectors. The literal signed system without the primitive lattice has an exact rational counterexample. New Lean results are provisional pending user review. [One-sided theorem](lean/BlackLens/RingOneSidedAllSpins.lean) · [One-spin corollary](lean/BlackLens/RingOneSpinExteriorClassification.lean) · [Lattice counterexample](notes/ring-target-lattice.md)
 
-**If either physical angular momentum is zero, the classification holds at all placements in Lean.** In this sector the published geometric hypotheses imply Myers–Perry or the singly spinning black ring. The general index bound excludes lens horizons; the strict bound and exterior uniqueness settle spheres. The nongeometric signed system alone admits a rational balanced counterexample with a nonprimitive lattice frame, making lattice admissibility essential. [Native one-spin proof](lean/BlackLens/RingEitherMomentumClassification.lean) · [Conditional geometric corollary](lean/BlackLens/RingOneSpinExteriorClassification.lean) · [Rational counterexample](notes/ring-target-lattice.md)
+**Every six-rod ring with extra axes is excluded. Only one seven-rod diagram remains**, up to signs and reflection: \(L,R,(1,1),(2,1),H,(2,1),R\), with \(2j_1+j_2\ne0\). These are independently reviewed hand proofs with exact checks. At any count, two axes on the side with the smaller exterior residue exclude balance. With a longer list the first two axes must be the opposite exterior and a diagonal. All remaining diagrams are split, doubly spinning, and have \(0<h<1/50\). Lean also bounds the projected spin strictly below both exterior spin magnitudes. The general primitive classification remains open. [Six rods](notes/ring-split-six-classification.md) · [Doubleton](notes/ring-smaller-doubleton-classification.md) · [Three corners](notes/ring-split-first-time.md) · [Seven-rod cancellation](notes/ring-seven-zero-classification.md)
 
-**Six rods are excluded, and only one seven-rod diagram remains.** The six-rod hand proof covers both spins, every winding and all positive lengths. More generally, two finite axes on the side with smaller exterior residue preclude balance at any rod count. At seven rods the only surviving order, up to reflection and signs, is \(L,R,(1,1),(2,1),H,(2,1),R\). Its projected spin must be nonzero. The other sectors fail through a pressure contradiction or the signed angular moments at the two successive finite axes. At larger counts, any survivor requires both exterior spins nonzero and unequal, normalized horizon length below 1/50, and finite axes on both sides. The projected spin must be smaller in magnitude than either exterior spin, now verified in Lean. The counterexample search has found signed controls, including points in the surviving jump window. All certified examples have nonzero conical gaps. The next tests couple the remaining three-plus-one horizon angular readings and study larger two-sided lists. [Six-rod proof](notes/ring-split-six-classification.md) · [Arbitrary opposite list](notes/ring-smaller-doubleton-classification.md) · [Seven-rod reduction](notes/ring-singleton-first-time.md) · [Exact cancellation exclusion](notes/ring-seven-zero-classification.md)
+**Numerical.** No discovery-rule candidate appeared. On the remaining diagram, two interval-enclosed solutions balanced three corners and retained fourth gaps of 0.733 and 0.771. These controls and the proposed quantitative projection gap await independent review. The next step is to constrain that fourth gap while retaining both horizon time residues. [Search and replay](notes/ring-three-one-search-pause.md) · [Pending bound](notes/ring-seven-projection-gap.md)
 
-**Reproduction.** On local branch `rings-2026-11-28` from `10544b0`, the one-sided and one-spin Lean results are `3f4d64d` and `74e26ff`, the native projected-spin estimate is `9cb4a5b`, the six-rod proof is `fba9d58`, and the seven-rod restrictions are `192b044`, `8a92781` and `d5a09e9`. The full build passed 3,749 jobs and both independent reduction scripts passed. New Lean results are **provisional: awaiting user review**.
+**Local commits.** Branch `rings-2026-11-28` starts at `10544b0`. Milestones include `3f4d64d` (one-sided Lean), `74e26ff` (one spin), `fba9d58` (six rods), `192b044` (doubleton), `d5a09e9` and `8a92781` (seven rods), `b0f7239` (three corners), and `84037dc` (singleton inverse). [Handoff and drafts](STATE.md) · [Full ledger](RESULTS.md)
 
-| Task | UTC activity window, 28 Nov | Uncached input | Output | Total incl. cached |
-| --- | --- | ---: | ---: | ---: |
-| A, split and family proofs | 17:10–20:25 | 613,978 | 513,711 | 87,020,937 |
-| B, one-sided and inverse arguments | 17:10–20:26 | 529,042 | 417,754 | 66,518,508 |
-| C, search and local merge | 17:10–18:34 | 336,383 | 125,521 | 44,199,248 |
-| D, native Lean | 17:16–20:23 | 1,286,227 | 385,025 | 127,222,228 |
-| Independent review | 17:13–20:26 | 2,833,245 | 322,990 | 59,620,619 |
-| Director and shared checks | 17:10–20:26 | 4,670,768 | 1,732,785 | 557,401,313 |
+| Task | Activity span (h:mm) | Uncached input | Output | Total incl. cached |
+| --- | ---: | ---: | ---: | ---: |
+| A · split proofs | 3:22 | 650,914 | 527,827 | 89,202,677 |
+| B · one-sided proofs and inverse | 3:19 | 535,314 | 429,825 | 67,703,571 |
+| C · search and earlier local merge | 1:24 | 336,383 | 125,521 | 44,199,248 |
+| D · Lean | 3:17 | 1,298,815 | 392,103 | 129,132,966 |
+| Independent reviews | 3:19 | 2,970,205 | 352,246 | 62,328,019 |
+| Director and shared checks | 3:22 | 4,717,267 | 1,754,086 | 565,438,521 |
+| **Total** | **3:22 elapsed** | **10,508,898** | **3,581,608** | **958,005,002** |
 
-Overlapping activity windows and repository token counts through 20:26 UTC. The ten-hour run continues through 03:10:30 UTC on 29 November.
+Repository usage from 17:10:30 to the pause at 20:32:40 UTC. Spans overlap and run from first to last recorded activity in each group. [Token accounting script](scripts/token_usage.py)
+
+**Final verification passed.** `./check.sh` built all 3,750 jobs. Both `scripts/independent_reduction_check.py` and `scripts/independent_five_rod_check.py` passed.
