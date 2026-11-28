@@ -44,6 +44,8 @@ import BlackLens.FiveRodSliceWitness
 import BlackLens.FiveRodSliceWeights
 import BlackLens.FiveRodSpectral
 import BlackLens.FiveRodUpperPotentials
+import BlackLens.FiveRodWindingMatrices
+import BlackLens.FiveRodTwoSignControl
 
 /-!
 # Black lens study
