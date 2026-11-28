@@ -1,6 +1,6 @@
 # Two spins and the extremal boundary · 28 November 2026
 
-**All five-rod black lenses are excluded** for a single nondegenerate horizon and exactly two finite axis rods in the asymptotically flat biaxisymmetric vacuum framework. For rods on opposite sides, two time evaluations and a common positive quadratic form force the horizon index \(|1-ab|\le1\). For rods on the same side, the final slope either obstructs balance or forces index one. This classification has independently reviewed **exact algebra** status. Lean already checks the same-side family \((n,1),(n-1,1)\) for every integer winding and both spins, **provisional: awaiting user review**. [All orders](notes/five-rod-split-lens.md) · [Lean theorem](lean/BlackLens/FiveRodOneAxesObstruction.lean)
+**All five-rod black lenses are excluded** for a single nondegenerate horizon and exactly two finite axis rods in the asymptotically flat biaxisymmetric vacuum framework. For rods on opposite sides, two time evaluations and a common positive quadratic form force the horizon index \(|1-ab|\le1\). For rods on the same side, the final slope either obstructs balance or forces index one. Lean now checks the full split obstruction and the same-side family \((n,1),(n-1,1)\) for every integer winding and both spins, **provisional: awaiting user review**. The general primitive same-side matrix bridge is still being formalized. [Split Lean theorem](lean/BlackLens/SplitLatticeMatrices.lean) · [All orders](notes/five-rod-split-lens.md) · [Same-side Lean theorem](lean/BlackLens/FiveRodOneAxesObstruction.lean)
 
 | Winding | Relative cone-angle mismatch |
 |---|---|
@@ -14,7 +14,7 @@
 
 **Backlog.** For arbitrary primitive same-side rods the corner product is the squared lattice determinant times the pressure at the cumulative length. A nonzero terminal slope obstructs outer balance when both terminal vector components are nonzero. For standard terminal slopes 1,0 joint balance requires \(h<1/16\). The opposite order excludes joint balance on both single-spin slices, for all slope pairs. These are independently reviewed exact results. [General chains](notes/axis-corner-unimodular.md) · [Small horizons](notes/six-rod-terminal-zero.md) · [Opposite order](notes/five-rod-split-one-spin.md)
 
-**Run in progress.** 12:05:01–22:05:01 UTC on `two-spin-2026-11-28`, based at `b373bc4`, brief and independent checker in `bcb9e0d`. Main theorem `708fd99`, quantitative bound `4df2b0d`, single-spin ports `59b1a25` and `3ee1e4a`, general chains `7fcce1f`, split order `109ced4`. Work continues on the complete split Lean bridge, the exceptional six-rod case and signed Lean boundary families. [Commit record and research log](log/2026-11-28.md#two-spin-run)
+**Run in progress.** 12:05:01–22:05:01 UTC on `two-spin-2026-11-28`, based at `b373bc4`, brief and independent checker in `bcb9e0d`. Main theorem `708fd99`, quantitative bound `4df2b0d`, single-spin ports `59b1a25` and `3ee1e4a`, general chains `7fcce1f`, split order `109ced4`. Work continues on the primitive same-side matrix bridge, the exceptional six-rod case and signed Lean boundary families. [Commit record and research log](log/2026-11-28.md#two-spin-run)
 
 | Task | Wall time through 12:51 UTC | Uncached input | Output | Total including cached input |
 |---|---:|---:|---:|---:|

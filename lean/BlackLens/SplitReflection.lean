@@ -62,9 +62,11 @@ private theorem step_nonsingular (p : Data) (i : Corner) (y : ℝ) (hn : y-p.atY
 private theorem continuous_step (p : Data) (i : Corner) (r : Bool) :
     Continuous (fun y => p.step i y r) := by
   have fc (b : ℝ×ℝ) (t : ℝ) : Continuous (fun y => SameSide.core b (y-t)) := by
-    apply continuous_matrix;intro i j;fin_cases i <;> fin_cases j <;> dsimp [SameSide.core] <;> fun_prop
+    apply continuous_matrix;intro i j
+    fin_cases i <;> fin_cases j <;> first | exact continuous_const | exact continuous_id.sub continuous_const
   have ac (b : ℝ×ℝ) (t : ℝ) : Continuous (fun y => SameSide.adjCore b (y-t)) := by
-    apply continuous_matrix;intro i j;fin_cases i <;> fin_cases j <;> dsimp [SameSide.adjCore] <;> fun_prop
+    apply continuous_matrix;intro i j
+    fin_cases i <;> fin_cases j <;> first | exact continuous_const | exact (continuous_id.sub continuous_const).neg
   have B (f : Frame) (b : ℝ×ℝ) (t : ℝ) : Continuous (fun y => f.block b (y-t)) :=
     (continuous_const.mul (fc b t)).mul continuous_const
   have A (f : Frame) (b : ℝ×ℝ) (t : ℝ) : Continuous (fun y => f.adj b (y-t)) :=

@@ -92,6 +92,10 @@ import BlackLens.SplitReflection
 import BlackLens.SplitSpinSlices
 import BlackLens.SplitWitness
 import BlackLens.SplitLattice
+import BlackLens.SplitEnergyColumns
+import BlackLens.SplitSpatialMoments
+import BlackLens.SplitTimeAtCorner
+import BlackLens.SplitLatticeMatrices
 
 /-!
 # Black lens study
