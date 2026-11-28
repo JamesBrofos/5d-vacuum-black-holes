@@ -4,7 +4,7 @@
 
 ## Parameters and endpoint matching
 
-Fix \(8M/(3\pi)=1\), and order the rods \(L,H,D,E,R\). Put \(m_D=n\), \(m_E=n-1\), \(v_A=(m_A,1)\), \(u_A=(1,0)\) for \(A=D,E\). The ten remaining parameters before imposing matrix symmetry are \(\lambda_D,\lambda_E,j_1,j_2,\omega_1,\omega_2,f_0^D,f_1^D,f_0^E,f_1^E\). The length of rod \(A\) in Weyl coordinates is \(\ell_A=\lambda_A/2\). Set \(h=\lambda_H=1-\omega_1j_1-\omega_2j_2>0\), \(d=\lambda_D>0\), \(e=\lambda_E>0\), and \((Z_1,Z_2,Z_3,Z_4)=(0,h,h+d,h+d+e)\), where \(Z_i=2z_i\). The asymptotic relations for these unit-determinant frames follow by summing the individual finite rods in the general formula of §5.2:
+Fix \(8M/(3\pi)=1\), and order the rods \(L,H,D,E,R\). Put \(m_D=n\), \(m_E=n-1\), \(v_A=(m_A,1)\), \(u_A=(1,0)\) for \(A=D,E\). The ten remaining parameters before imposing matrix symmetry are \(\lambda_D,\lambda_E,j_1,j_2,\omega_1,\omega_2,f_0^D,f_1^D,f_0^E,f_1^E\). The length of rod \(A\) in Weyl coordinates is \(\ell_A=\lambda_A/2\). Set \(h=\lambda_H=1-\omega_1j_1-\omega_2j_2>0\), \(d=\lambda_D>0\), \(e=\lambda_E>0\), and \((Z_1,Z_2,Z_3,Z_4)=(0,h,h+d,h+d+e)\), where \(Z_i=2z_i\). The asymptotic relations for these unit-determinant frames follow by summing the individual finite rods in the general formulas (212) and (214) of §5.2.
 \[
  f^L=(\omega_2,-\omega_2j_1)-f^D-f^E,\qquad
  f^R=(-\omega_1,\omega_1j_2)+\sum_{A=D,E}m_A(f_0^A,-\lambda_A-m_Af_1^A).
@@ -28,7 +28,7 @@ This order follows the endpoint matching of the 2020 paper and the [independent 
 
 ## Equations and inequalities
 
-Put \(Q=P_1P_2P_3P_4\). Impose the full matrix condition \(C_0Q=(C_0Q)^T\) identically in \(k\). One finite system for it is to take the three antisymmetric entries of each of the four residue matrices of \(C_0Q\). The polynomial part at infinity is symmetric after the asymptotic substitutions, by the expansion for \(q_n,q_{n+1}\) in §5.2 of the 2020 paper. Equivalently, clear \(\prod_i(y-Z_i)\) and set every antisymmetric coefficient to zero. The following factorisation makes the residue version inexpensive. If \(b_a\) is the upper potential of a finite rod (including \(j\) on \(H\)), define \(U_a=L_a(-b_{a0},-b_{a1},\lambda_a)^T(e_3^T L_a^{-1})\), with \(e_3=(0,0,1)^T\). Then
+Put \(Q=P_1P_2P_3P_4\). Impose the full matrix condition \(C_0Q=(C_0Q)^T\) identically in \(k\). One finite system for it is to take the three antisymmetric entries of each of the four residue matrices of \(C_0Q\). The polynomial part at infinity is symmetric after the asymptotic substitutions, by the expansion for \(q_n,q_{n+1}\) following (214) in the 2020 paper. Equivalently, clear \(\prod_i(y-Z_i)\) and set every antisymmetric coefficient to zero. Equations (143)–(147) give a factorisation in which the residues require only matrix multiplication. If \(b_a\) is the upper potential of a finite rod (including \(j\) on \(H\)), define \(U_a=L_a(-b_{a0},-b_{a1},\lambda_a)^T(e_3^T L_a^{-1})\), with \(e_3=(0,0,1)^T\). Then
 \[
  Q=X_L(f^L,y)^{-1}
  \left(I+\frac{U_H}{y-Z_2}\right)
