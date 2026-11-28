@@ -1,26 +1,22 @@
 # Study state
 
-**Updated 14:18 UTC on 28 November 2026.** On branch `two-spin-2026-11-28`, based at `b373bc4`. The 12:05:01 UTC start and 22:05:01 UTC stop time for the two-spin brief apply. At 13:42 UTC the user redirected the study to the general single-horizon conjecture. [General report](REPORT-2026-11-28-general.md) · [Precise conjecture](notes/general-conjecture.md) · [Earlier results](REPORT-2026-11-28-two-spin.md) · [Register](RESULTS.md)
+**Updated 14:23 UTC on 28 November 2026.** The general single-horizon queue is complete on `two-spin-2026-11-28`, based at `b373bc4`. The preceding item finished in `d6218f2` before the 13:42 UTC redirect. The original ten-hour window began at 12:05:01 UTC. The study stopped under the queue-exhaustion condition. [General report](REPORT-2026-11-28-general.md) · [Earlier report](REPORT-2026-11-28-two-spin.md) · [Results](RESULTS.md)
 
-## Current step
+## General single-horizon theorem
 
-For arbitrary primitive single-horizon rod structures, determine if spectrally symmetric normalized data with strict endpoint signs and every axis corner balanced force the horizon index to be at most one. Both rotations are unrestricted. The general one-spin slice is a fallback. Experiment with different mechanisms and exact examples before certifying. Further Lean is confined to statements for arbitrary length and the structural lemmas they require. The six-/seven-rod search covers diverse diagrams as a counterexample test; the user ended fixed-family six-rod work. Search near-balance statistics are relative residue mismatches. Any index-greater-than-one candidate triggers interruption of ordinary work, interval verification, all open signatures and a report entry.
+From the original signed, symmetric, normalized rod data and ordinary balance, Lean proves that the absolute determinant of the two primitive horizon-adjacent vectors is at most one. Both spins, the number of finite axis rods and their distribution about the nondegenerate horizon are arbitrary. The proof gives the stronger unbalanced estimate \(p^2\le\rho_R/\rho_L\), a common positive determinant-one form and a lower bound \(\tanh(\log(p)/k)\) on the greatest absolute relative residue mismatch for \(p\ge2\) and \(k>0\) finite axes. The geometric corollary uses published results on the orbit space, the necessity of the spectral data, corner regularity and horizon topology. Lean results are provisional: awaiting user review. [Statement and sources](notes/general-conjecture.md) · [Proof](notes/general-index-theorem.md) · [Lean theorem](lean/BlackLens/GeneralSingleHorizon.lean)
 
-## Verified general results
+## Completed assignments
 
-The two exterior principal minors and shifted angular horizon form prove \(p^2≤\rho_R/\rho_L\) without a spin restriction. The two components and complete original-matrix argument passed separate mathematical reviews. The end-to-end all-length Lean theorem is built. `balanced_horizon_index` takes only the original signed normalized data and physical ordinary-corner balance. Lean also checks the quantitative gap and the common positive form, including dependent neighbors. [Top-level Lean theorem](lean/BlackLens/GeneralSingleHorizon.lean) Independent six-/seven-rod number-field controls have indices two and three, strictly signed endpoints and the predicted inequalities. The nonextreme lens search finished with 3,672 trials on 18 diagrams and no candidate. An independent reviewer replayed the minima and verified every rod on all 18 best points. [General theorem](notes/general-index-theorem.md) · [Exact controls](notes/general-mixed-controls.md)
-
-## Results available at the redirect
-
-* Every four-rod lens and every five-rod lens ordering is excluded in the original nondegenerate framework. The four-rod balance contains the square of the horizon index. The split five-rod proof bounds two lattice vectors using one positive form. [Four rods](notes/statement.md) · [Five rods](notes/five-rod-split-lens.md)
-* Same-side axes admit a determinant-squared pressure product at every axis corner. A nonzero terminal slope prevents final balance. The argument does not determine the horizon index of a general chain ending in a zero slope. [Any number of axes](notes/axis-corner-unimodular.md)
-* Winding-zero and winding-one five-rod boundary families, their sharp relative gap rates, the inferred area law, the winding-two extremal obstruction and singly spinning six-rod partial results remain recorded in the [previous report](REPORT-2026-11-28-two-spin.md). Fixed-family follow-up has stopped.
-
-## Assignments
-
-| Specialist | Task |
+| Specialist | Result |
 |---|---|
-| A | Formalize the all-length exterior Gram decomposition, triangular minor bounds and native pivot interface. |
-| B | Formalize arbitrary native transfers, mixed pole sources, infinity coefficients and exterior time pivots. |
-| C | Formalize native shifted horizon interpolation and determinant expansion. The completed search passed independent review. |
-| Director | Formalize angular interpolation, norm bounds, quantitative residue inequality and assembly. Maintain the report, verification and search stop rule. |
+| A | Original Gram identities for both exterior principal minors. Four rational six-/seven-rod examples test genuine local balance and full open-rod signs. Independent reconstruction verified all four. |
+| B | Arbitrary two-sided native transfers, every ordinary corner product, the positive pole measures and the strictly decreasing pressures. The local square-root law is in Lean on both sides. |
+| C | Native horizon interpolation, signed inverse poles, common positive form and determinant estimate. The numerical counterexample survey completed 3,672 nonextreme trials on 18 lens diagrams. No candidate met the discovery rule. |
+| Director | Integrated the two estimates, established the unbalanced and integral theorems, quantitative gap and norm bound. Added original-data ring and Myers–Perry witnesses, mixed-side index-two/three number-field controls, and the Lean equivalence of regular-parameter and cleared symmetry. |
+
+The full library built in 3,436 jobs and the independent five-rod reconstruction passed. Fresh reviews checked the component proofs, their integration, the Lean statement and the published geometry-to-data implications. The branch contains the raw index theorem at `11d972e` and the both-side local pressure laws at `bd89f87`. [Corner products](notes/general-corner-products.md) · [Exact lens tests](notes/general-mixed-controls.md) · [Counterexample survey](notes/general-search.md)
+
+## Handoff
+
+The result excludes regular lens-space horizons of index at least two in the stated framework. Degenerate horizons and the topology of the domain of outer communication at indices zero and one remain outside the conclusion. For independent review, start with the exterior principal-minor bounds and the horizon determinant bound in the integrated proof, then check the source-to-data implications in the statement. The four-rod exclusion and all five-rod orderings remain in the earlier report. Fixed-family six-rod work ended at the redirect.

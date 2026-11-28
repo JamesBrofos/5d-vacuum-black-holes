@@ -1,28 +1,29 @@
-# The single-horizon conjecture · 28 November 2026
+# The single-horizon index theorem · 28 November 2026
 
-**Proved in Lean from the original matrices. Provisional: awaiting user review.** The bound is \(|\det(v_H^-,v_H^+)|\le1\) on signed, symmetric, normalized vacuum data with every axis corner balanced. It includes arbitrary primitive axial vectors, both angular momenta and any number of finite rods on either side of one nondegenerate horizon. [Precise conjecture, assumptions and controls](notes/general-conjecture.md)
+**Lean, provisional: awaiting user review.** For a single nondegenerate horizon, signed symmetric normalized rod data with every ordinary axis corner balanced satisfy \(p=|\det(v_H^-,v_H^+)|\le1\). The theorem allows arbitrary primitive axial vectors, both angular momenta, and any finite number of rods on either side. Together with the published geometry-to-data and horizon-topology results, this excludes regular \(L(p,q)\) horizons with \(p\ge2\) in the five-dimensional asymptotically flat, stationary, biaxisymmetric vacuum class specified in the statement. [Precise hypotheses and geometric inputs](notes/general-conjecture.md) · [End-to-end Lean theorem](lean/BlackLens/GeneralSingleHorizon.lean)
 
-| Finite axes | Present status |
-|---|---|
-| Zero | Index one follows from the asymptotic axial basis. |
-| One | Four-rod identity and Lean exclude balance for every nonzero winding; the balanced ring has index zero. [Four rods](notes/statement.md) |
-| Two | Original-matrix Lean theorems cover both same-side orientations and the split order, provisional: awaiting user review. [Five rods](notes/five-rod-split-lens.md) |
-| Arbitrarily many | Exact, independently reviewed corner products hold on either side and determine both residues at balance. Balancing a populated side requires a nonzero corresponding spin. Two separately reviewed original-matrix inequalities now imply the full bound. [Corner products](notes/general-corner-products.md) · [Exterior spin bound](notes/general-exterior-spin.md) |
+**Proof.** On each side let \(\rho_L,\rho_R\) be the product of the upper-to-lower residue magnitude ratios at ordinary corners, in physical left-to-right order. Principal minors of the two exterior Gram matrices bound the endpoint residues. On the horizon, interpolation gives one positive determinant-one form for the two independent neighboring axial vectors. Each squared norm is at most \(\sqrt{\rho_R/\rho_L}\). For parallel neighbors rescaling along their common line gives the same bound. Consequently
+\[
+               p^2\le\rho_R/\rho_L .
+\]
+Full balance sets both products to one. For \(k>0\) finite axes and \(p\ge2\), at least one absolute normalized residue mismatch is at least \(\tanh(\log(p)/k)\). The four-rod winding term is \(p^2=n^2\), and the split five-rod quadratic-form bound is the corresponding two-vector bound at \(k=2\). An initial mixed-minor estimate diverged on Myers–Perry near extremality. Adding the exterior time rows and using the horizon determinant gives the uniform bound. [Integrated proof](notes/general-index-theorem.md) · [Exterior induction](notes/general-index-form.md) · [Horizon form](notes/general-horizon-form.md)
 
-**Mechanism.** Let p be the absolute determinant of the two horizon-adjacent vectors. The products ρᴸ and ρᴿ multiply the ordinary upper-to-lower residue ratios on the two sides. For independent horizon generators the native horizon angular matrix gives one positive determinant-one form bounding both. Dependent generators admit such a form by rescaling along their common direction. Two principal minors formed from the axes and exterior time rows bound the endpoint weights in that form. Together they give **p² ≤ ρᴿ/ρᴸ**. Full balance makes this ratio one. With k finite axes and p ≥ 2, at least one absolute normalized residue mismatch is at least tanh(log(p)/k), including on sequences approaching extremality. Lean derives all pole identities from the signed original transfers. [End-to-end Lean theorem](lean/BlackLens/GeneralSingleHorizon.lean) · [Integrated proof](notes/general-index-theorem.md) · [Angular form](notes/general-horizon-form.md) · [Gram minors](notes/general-index-form.md)
+**Corner law and exact controls.** At an ordinary corner at distance \(s\) from the horizon, the product of the two positive doubled residue magnitudes is \(\det(v_i,v_{i+1})^2P(s)\), with \(P(s)\ge 1+1/s\) strictly decreasing outwards on each side. At a locally balanced admissible corner both magnitudes are \(\sqrt{P(s)}\). Rational six- and seven-rod examples have individual balanced corners. One seven-rod example gives successive equal pairs of magnitudes \(2\) and \(3/2\). Separate, non-coordinate mixed-side controls at indices two and three satisfy both unbalanced inequalities by exact number-field arithmetic. The balanced index-zero black ring passes the original system, and rotating Myers–Perry attains equality at index one. [Corner products](notes/general-corner-products.md) · [Rational controls](notes/general-balanced-corner-controls.md) · [Mixed lens controls](notes/general-mixed-controls.md)
 
-**Controls and search.** The index-zero balanced ring passes. Rotating two-spin Myers–Perry attains equality at index one. Six- and seven-rod rational controls verify the corner products, endpoint scales and both inequalities. In additional non-coordinate, mixed-side controls, exact number-field computations give \(4<P<11<50<\rho_R/\rho_L\) for six rods and \(9<P<26<138<\rho_R/\rho_L\) for seven, where \(P=D_+H_-R_-H_+\). All 3,672 numerical trials completed over 18 diagrams with indices 2 through 13 and horizon lengths at least 0.08. None met the discovery threshold. The 981 signed double-spin stage records passed the numerical open-rod checks. The smallest observed maxima of the absolute relative gaps were 0.5247341820 at six rods and 0.5875897933 at seven rods, both at index two. [Exact mixed controls](notes/general-mixed-controls.md) · [Exact system](scripts/general_rod_system.py) · [Search protocol](notes/general-search.md)
+**Numerical counterexample search.** All 3,672 trials on 18 six- and seven-rod diagrams completed, with sampled indices \(2,3,4,5,7,8,13\) and \(\lambda_H\ge0.08\). No trial triggered the discovery rule. The smallest observed maximum absolute relative gap was 0.5247341820 for six rods and 0.5875897933 for seven, both at index two. All 981 signed two-spin stage records passed numerical tests over every open rod. Independent Sturm checks on rationalized coordinates confirmed the open-rod signs at all 18 diagram minima. Of 14,688 fits, 3,812 reached their iteration limit. [Search protocol, individual diagrams and reproduction](notes/general-search.md)
 
-The general investigation began at 13:42 UTC on branch `two-spin-2026-11-28`, after the preceding item was committed in `d6218f2`. The original 12:05:01 UTC start and 22:05:01 UTC stop time apply. [Prior run and commits](REPORT-2026-11-28-two-spin.md)
+**Verification and review.** The full Lean build passed in 3,436 jobs. All six main statements and both local balance laws use only `propext`, `Classical.choice` and `Quot.sound`. The independent five-rod reconstruction passed. Fresh reviews checked the proof, the exported theorem and the physical assumptions. For user review, start with inequalities (2) and (3) in the proof and the geometric corollary in the statement. [Two inequalities](notes/general-index-theorem.md) · [Source assumptions](notes/general-conjecture.md) · [Local balance in Lean](lean/BlackLens/GeneralCornerPressureProduct.lean)
 
+**Commits.** Branch `two-spin-2026-11-28` contains the preceding item at `d6218f2`, the general statement at `68ed488`, reviewed proof at `d5835fc`, numerical survey at `02d4db5`, end-to-end Lean theorem at `11d972e`, geometric source check at `fb9a81a`, partial-balance controls at `8ad670b` and local pressure laws at `bd89f87`. The redirected queue finished before the 22:05:01 UTC stop time. [Earlier run](REPORT-2026-11-28-two-spin.md) · [Research log](log/2026-11-28.md)
 
-| Task | Wall window through 14:07 UTC | Uncached input | Output | Total including cached input |
-|---|---|---:|---:|---:|
-| Direction, synthesis and full review | 13:42–14:07 | 247,615 | 96,103 | 24,365,990 |
-| Exterior Gram argument and Lean | 13:42–14:07 | 148,746 | 91,772 | 24,963,846 |
-| Horizon argument and Lean | 13:42–14:07 | 125,023 | 32,839 | 5,155,366 |
-| General raw system and corner products | 13:42–14:07 | 127,318 | 70,359 | 12,717,613 |
-| Numerical search and controls | 13:42–14:07 | 58,406 | 24,164 | 4,702,730 |
-| **General work to checkpoint** | **25 minutes elapsed** | **707,108** | **315,237** | **71,905,545** |
+| Task | Wall time | Uncached input | Output | Total including cached input |
+|---|---:|---:|---:|---:|
+| Direction, integrated proof and reviews | 41m 00s | 592,521 | 151,528 | 48,849,265 |
+| Exterior Gram estimates | 34m 09s | 202,721 | 108,867 | 28,260,388 |
+| Horizon interpolation | 25m 54s | 314,738 | 66,373 | 15,149,239 |
+| General transfers and corner pressures | 40m 35s | 233,000 | 118,101 | 25,359,741 |
+| Numerical survey and replay | 27m 35s | 98,965 | 33,206 | 5,553,483 |
+| Additional exact corner controls and review | 3m 05s | 54,412 | 11,892 | 2,174,336 |
+| **General work through 14:23:09 UTC** | **41m 09s elapsed** | **1,496,357** | **489,967** | **125,346,452** |
 
-Tasks overlap. Token counts use the repository's session counter. The search specialist's subsequent horizon formalization is charged to the horizon row.
+Task times span each group’s first and last recorded usage events and overlap. The counts start at the 13:42 UTC redirect. [Repository usage counter](scripts/token_usage.py)
