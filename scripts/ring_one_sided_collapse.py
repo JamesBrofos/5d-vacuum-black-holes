@@ -91,6 +91,9 @@ def native(model, check):
 
 
 def algebra():
+    h,S,Z,g=sp.symbols('h S Z g',positive=True)
+    D=Z*(1+S)+g
+    check_sympy((S*(1+Z)**2-Z*D).subs(Z,h+S)-(S+S*S-h*(h+g)-S*g))
     Q=sp.Rational
     assert Q(63,64)**2*Q(32,33)**2*(2/(1+Q(1,8192))-Q(1,32))>Q(25,16)
     assert Q(12*33,32**3)<Q(1,64)
