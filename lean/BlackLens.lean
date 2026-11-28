@@ -23,6 +23,7 @@ import BlackLens.FiveRodMatrices
 import BlackLens.FiveRodCornerSymmetry
 import BlackLens.FiveRodCornerMatrices
 import BlackLens.FiveRodCornerProducts
+import BlackLens.FiveRodCornerLimit
 import BlackLens.FiveRodReductionControls
 import BlackLens.FiveRodReductionCharges
 import BlackLens.FiveRodReductionFactors
@@ -34,6 +35,7 @@ import BlackLens.FiveRodSlice
 import BlackLens.FiveRodSliceElimination
 import BlackLens.FiveRodSliceSigns
 import BlackLens.FiveRodSliceWitness
+import BlackLens.FiveRodSliceWeights
 import BlackLens.FiveRodSpectral
 import BlackLens.FiveRodUpperPotentials
 
