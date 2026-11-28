@@ -370,6 +370,7 @@ import BlackLens.RingFirstTurnMoment
 import BlackLens.RingFirstTurnDiagonal
 import BlackLens.RingFirstTurnSpin
 import BlackLens.RingFirstTurnPressure
+import BlackLens.RingSplitPressureSpinScalars
 import BlackLens.RingFirstPivotFloor
 import BlackLens.RingTwoCornerSchur
 import BlackLens.RingTwoCornerBounds
@@ -387,6 +388,7 @@ import BlackLens.RingTerminalPressureSeparation
 
 import BlackLens.RingTerminalMassComparison
 import BlackLens.RingTerminalMassReduction
+import BlackLens.RingSplitPressureSectors
 /-!
 # Black lens study
 
