@@ -60,6 +60,10 @@ import BlackLens.FiveRodOneOuterMinor
 import BlackLens.FiveRodOneAxisRows
 import BlackLens.FiveRodRotatingSymmetry
 import BlackLens.FiveRodOneAxesObstruction
+import BlackLens.FiveRodWindingChart
+import BlackLens.FiveRodPositiveCoefficients
+import BlackLens.FiveRodPositiveJump
+import BlackLens.FiveRodPositiveWinding
 
 /-!
 # Black lens study

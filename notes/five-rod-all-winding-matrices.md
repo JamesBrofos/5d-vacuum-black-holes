@@ -47,3 +47,19 @@ The matrix expansion uses \(h=1-j_1\omega_1\) and divides only by nonzero length
 For the inner product, subtract \((d+1)/d\) from \(IJ\). The result is \(G_E(nT+Y)/(de)\). For the outer product, subtract \((s+1)/s\) from \(I'J'\). The result is \((Nq_Z+N_2Z)(s+1)((n-1)e-u)/(Zes^2)\). The two lower gauges and two last-pole skew hypotheses therefore supply the two residue products, the spatial skew equation and the two spatial gauges used in the earlier arguments. On joint balance take \(a=1/I, b=1/I'\). The products and signs give \(a^2=d/(1+d)\), \(b^2=s/(1+s)\) and \(0<a<b<1\). This is the bridge from the original matrices for the nonpositive certificate, and for the positive certificate once \(r_D^->0\) is included.
 
 At \(n=2,d=e=h=1,x=-1/2,t=0\), all spins, velocities and time jumps zero give both gauges, full symmetry and \(r_D^-=4,r_E^-=1/2,r_R^-=1/4\); this witnesses the strengthened hypotheses. At \(n=0\) and positive lengths the independent zero-winding elimination still applies. At \(n=0,e=0\) the balanced four-rod ring has \(a=b\) and the surviving corner balances. [Lean positive-length witness](../lean/BlackLens/FiveRodCornerControls.lean) · [Reduced ring control](five-rod-collision.md)
+
+## Exact integer replay of large coefficient tables
+
+A compact way to check an identity in three polynomial variables uses only natural arithmetic and univariate digit uniqueness. Split a signed integer arithmetic expression into the difference of two expressions with nonnegative coefficients by distributing signs at each product. For \(p,q\in\mathbb N[X]\) and \(B\ge2\), if \(p(1),q(1)<B\), their coefficients are base-\(B\) digits. Thus \(p(B)=q(B)\) implies \(p=q\), by successive quotient and remainder by \(B\).
+
+Apply the same argument iteratively to nested univariate polynomials. Choose \(B_1\) larger than the sum of both unsigned parts at \((1,1,1)\), then \(B_2\) larger than that sum at \((B_1,1,1)\), then \(B_3\) larger than it at \((B_1,B_2,1)\). Equality at \((B_1,B_2,B_3)\) first determines the coefficients in the third variable evaluated at \((B_1,B_2)\). To decode the next digit, the sum of the coefficients of \([X_3^i]p(B_1,X_2,X_3)\) in \(X_2\) is at most \(p(B_1,1,1)<B_2\). For the final digit the corresponding bound is \(p(1,1,1)<B_1\), and the same bounds hold for \(q\). Repeating the argument in the second and first variables proves the original formal identity. The same induction handles a fourth variable. This is an integer identity check with an explicit coefficient bound. Without that bound the conclusion fails, for example \(X=B\) at the single input \(B\).
+
+The signed hypotheses also hold inside the negative-winding range. At \(n=-1\) set all spins, velocities and time jumps to zero and take
+\[
+ (d,e,x,t)=(1/25,\,2/5,\,-1/75,\,1/10).
+\]
+The six lower gauge entries and all twelve spectral skew residues vanish. The eight endpoint residues, in rod order, are
+\[
+ (-16/39,\,-1/2,\,1/2,\,33/8,\,-39/16,\,8/3,\,-3,\,3/11).
+\]
+Thus all eight strict signs hold. The inner and outer raw gaps are \(-11/48\) and \(30/11\). These values follow by direct rational substitution in the original three-dimensional matrices.
