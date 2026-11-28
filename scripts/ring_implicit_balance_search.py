@@ -132,13 +132,13 @@ def objective(k,data,target):
 
 
 def fit(start,mode,iterations,edge=False,target_kind=None,extra_readout=None,
-        spin_range=None,horizon_range=None,fixed_ratio=None):
+        spin_range=None,horizon_range=None,fixed_ratio=None,job_factory=GaugeContinuation):
     name,source,key=start
     entry=json.loads(source.read_text())['models'][name]
     row=entry['best'][key]
     model=Diagram(name,tuple(map(tuple,entry['left'])),tuple(map(tuple,entry['right']))) if 'left' in entry else next(
         d for d in MODELS if d.name==name)
-    job=GaugeContinuation(model)
+    job=job_factory(model)
     m=job.kernel.m
     x=[arb(str(v)) for v in row['parameters']]
     initial_ratio=x[m+1]/x[m] if fixed_ratio is None else arb(str(fixed_ratio))
