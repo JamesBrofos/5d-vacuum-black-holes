@@ -80,7 +80,9 @@ def derivatives(job,y,params,readout=observables):
         # dy absolute; d(log length), d(log h), d(asinh(ratio/.05)).
         scale=(1 if i<n else values[i] if i<n+m+1 else (ratio**2+arb('.0025')).sqrt())
         jets=[arb_series([a,scale if i==j else 0]) for j,a in enumerate(values)]
-        data=job.kernel.evaluate(unpack(jets[:n],jets[n:n+m],*jets[-2:]))
+        packed=unpack(jets[:n],jets[n:n+m],*jets[-2:])
+        data=job.kernel.evaluate(packed)
+        data['omega1']=packed[m+2]
         cols.append([f[1] for f in [*data['gauges'][0],*readout(job.kernel,data)]])
     A=arb_mat(cols[:n]).transpose()
     B=arb_mat(cols[n:]).transpose()
@@ -129,7 +131,8 @@ def objective(k,data,target):
     return np.array([float(values[i]) for i in indices]), np.eye(k.m)[indices]
 
 
-def fit(start,mode,iterations,edge=False,target_kind=None):
+def fit(start,mode,iterations,edge=False,target_kind=None,extra_readout=None,
+        spin_range=None,horizon_range=None):
     name,source,key=start
     entry=json.loads(source.read_text())['models'][name]
     row=entry['best'][key]
@@ -142,16 +145,23 @@ def fit(start,mode,iterations,edge=False,target_kind=None):
     y,d,raw,gaps,signs=job.correct([x[m],x[m+3],*x[m+4:]],params)
     accepted=[]
     trust=.4
+    def cost(data):
+        if extra_readout is None:
+            return objective(job.kernel,data,target_kind)
+        values=np.array(list(map(float,extra_readout(job.kernel,data))))
+        return values,np.eye(len(values))
     for it in range(iterations+1):
         assert signs and all(abs(v)<arb('1e-26') for v in d['skew'][0].flat)
         ell,h,ratio=params
         params_float=np.r_[np.log(list(map(float,ell))),np.log(float(h)),np.arcsinh(float(ratio)/.05)]
-        gap,linear=objective(job.kernel,d,target_kind)
+        gap,linear=cost(d)
         loss=float(gap@gap)
         accepted.append(summary(y,params,raw,gaps))
         if it==iterations or (target_kind is not None and loss<1e-20):
             break
-        if isinstance(target_kind,str) and target_kind.startswith('terminal guards '):
+        if extra_readout is not None:
+            readout=extra_readout
+        elif isinstance(target_kind,str) and target_kind.startswith('terminal guards '):
             readout=terminal_time_margins if 'time' in target_kind else terminal_margins
         else:
             readout=observables
@@ -162,6 +172,10 @@ def fit(start,mode,iterations,edge=False,target_kind=None):
         rhs=np.r_[-gap,np.zeros(m+2)]
         lower=np.r_[np.full(m,np.log(1e-28 if edge else 1e-12)),np.log(1e-12 if edge else 1e-7),-6.]
         upper=np.r_[np.full(m,np.log(12.)),np.log(.13 if model.left else .06245),6.]
+        if spin_range is not None:
+            lower[-1],upper[-1]=np.arcsinh(np.array(spin_range)/.05)
+        if horizon_range is not None:
+            lower[m],upper[m]=np.log(horizon_range)
         lb=np.maximum(-trust,lower-params_float)
         ub=np.minimum(trust,upper-params_float)
         if mode=='fixed horizon':
@@ -186,7 +200,7 @@ def fit(start,mode,iterations,edge=False,target_kind=None):
             except (ValueError,ArithmeticError,ZeroDivisionError):
                 job.stats['backtracks']+=1
                 continue
-            vals=objective(job.kernel,dn,target_kind)[0] if sn else None
+            vals=cost(dn)[0] if sn else None
             threshold=1e-15*max(1,loss) if target_kind is None else 1e-14*loss
             if sn and float(vals@vals)<loss-threshold:
                 try:

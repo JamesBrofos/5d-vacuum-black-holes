@@ -85,7 +85,9 @@ def fit(key, source, varying_h, raw_objective, iterations):
     y = [x[k.m], x[k.m+3], *x[k.m+4:]]
     u = [*(v.log() for v in x[:k.m]), arb(row['h']).log(), (x[k.m+1]/(arb('.05')*x[k.m])).asinh()]
     n = len(y)
-    num = n+2
+    constraints=len(pair)
+    assert k.m==constraints+1
+    num = n+constraints
     modes = [i for i in range(len(u)) if varying_h or i != k.m]
     def tangent(y,u):
         J = jacobian(job,y,u,pair,raw_objective,range(n+len(u)))
@@ -95,9 +97,9 @@ def fit(key, source, varying_h, raw_objective, iterations):
         gy = arb_mat([[J[i,j] for j in range(n)] for i in range(n,num+1)])
         gu = arb_mat([[J[i,n+j] for j in range(len(u))] for i in range(n,num+1)])
         D = gu + gy*T
-        slope = np.array([[float(D[i,j]) for j in modes] for i in range(3)])
-        # Local chart for the two corrected lengths/spin coordinates.
-        cols = max(combinations(range(len(modes)),2),key=lambda c:abs(np.linalg.det(slope[:2,c])))
+        slope = np.array([[float(D[i,j]) for j in modes] for i in range(k.m)])
+        cols = max(combinations(range(len(modes)),constraints),
+                   key=lambda c:abs(np.linalg.det(slope[:constraints,c])))
         return T, slope, [modes[i] for i in cols]
     _,_,dep = tangent(y,u)
     y,u,raw,gaps = correct(job,y,u,pair,dep)
@@ -107,9 +109,10 @@ def fit(key, source, varying_h, raw_objective, iterations):
     start = summary(y,parameters(u),raw,gaps)
     for it in range(iterations+1):
         T,slope,dep = tangent(y,u)
-        # Orthogonal projection onto the tangent space of both partial balances.
-        g = slope[2]
-        direction = g - slope[:2].T @ np.linalg.lstsq(slope[:2].T,g,rcond=1e-13)[0]
+        # Orthogonal projection onto the tangent space of the partial balances.
+        g = slope[-1]
+        normal=slope[:constraints].T
+        direction = g - normal @ np.linalg.lstsq(normal,g,rcond=1e-13)[0]
         grad = np.linalg.norm(direction)
         v = float(raw[remain] if raw_objective else gaps[remain])
         seed = summary(y,parameters(u),raw,gaps)

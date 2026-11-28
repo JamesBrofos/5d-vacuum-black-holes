@@ -19,7 +19,8 @@ def certify(d):
     row=d['best']['closest']
     target=d['target_kind']
     mixed=isinstance(target,str) and target.startswith('corner and product ')
-    count=1 if target=='residue product' else 2 if mixed else len(target)
+    dual=target=='two projected exterior masses'
+    count=1 if target=='residue product' else 2 if mixed or dual else len(target)
     model=Diagram('one-sided exact partial balance',tuple(map(tuple,d['left'])),tuple(map(tuple,d['right'])))
     job=GaugeContinuation(model)
     k=job.kernel
@@ -31,10 +32,15 @@ def certify(d):
     n=len(y)
     params=(geom[:m],h,geom[-1])
     # Choose independent geometry coordinates using a conditioned midpoint minor.
-    _,J=derivatives(job,y,params)
-    d0=job.evaluate(y,params)[0]
-    linear=objective(k,d0,target)[1]
-    J=linear@J[:,[*range(m),m+1]]
+    if dual:
+        from ring_dual_spin_search import dual_values
+        _,J=derivatives(job,y,params,lambda model,data:dual_values(model,data)[:2])
+        J=J[:,[*range(m),m+1]]
+    else:
+        _,J=derivatives(job,y,params)
+        d0=job.evaluate(y,params)[0]
+        linear=objective(k,d0,target)[1]
+        J=linear@J[:,[*range(m),m+1]]
     free=max(combinations(range(m+1),count),key=lambda c:abs(np.linalg.det(J[:,c])))
     dim=n+count
     center=[*y,*(geom[i] for i in free)]
@@ -44,11 +50,15 @@ def certify(d):
             coords[i]=v
         p=coords[:m],h,coords[-1]
         if jet:
-            data=k.evaluate(unpack(z[:n],*p))
+            x=unpack(z[:n],*p)
+            data=k.evaluate(x)
+            data['omega1']=x[m+2]
         else:
             data=job.evaluate(z[:n],p)[0]
         r=data['residues'][0]
-        if mixed:
+        if dual:
+            extra=dual_values(k,data)[:2]
+        elif mixed:
             i=k.corners[int(target.rsplit(' ',1)[1])]
             others=[j for j in k.corners if j!=i]
             extra=[r[2*i]+r[2*i+1],
@@ -81,6 +91,8 @@ def certify(d):
         assert norm<arb(1)/2 and abs(corr[i,0])+radius*norm<radius
     data,values=evaluate(box)
     assert all(v.contains(0) for v in values)
+    if dual:
+        assert 1-data['omega1']**2>0
     final_geom=geom.copy()
     for i,v in zip(free,box[n:]):
         final_geom[i]=v
@@ -93,7 +105,7 @@ def certify(d):
     if mixed:
         single=int(target.rsplit(' ',1)[1])
         assert all(abs(g)>arb('1e-10') for j,g in enumerate(gaps) if j!=single)
-    elif target=='residue product':
+    elif dual or target=='residue product':
         assert all(abs(g)>arb('.00001') for g in gaps)
     else:
         assert all(abs(g)>arb('1e-10') for j,g in enumerate(gaps) if j not in target)
