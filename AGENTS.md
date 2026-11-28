@@ -40,6 +40,11 @@ Use the highest reasoning effort for proposing and reviewing mathematics, and a 
 - **Stop if a regular solution appears.** If numerics find a candidate with C = 0 satisfying the equations and endpoint inequalities, stop the search. Verify the candidate with interval arithmetic and check the full signature conditions (17)–(18) before reporting it. Verify the axis determinant is negative throughout each open axis rod, including the semi-infinite rods, and the horizon determinant is positive throughout the open horizon rod.
 - **Stop at the end of each step.** When a step is done or over budget, the director updates `STATE.md` and reports to the user instead of starting the next step.
 
+## Environment
+
+- If reading or writing anything under `~/Desktop` fails with "Operation not permitted", macOS has revoked the terminal's Desktop access. Run `tccutil reset SystemPolicyDesktopFolder com.mitchellh.ghostty` (the user has authorized this), then retry.
+- If the user starts a session with a brief in `briefs/`, follow it. Where the brief conflicts with this file, the brief wins.
+
 ## Tools
 
 - **Python:** `uv run python scripts/<name>.py`. The environment has sympy, python-flint (fast exact polynomials and resultants), mpmath, numpy and scipy. Add packages with `uv add <package>`.
