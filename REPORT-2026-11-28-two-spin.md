@@ -11,3 +11,5 @@
 The previous survey reached outer balance only at winding one, with smallest sampled `abs(b_DE)` of .020745. Other windings have no sample in this table. [Surface data and coverage](notes/five-rod-surface-map.md)
 
 **Current work.** A tests the joint discriminant and lower gauge on lens data starting at winding two. B studies the extremal neighborhood and the winding-zero and winding-one interiors. C ports the all-winding singly spinning obstruction to Lean. [Run brief](briefs/2026-11-28-two-spin.md)
+
+**C · Exact computation, independently reviewed.** An explicit winding-two point in ℚ(√55) satisfies both corner balances and every matrix hypothesis of the winding-one theorem with winding replaced by two. It violates the lower D and left axis signs and full spectral symmetry. The requested all-integer implication with those exact hypotheses is false. The matrix bridge for a corrected theorem retains the lower D sign at winding two and above. [Counterexample and bridge](notes/five-rod-all-winding-matrices.md)
