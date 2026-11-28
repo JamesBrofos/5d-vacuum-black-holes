@@ -47,3 +47,14 @@ Their minimum is a lower bound everywhere since the basis is nonnegative and sum
 Thus the native necessary inequality (1) is impossible. The computation uses no lower bound on \(\mu\), no division by \(u\) on the rectangle, and no limiting approximation. [Exact checker](../scripts/ring_weighted_terminal_polynomial.py)
 
 A separate calculation evaluates both weighted sums and their mixed first moment directly from the native residue matrices before imposing balance. They agree with the corresponding endpoint formulas on three exact static chains with six, eight and ten rods, and on five interval-certified rotating chains with six or seven rods. Both seven-rod controls have strictly positive Cauchy slack. The ordinary four-rod black ring has one finite axis and hence has no terminal triple of ordinary axes to which this comparison applies. [Native matrix check](../scripts/ring_weighted_terminal_native.py)
+
+## Removing the terminal bound q > 2
+
+The same scalar contradiction holds on the larger physical region \(0<L<1,\ 0\le u\le L^2\). This avoids using the angular part of the bound \(q>2\) in a native proof. On \(1/4\le L\le1\) the whole rectangle \(0\le u\le1\) works again. Substituting \(L=(1+3t)/4\) in the same calculation gives a Bernstein lower bound \(35/32\) for \(H\) and a lower bound \(488215/46137344\) for \(K\) on its four quarters.
+
+On \(0<L\le1/4\), put \(a=N/A\) and take \(0\le u\le L^2\). Then \(A-E=L-u\ge0\), so \(N/A-N/E\le0\). Also \(J\le L+u\le5L/4\), \(N^2\le1\), and the right side of (2) is at most \(LJu\le(5/4)L^4\). The left side instead satisfies
+\[
+ 1-\sqrt a=\frac{1-a}{1+\sqrt a}
+ = \frac{L(1+u)}{A(1+\sqrt a)}\ge\frac{L}{2(1+L)}\ge\frac{2L}{5}.
+\]
+Here \(A\le1+L\), \(0\le a<1\), and \((5/4)L^4\le (5/64)L^2 < (4/25)L^2\). Alternatively substitute \(u=L^2 v\) over the whole unit square in \((L,v)\). The exact Bernstein minima for \(H\) and \(K/L^2\) are \(4\) and \(147/704\), the latter after midpoint subdivision. The polynomial \(K\) vanishes to order two at \(L=0\), outside the physical region.

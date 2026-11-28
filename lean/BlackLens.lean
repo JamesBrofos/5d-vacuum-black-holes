@@ -325,10 +325,14 @@ import BlackLens.RingWeightedAngularFactor
 import BlackLens.RingShiftedExteriorMass
 import BlackLens.RingWeightedTerminalSources
 import BlackLens.RingWeightedTerminalCauchy
+import BlackLens.RingTerminalLengthEnvelope
+import BlackLens.RingFirstTerminalBudget
 import BlackLens.RingSixPressureReadings
 import BlackLens.RingSixJumpBound
 import BlackLens.RingTerminalPressureSeparation
 
+import BlackLens.RingTerminalMassComparison
+import BlackLens.RingTerminalMassReduction
 /-!
 # Black lens study
 

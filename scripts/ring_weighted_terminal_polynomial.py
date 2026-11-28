@@ -39,27 +39,28 @@ def lower_on_grid(poly,depth):
     return min(min(map(min,box)) for box in boxes)
 
 
-def main():
-    t,u=sp.symbols("t u")
-    L=(1+t)/2
+def compare(L, u, coordinates, factor, expected):
     N=1-u
     A=1+L-(1-L)*u
     E=1+L*u
     J=L+(1-L)*u
-    # Common denominator is 2*A*E, positive on the closed rectangle.
     B=2*L**2*J*N*(E-A)+L*J*u*(1+N*N)*A*E
     H=2*E*(A+N)-B
-    K=H*H-16*N*A*E*E
-    for name,P in (("H",H),("K",K)):
-        poly=sp.Poly(P,t,u,domain=sp.QQ)
-        for depth in range(5):
-            low=lower_on_grid(poly,depth)
-            if low>0:
-                print(name,'degrees',poly.degree_list(),'boxes',4**depth,'minimum coefficient',low)
-                break
-        else:
-            raise AssertionError('The prescribed rational grid failed to certify positivity.')
+    K=sp.cancel((H*H-16*N*A*E*E)/factor)
+    for name,P,depth,target in (("H",H,0,expected[0]),("normalized K",K,1,expected[1])):
+        poly=sp.Poly(P,*coordinates,domain=sp.QQ)
+        low=lower_on_grid(poly,depth)
+        assert low==target and low>0
+        print(name,"degrees",poly.degree_list(),"boxes",4**depth,"minimum coefficient",low)
 
 
-if __name__=='__main__':
+def main():
+    t,u=sp.symbols("t u")
+    rectangle=(t,u)
+    compare((1+t)/2,u,rectangle,1,(Fraction(9,4),Fraction(147,704)))
+    compare((1+3*t)/4,u,rectangle,1,(Fraction(35,32),Fraction(488215,46137344)))
+    compare(t,t*t*u,rectangle,t*t,(Fraction(4),Fraction(147,704)))
+
+
+if __name__=="__main__":
     main()
