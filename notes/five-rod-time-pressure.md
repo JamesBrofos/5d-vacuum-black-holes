@@ -1,6 +1,6 @@
 # The left time skew and the two corner products
 
-**Exact computation, submitted for review.** Set \(h=\lambda_H,d=\lambda_D,e=\lambda_E\) and \(f_0^L=\omega_2-f_0^D-f_0^E\). At the horizon's left endpoint let \(S_{1,02}\) be the time–space skew residue of \(C_0Q\) in the doubled coordinate \(y=2k\), with indices starting at zero for matrix entries. The unreduced first-pole identity is
+**Exact computation, independently reviewed.** Set \(h=\lambda_H,d=\lambda_D,e=\lambda_E\) and \(f_0^L=\omega_2-f_0^D-f_0^E\). At the horizon's left endpoint let \(S_{1,02}\) be the time–space skew residue of \(C_0Q\) in the doubled coordinate \(y=2k\), with indices starting at zero for matrix entries. The unreduced first-pole identity is
 \[
  h S_{1,02}=-j_2-2h r_L^+ f_0^L .
 \]
