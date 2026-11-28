@@ -188,6 +188,12 @@ import BlackLens.GeneralCornerProduct
 import BlackLens.GeneralTransferMass
 import BlackLens.GeneralTransferHorizonPoles
 import BlackLens.GeneralTransferRotatingWitness
+import BlackLens.GeneralGramPaths
+import BlackLens.GeneralGramRodSum
+import BlackLens.GeneralGramMixedEntries
+import BlackLens.GeneralGramAxialLimits
+import BlackLens.GeneralGramPhysicalRows
+import BlackLens.GeneralGramOriginal
 
 /-!
 # Black lens study
