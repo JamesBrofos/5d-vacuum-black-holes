@@ -1,25 +1,17 @@
-# Study state
+# Single-horizon classification
 
-**Updated 16:52 UTC on 28 November 2026.** Working branch `bubbles`, based on local main at `e85e771`. The sphere write-up was delivered separately. [Study report](REPORT-2026-11-28-bubbles.md) · [Signed rod system](notes/general-conjecture.md) · [Geometric inputs](notes/trust-boundary.md)
+Updated 2026-11-28 at 23:02 UTC. The split-ring brief finished at step D. The follow-up addresses the two-spin comparison exterior and the passage from an arbitrary balanced four-rod datum to the physical ring chart. [Brief](briefs/2026-11-28-split-rings.md) · [Dated run report](REPORT-2026-11-28-split.md) · [One-page proof sketch](classification-summary.pdf) · [Results](RESULTS.md)
 
-| Assignment | Completed in this step |
-| --- | --- |
-| Sphere | Reviewed strictness, equality and controls. Identified the physical comparison data and separated rotating and static uniqueness. |
-| Five-rod ring | Closed the remaining unequal-length split case with arbitrary spins, at every positive horizon length. |
-| General ring | Derived exterior-corner restrictions for arbitrary split lists, the horizon-length exclusion for every placement with two or more axes, and the remote angular residue identity. |
-| Numerical search | Continued unequal two-spin split rings down to \(h=1/256000\), monitoring both absolute and relative balance. Two saved controls have interval enclosures. |
-| Director | Independent proof reviews complete. Full Lean build passed in 3,627 jobs. |
+## Rod diagrams
 
-## Results
+From the signed spectrum, primitive angular lattice and ordinary corner balances, Lean proves that one nondegenerate horizon has either the three-rod spherical diagram or a four-rod ring in either order. The horizon-neighbor determinant is at most one and is strictly smaller with a finite axis. One-sided balance forces exactly one finite axis. On a split diagram the projected horizon spin excludes a singleton on the side with smaller outer doubled residue. Theorem S excludes every larger count there, for arbitrary spin and arbitrary populated opposite list. [Diagram classification](lean/BlackLens/RingFullClassification.lean) · [Theorem S](lean/BlackLens/RingTheoremS.lean)
 
-A spherical horizon has only the two exterior axes, and its exterior in the published uniqueness class is Myers–Perry. The conditional Lean corollary matches the physical horizon interval and both signed momenta. Its axiom report contains only `propext`, `Classical.choice` and `Quot.sound`. [Sphere classification](notes/sphere-classification.md) · [Lean statement](lean/BlackLens/SphereClassification.lean)
+## Four-rod parameters and physical comparison
 
-All five-rod rings fail simultaneous balance. For a split diagram the two nonzero outer slopes give incompatible bounds for the product of the balanced residues. The four-rod balanced ring at \(h=3/7\) remains the control. [Five-rod split proof](notes/split-ring-closure.md) · [Same-side estimate](notes/bubble-five-rod.md)
+The signed, balanced native singleton yields LT (251)–(252), a positive denominator and the balance equation at the finite corner for any valid complementary frame. Their inversion assigns a singly or doubly spinning ring parameter with the measured lengths and both signed momenta. Restoring the physical mass scale works in either rod order and for either primitive representative. The resulting exterior implication needs the actual comparator invariants, the published geometric reduction and exterior uniqueness. The arbitrary ring's membership in the parameter chart is now a derived fact. [Native extraction](lean/BlackLens/RingFourRodNativeEquations.lean) · [Chart inversion](lean/BlackLens/RingFourRodChartInverse.lean) · [Physical exterior theorem](lean/BlackLens/RingFourRodPhysicalData.lean)
 
-For an arbitrary ring with two or more finite axes, full balance requires \(h<1-\sqrt3/2\). For a split chain the exterior residues differ by more than one. The smaller residue must occur on the side with zero outer slope and total finite length exceeding the other side's total by more than \(h\). For a one-sided chain terminal balance forces zero slope and full balance requires \(h<1/16\) and a length-dependent spin bound. These are reviewed hand proofs with exact checks. [Outer corners](notes/split-ring-outer-corners.md) · [All placements, spin and angular bounds](notes/ring-horizon-residues.md)
+The standard open doubly spinning Pomeransky–Sen'kov exterior admits stationary time as a Cauchy temporal function. An exact factorization controls causal speeds at the whole outer horizon, and asymptotic flatness controls escape to infinity. A separate spacelike graph meets the future horizon in a compact cross section. This is an independently agent-reviewed geometric proof outside Lean. The source audit traces the positive chamber explicitly matched in LT §5.6, all angular signs, the two orders and the one-spin boundary. [Cauchy proof](notes/ps-exterior-cauchy.md) · [Citation audit](notes/citation-audit.md#pomeranskysenkov-comparison-in-lt-56)
 
-The 61,922-evaluation near-extremal survey produced no discovery. Of 1,248 continuation stages, 508 were signed, length-eligible and passed the open-rod tests. Interval controls certify isolated six-gauge roots, nonzero corner gaps and all open-rod signs, with the full symmetry residual enclosed below \(10^{-40}\). [Search and limitations](notes/split-ring-near-extremal.md)
+## Verification and handoff
 
-## Open case
-
-Three or more finite axes at small positive \(h\). For the surviving split ordering the outer scalar constraints admit a rational point. The interior corners and transported residues must still be imposed. One-sided chains returning to the opposite exterior generator also remain open. The exactly extremal horizon lies outside the positive-length system.
+The comparison checks recover Tangherlini, singly and doubly rotating Myers–Perry, both Emparan–Reall branches and the open Pomeransky–Sen'kov family. At equal mass and momenta the spherical, thin-ring and fat-ring exteriors can have different horizon lengths. The 3,812-job Lean build and four exact checkers passed. The complete classification is provisional pending independent human review. The highest-priority review targets are the geometric hypotheses, the all-count split obstruction and the extension of the Cauchy argument to the axes and horizon. [Hypotheses](notes/trust-boundary.md) · [Exact metric and horizon calculations](scripts/check_known_exterior_families.py) · [Reviewed split proof](notes/ring-split-all-pressure-review.md)

@@ -1,0 +1,21 @@
+# Search along the native lower-gauge equations
+
+We varied the finite lengths, normalized horizon length \(h\) and spin ratio \(j_2/j_1\), keeping the complete native lower-gauge equations satisfied to high precision at accepted iterates. The six-rod one-sided survivor has ordered finite directions \(L,(1,1),L\). Its best point in a further 360-step descent has \(h=3.23468024\times10^{-5}\) and lengths \((1.08771324\times10^{-9},1.12426787\times10^{-5},1.13029736\times10^{-7})\). There is an interval-certified native solution at those chart coordinates. The three relative gaps at its exact root are respectively
+\[
+ (0.000132229412996204,\;0.00613683528586498,\;0.00634423111000040)
+\]
+to within \(10^{-16}\) in each coordinate. The corresponding numerical raw gaps, in the undoubled residue normalization, are \((4.15673611,1.88036959,1.93409034)\). The relative gaps decrease while both positive corner magnitudes grow. The data do not establish an extremal family with gaps tending to zero. [Edge data](../data/ring-implicit-edge-search.json) · [Fixed-ratio edge test](ring-gauge-continuation.md)
+
+## Charts and search coverage
+
+Write \(F(y,u)=0\) for the \(2m+2\) lower-gauge equations, \(y=(j_1,\omega_2,\text{finite jumps})\), and \(u=(\log \ell_1,\ldots,\log\ell_m,\log h,\operatorname{arsinh}(20j_2/j_1))\). The relative gaps \(G_i\) are each the difference of the two positive corner magnitudes divided by their sum. First-order Arb polynomial arithmetic at 512 bits gives the tangent derivative
+\[
+       D_uG=G_u-G_y F_y^{-1}F_u.
+\]
+Gauss–Newton descent of \(\sum G_i^2\) computes a direction in these coordinates. The linear subproblem uses floating point. The new native unknowns are predicted by \(-F_y^{-1}F_u\,du\) and corrected at fixed new coordinates by 512-bit Newton iteration. All accepted iterates satisfy the strict Bernstein tests for the determinant signs on all open rods. The discovery test also runs on every real predictor and line-search trial. It requires positive lengths, the endpoint signs, pole skew at most \(10^{-8}\), and either every absolute raw gap or every absolute relative gap at most \(10^{-8}\). [Implementation and seeds](../scripts/ring_implicit_balance_search.py)
+
+The initial survey uses two one-sided six-rod seeds, the two surviving one-sided seven-rod layouts, two six-rod split layouts and two seven-rod split layouts. Each seed contributes one fixed-\(h\) and one variable-\(h\) run, capped at 70 steps. The fixed horizon sizes range from \(0.00006\) to \(0.075\). The chart permits \(|\operatorname{arsinh}((j_2/j_1)/0.05)|\le6\). In this run \(10^{-12}\le\ell_i\le12\), \(h\ge 10^{-7}\); the logarithmic coordinates, regularization, cap and seed choices restrict its reach. The separate 360-step six-rod run relaxes the lower length and horizon bounds. Its 8,923 monitored evaluations had 370 rejected steps, with no discovery trigger. [Initial survey](../data/ring-implicit-balance-search.json)
+
+Run `uv run python scripts/ring_implicit_balance_search.py` followed by `uv run python scripts/ring_implicit_balance_search.py --resume-edge --iterations 360`. The interval replay is `uv run python scripts/ring_gauge_interval.py --source data/ring-implicit-edge-search.json --diagram '0-0-one3-free horizon-free horizon' --key closest`. For the earlier six-rod point with \(h=0.0003290840784\) and maximum relative gap \(0.02124852\), use `--source data/ring-implicit-balance-search.json --diagram '0-one3-free horizon' --key closest`. The contractions use radius \(10^{-70}\), full open-rod signs and nonsingular chart Jacobians. [Interval checker](../scripts/ring_gauge_interval.py) · [Why exact lower gauges give spectral symmetry](inverse-symmetry-lower-gauges.md)
+
+All 16 initial runs completed. They produced 66,299 monitored evaluations, 2,343 rejected steps and 1,136 recorded signed iterates including the 16 starting states; none triggered the discovery threshold. The smallest maximum relative gap in the fixed/free runs respectively was 0.21356/0.02125 on the first one-sided six-rod seed, 0.12469/0.04499 on the coordinate seven-rod layout, and 0.22925/0.02305 on the winding seven-rod layout. Across the four split layouts every closest recorded maximum relative gap exceeded 0.52. Minimizing the sum of squared relative gaps need not minimize their maximum or the raw residuals.

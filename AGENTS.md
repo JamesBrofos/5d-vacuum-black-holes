@@ -1,6 +1,6 @@
 # Instructions for agents
 
-This folder holds a study that tries to prove, with a Lean-checked argument, that regular vacuum black lenses do not exist (Lucietti and Tomlinson's conjecture). The user starts it with "Read AGENTS.md and STATE.md, then execute," and stops it with "Pause the study."
+This study classifies balanced single-horizon rod diagrams for five-dimensional stationary biaxial vacuum black holes and investigates the geometric hypotheses that identify their exteriors. It began with Lucietti and Tomlinson's black-lens conjecture. The user starts it with "Read AGENTS.md and STATE.md, then execute," and stops it with "Pause the study."
 
 ## Files
 

@@ -1,0 +1,36 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype}
+\usepackage[letterpaper,margin=0.82in]{geometry}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{20364D}
+\usepackage[colorlinks=true,urlcolor=ink,pdftitle={Balanced rod diagrams for five-dimensional vacuum black holes}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\smallskip{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
+\begin{document}
+{\LARGE\sffamily\bfseries Which five-dimensional vacuum black holes\\
+can have one nondegenerate horizon?\par}
+\smallskip
+{\sffamily Proof sketch \enspace $\cdot$ \enspace 28 November 2026}
+
+\textbf{Result.} A balanced, signed, mass-normalized rod diagram with admissible axial lattice has exactly one of two shapes, a three-rod sphere or a four-rod ring. Given the geometric reduction, physical data of the explicit metrics and exterior uniqueness this identifies the domain of outer communication (DOC) with Myers--Perry or Pomeransky--Sen'kov, including Tangherlini and Emparan--Reall.
+
+\head{From the metric to an integer bound}
+Take an analytic, stationary, asymptotically flat five-dimensional vacuum exterior in the globally hyperbolic Hollands--Yazadjiev class with two axial symmetries, positive ADM mass $M$ and one connected nondegenerate horizon. The orbit-space theorem orders the rods and supplies primitive axial generators in a common $\mathbb Z^2$ basis, with determinant $\pm1$ at ordinary corners. The Lucietti--Tomlinson (LT) spectral and boundary metric laws give real symmetric residue forms and endpoint signs. Smoothness gives $r_a^++r_{a+1}^-=0$ at each ordinary corner. For the axial rod vectors $v_\pm$ on either side of the horizon, bounds on the angular Gram columns give $p=|\det(v_-,v_+)|\le1$. With a finite axis the exterior column at a smooth outer junction is nonzero and the bound is strict. Thus finite axes force $p=0$, excluding every lens $L(p,q)$ with $p\ge2$. Without finite axes the exterior generators give $p=1$ and a spherical horizon.
+
+\head{Why a ring has exactly one finite axis}
+For $p=0$ the horizon neighbors are parallel. If all finite axes lie on one side, the terminal balance and the angular and time residue bounds force a singleton. If both sides are populated, reflect the diagram to place the smaller outer doubled residue on the left. A singleton there would identify the projected horizon spin with an exterior spin, contradicting a strict bound. With at least two axes there, the first interior time reading satisfies $|\tau|<1$. The first two corner balances and the opposite terminal balance bound the same spin through weighted sums over all intervening rods. At large first pressure the two spin estimates conflict. At small pressure the second generator exceeds the available time residue bound. Thus no split balances. Primitivity fixes the remaining ring generator up to sign.
+
+\head{From four rods to the comparison metric}
+In order $L,H,D,R$, reduce the finite frame to the identity using its physical jump. Spectral symmetry gives LT (251)--(252), the lower residue gives $D=2\lambda_H\lambda_D r_D^->0$, and the ordinary corner gives $C=0$. Elimination yields $\omega_1^2(1+2\lambda_D+\lambda_H)=1$. With $t=2-\omega_1^2+\lambda_H/\lambda_D$, the two signed spins and positive lengths satisfy (266)--(270) in the open branch. At $j_2=0$ one obtains (256)--(259) directly. LT (272)--(276) identifies the positive chamber with the explicit ring. Independent angular reflections transport both signed pairs $(\omega_i,j_i)$ and Weyl reversal exchanges the two axes. Multiplication by $4M/(3\pi)$ restores each physical length.
+
+\head{From equal data to isometry}
+For the explicit open two-spin ring, $dt$ is timelike. At the outer horizon a uniform bound on $|d\log(y-y_h)/dt|$ follows from the inverse metric, and asymptotic flatness bounds $|dr/dt|$ at infinity. A future or past causal curve with a finite time endpoint stays in a compact spatial region and extends, so each $t$-level is Cauchy. This geometric argument is outside Lean. In the common marking, the comparison member has equal physical intervals and momenta. Rotating exterior uniqueness gives the isometry. Staticity and static uniqueness fix Tangherlini at zero spins. Lean checks the algebraic chain and the implication from the geometric inputs. At fixed mass and spins the two ring branches can have different horizon lengths, consistent with uniqueness at fixed interval data. Independent human review is pending.
+
+{\footnotesize\href{https://arxiv.org/abs/2008.12761}{Lucietti--Tomlinson, Thm.~4 and \S\S5.5--5.6}
+\enspace$\cdot$\enspace\href{https://arxiv.org/abs/0812.3036}{Hollands--Yazadjiev, Thms.~4--5}
+\enspace$\cdot$\enspace\href{https://arxiv.org/abs/1010.0213}{Chru\'sciel--Szybka}
+\enspace$\cdot$\enspace\href{https://arxiv.org/abs/0911.0802}{Chru\'sciel et al.}}
+\end{document}
