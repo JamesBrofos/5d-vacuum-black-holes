@@ -64,6 +64,10 @@ import BlackLens.FiveRodWindingChart
 import BlackLens.FiveRodPositiveCoefficients
 import BlackLens.FiveRodPositiveJump
 import BlackLens.FiveRodPositiveWinding
+import BlackLens.FiveRodNegativeEquations
+import BlackLens.FiveRodNegativePolynomials
+import BlackLens.FiveRodNegativeSigns
+import BlackLens.FiveRodPolynomialDigits
 
 /-!
 # Black lens study
