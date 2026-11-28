@@ -164,6 +164,8 @@ import BlackLens.GeneralIndexFromPoles
 import BlackLens.GeneralIndexWitness
 import BlackLens.GeneralTimePivot
 import BlackLens.GeneralTimePivotNative
+import BlackLens.GeneralRodStatement
+import BlackLens.GeneralRodWitness
 
 /-!
 # Black lens study
