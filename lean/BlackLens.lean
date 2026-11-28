@@ -365,6 +365,11 @@ import BlackLens.RingReturnAngularBudgets
 import BlackLens.RingReturnTailCosts
 import BlackLens.RingReturnSpinCosts
 import BlackLens.RingFirstInteriorPressure
+import BlackLens.RingFirstTurnRows
+import BlackLens.RingFirstTurnMoment
+import BlackLens.RingFirstTurnDiagonal
+import BlackLens.RingFirstTurnSpin
+import BlackLens.RingFirstTurnPressure
 import BlackLens.RingFirstPivotFloor
 import BlackLens.RingTwoCornerSchur
 import BlackLens.RingTwoCornerBounds
