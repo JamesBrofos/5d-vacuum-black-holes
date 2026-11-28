@@ -102,6 +102,23 @@ def certify(d):
     return unpack(box[:n], final_geom[:m], h, final_geom[-1])
 
 
+def certified_returning_controls():
+    """Signed full-matrix controls in canonical complements R, L, R."""
+    from contextlib import redirect_stdout
+    from io import StringIO
+    from general_rod_system import Axis, GeneralRodSystem
+    data=json.loads(OUTPUT.read_text())['models']
+    ctx.prec,ctx.cap=640,2
+    for key in ('0-0-one3-fixed horizon','1-0-one3-fixed horizon','3-0-one3-fixed horizon'):
+        with redirect_stdout(StringIO()):
+            box=certify(data[key])
+        d,b,e,j1,j2,w1,w2,F1,g1,F2,g2,F3,g3=box
+        # The source uses complement R on (1,1); replace it by L in the same transfer.
+        axes=[Axis((0,1),(1,0),d,F1,g1),Axis((1,1),(0,1),b,F2,-(b+g2)),
+              Axis((0,1),(1,0),e,F3,g3)]
+        yield GeneralRodSystem([],axes,(j1,j2),(w1,w2))
+
+
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--key',required=True)
