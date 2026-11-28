@@ -369,7 +369,10 @@ import BlackLens.RingFirstTurnRows
 import BlackLens.RingFirstTurnMoment
 import BlackLens.RingFirstTurnDiagonal
 import BlackLens.RingFirstTurnSpin
+import BlackLens.RingFirstTurnMeasuredSpin
 import BlackLens.RingFirstTurnPressure
+import BlackLens.RingSplitStieltjesComparison
+import BlackLens.RingSplitNativeMeasurements
 import BlackLens.RingSplitPressureSpinScalars
 import BlackLens.RingFirstPivotFloor
 import BlackLens.RingTwoCornerSchur
@@ -394,7 +397,9 @@ import BlackLens.RingTerminalMassComparison
 import BlackLens.RingTerminalMassReduction
 import BlackLens.RingSplitPressureSectors
 import BlackLens.RingSplitPressureLeftSpin
+import BlackLens.RingSplitLeftMeasuredNorm
 import BlackLens.RingSplitSharpReturn
+import BlackLens.RingSplitSmallTimeExclusion
 /-!
 # Black lens study
 
