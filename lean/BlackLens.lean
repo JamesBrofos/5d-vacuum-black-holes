@@ -103,6 +103,9 @@ import BlackLens.SameSideInitial
 import BlackLens.SameSideCornerProducts
 import BlackLens.SameSideTransport
 import BlackLens.SameSideGlobalCorners
+import BlackLens.FiveRodExtremalPoles
+import BlackLens.FiveRodExtremalForward
+import BlackLens.FiveRodExtremalSymmetry
 
 /-!
 # Black lens study
