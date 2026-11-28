@@ -1,50 +1,47 @@
-# A horizon-index bound for five-dimensional vacuum black holes
+# Five-dimensional vacuum black hole classification
 
-For a single nondegenerate horizon, let $p$ be the absolute determinant of the two primitive axial rod vectors immediately adjacent to it. **Balance at every ordinary axis corner forces $p\leq 1$.** The theorem allows any finite number of axis rods on each side and both angular momenta. Its geometric corollary excludes a regular lens horizon $L(p,q)$ with $p\geq 2$ in the five-dimensional, positive-mass, asymptotically flat stationary biaxial vacuum class specified in §2. [Review manuscript (PDF)](black-lens-summary.pdf) · [LaTeX source and figures](black-lens-summary.tex) · [Precise assumptions](notes/trust-boundary.md)
+**Lean proves that a balanced, admissible single-horizon rod diagram is either the three-rod spherical diagram or the four-rod black ring.** This excludes lens horizons of order two or greater and rules out additional finite axes, for arbitrary spins and every positive horizon length. With the geometric reduction, comparison-family data and exterior uniqueness hypotheses described below, the black hole exterior is isometric to a Myers–Perry black hole or a Pomeransky–Sen'kov ring, including the singly spinning Emparan–Reall ring. [Diagram theorem](lean/BlackLens/RingFullClassification.lean) · [Exterior theorem](lean/BlackLens/RingFullExteriorClassification.lean) · [One-page technical summary](classification-summary.pdf)
 
-On the bubbles branch the strict exterior estimate shows that a fully balanced spherical horizon has only its two exterior axes. The investigation also gives ring obstructions, sharp extremal controls and a separate two-spin counterexample search. [Bubble investigation](REPORT-2026-11-28-bubbles.md)
+## What the classification covers
 
-## Results to review
+The intended spacetime is five-dimensional, analytic, stationary, asymptotically flat and vacuum, with positive mass, two commuting rotational symmetries and one connected nonextremal horizon. A *rod* is an interval on the boundary of the space obtained by quotienting out the symmetries. It records where a particular circle of rotation shrinks, or where the horizon lies. Smoothness requires primitive integer rotation generators, smooth axis junctions and balance without a conical defect. [Geometric hypotheses](notes/trust-boundary.md)
 
-| Result | Where to check it |
+The problem began with a proposed black hole with a lens-space horizon. The final obstacle involved rings with extra axis segments on both sides of the horizon. Their number and winding are unbounded. Theorem S accounts for every additional segment in inequalities for the physical angular momenta. Those inequalities exclude balance for the entire class at once. [Original black-lens question](https://arxiv.org/abs/2012.00381) · [Theorem S](lean/BlackLens/RingTheoremS.lean) · [Proof on arbitrary rod lists](notes/ring-split-all-pressure.md)
+
+## What Lean checks and what the geometry supplies
+
+Lean checks the diagram classification from the signed rod equations, the admissible angular lattice and ordinary corner balances. For the exterior theorem, published results relate a regular spacetime to those equations, identify the physical interval lengths and momenta of the comparison families, and give uniqueness in a common angular frame. Both exteriors must satisfy the global hypotheses, including a globally hyperbolic domain of outer communication. For the doubly spinning comparison ring, the cited causal analysis establishes stable causality. Membership in the global uniqueness class remains an explicit input. [Geometric reduction](lean/BlackLens/PublishedGeometricInputs.lean) · [Physical comparison and source checks](notes/ring-full-classification.md#review-of-the-geometric-hypotheses) · [Causality result](https://arxiv.org/abs/1010.0213)
+
+## Known solutions and checks
+
+| Solution | What is checked |
 | --- | --- |
-| For signed, symmetric data, $p^2\leq\rho_R/\rho_L$, where each product measures the residue mismatch at ordinary corners on that side. At full balance both products are one. | [General Lean theorem](lean/BlackLens/GeneralSingleHorizon.lean) · [Hand proof](notes/general-index-theorem.md) |
-| The left and right normalized exterior bounds agree exactly. In the signed, unbalanced four-rod example of index two, both margins are $1/4$, and the horizon estimate reads $4\leq 21/4$. | [Identity and worked examples](notes/general-exterior-equality.md) · [Lean equality](lean/BlackLens/GeneralExteriorEquality.lean) |
-| The four-rod balance function is strictly positive for every nonzero winding on the stated residue domain. With five rods the location of the two finite axes gives sharper estimates. | [Four-rod proof](lean/BlackLens/Nonexistence.lean) · [Five-rod results](REPORT-2026-11-28-general.md) · manuscript §5 |
-| Four published geometric inputs for the same orbit space, section and Gram matrix imply the horizon exclusion. The global orbit-space and integrability reductions enter as hypotheses. | [Lean interface and corollary](lean/BlackLens/PublishedGeometricInputs.lean) · [Trust boundary](notes/trust-boundary.md) · [Citation audit](notes/citation-audit.md) |
-| All four geometric inputs have explicit inhabitants for the static spherical hole (index one) and the balanced rotating ring (index zero). Their Gram matrices satisfy the boundary laws on every open rod. The ring also tests the smooth-corner condition at an actual junction. | [Lean instances](lean/BlackLens/PublishedExampleWitnesses.lean) · [Tangherlini calculation](notes/published-sphere-example.md) · [Ring calculation](notes/published-ring-example.md) · [Section and topology proofs](notes/published-example-sections.md) |
+| Schwarzschild–Tangherlini | The static spherical boundary model realizes all four geometric inputs in Lean and gives the three-rod diagram. |
+| Rotating Myers–Perry | The one- and two-spin metric checks reproduce all three boundary rods. A Lean example has two nonzero spins of opposite signs. |
+| Emparan–Reall ring | A balanced singly spinning boundary model realizes all four geometric inputs. Exact substitution into the published metric checks its boundary Gram matrix and signs on every open rod. |
+| Pomeransky–Sen'kov ring | The published metric reproduces the interval and spin formulas across the family. At an exact two-spin point all four boundary rods agree, in both rod orders and all spin-sign choices. |
 
-## Verify a checkout
+The familiar nonuniqueness at fixed mass and spins survives. A Myers–Perry hole, a thin ring and a fat ring can share these charges while having three different horizon interval lengths. [Exact comparison](scripts/check_known_exterior_families.py)
 
-From the repository root, with [Elan](https://github.com/leanprover/elan) and [uv](https://docs.astral.sh/uv/) installed, run
+[Geometric input examples](lean/BlackLens/PublishedExampleWitnesses.lean) · [Rotating spherical witness](lean/BlackLens/GeneralTransferRotatingWitness.lean) · [Ring comparison family](lean/BlackLens/RingPomeranskySenkovFamily.lean) · [Exact special cases](notes/ring-full-classification.md#controls)
+
+## Reproduce the checks
+
+From the repository root with Elan and uv installed, run
 
 ```sh
 export PATH="$HOME/.elan/bin:$PATH"
 lake exe cache get
 ./check.sh
 uv sync --locked
-```
-
-Elan uses the version in `lean-toolchain`. Lake and uv use the checked-in manifests. The build treats Lean warnings as errors, checks that every study module is imported and rejects new axiom declarations. Inspect the printed axioms of the main theorems. The geometric inputs appear as parameters in the corollary's type.
-
-For the worked inequalities and the direct comparison against the published rotating ring metric, run
-
-```sh
-uv run python scripts/general_exterior_examples.py
-uv run python scripts/published_ring_metric.py
-```
-
-For the exterior principal minors, the horizon interpolation, the five-rod reconstruction and the larger exact examples, run
-
-```sh
-uv run python scripts/general_index_form.py
-uv run python scripts/general_horizon_form.py
+uv run python scripts/independent_reduction_check.py
 uv run python scripts/independent_five_rod_check.py
-uv run python scripts/general_balanced_corner_controls.py
-uv run python scripts/general_mixed_controls.py
-uv run python scripts/general_rod_search.py --check
+uv run python scripts/published_ring_metric.py
+uv run python scripts/check_known_exterior_families.py
 ```
 
-The last command checks the search implementation on stored inputs. Appendix A distinguishes exact controls from numerical searches. To rebuild the manuscript and its four vector figures, run `latexmk -pdf black-lens-summary.tex` with a TeX installation that includes TikZ and PGFPlots.
+To typeset the technical summary, run `pdflatex classification-summary.tex` with a TeX installation.
 
-The [results register](RESULTS.md) and [study state](STATE.md) track individual proofs and review status. The [reference guide](references/README.md) identifies the source texts. Appendix B of the manuscript records verification details and AI contributions.
+The checkout pins Lean and Mathlib. The build checks that every study module is imported, treats warnings as errors and rejects new axiom declarations. The main classifications print only `propext`, `Classical.choice` and `Quot.sound`. Their geometric hypotheses appear in the theorem statements. [Toolchain](lean-toolchain) · [Results register](RESULTS.md) · [Research history](log/2026-11-28.md)
+
+AI agents contributed to the arguments, source checks, Lean proofs, computations and exposition. The results are provisional pending independent human review. [Technical summary source](classification-summary.tex) · [Source papers](references/README.md)

@@ -1,0 +1,38 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype}
+\usepackage[letterpaper,margin=0.9in]{geometry}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{20364D}
+\usepackage[colorlinks=true,urlcolor=ink,pdftitle={Balanced rod diagrams for five-dimensional vacuum black holes}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\pagestyle{empty}
+\newcommand{\head}[1]{\par\smallskip{\large\sffamily\bfseries\color{ink}#1}\par\nobreak}
+\begin{document}
+{\LARGE\sffamily\bfseries Balanced rod diagrams for five-dimensional\par
+vacuum black holes\par}
+\smallskip
+{\sffamily Technical summary \enspace $\cdot$ \enspace 28 November 2026}
+
+\head{Classification of the signed data}
+Let $d$ be the mass-normalized stationary biaxial vacuum rod datum with one horizon of length $\lambda_H>0$. Assume positive finite lengths, normalized rod frames, spectral symmetry and the endpoint residue signs. The axial generators are primitive in the asymptotic $\mathbb Z^2$ lattice, consecutive axes have determinant $\pm1$, and the two incident residues at each ordinary corner satisfy $r_a^+ + r_{a+1}^-=0$. Let $N$ count all finite axes and let $p=|\det(v_-,v_+)|$ for the two horizon neighbors. Lean proves that the only possibilities are
+\[
+ (N,p)=(0,1)\quad\text{(three-rod sphere)},\qquad
+ (N,p)=(1,0)\quad\text{(four-rod ring)} .
+\]
+In the ring case the finite primitive generator agrees up to sign with the axial generator across the horizon. Both Weyl orders, both signed spins and arbitrary integer windings are covered. Lens-space horizons $L(p,q)$ of order $p\ge 2$ are excluded under the geometric reduction.
+
+\head{Why additional rods cannot balance}
+The horizon-index estimate and a strict exterior estimate reduce every diagram with finite axes to $p=0$. A one-sided balanced ring has one finite axis. In a split ring order the sides by their outer doubled residues. The projected horizon-spin bound excludes a singleton on the smaller side. For two or more axes on that side, the first interior shifted time row gives $|\tau|<1$. Weighted residue identities retain the contributions of all intervening ordinary rods. At large first pressure two estimates for the same physical spin conflict. At small first pressure the second finite generator requires more spin than the exterior time budget permits. These comparisons hold for every nonempty opposite list.
+
+\head{Physical interpretation and external inputs}
+In the positive-mass, asymptotically flat analytic stationary vacuum class with two axial symmetries and a connected nondegenerate horizon, the conditional corollary identifies the domain of outer communication with Myers--Perry or Pomeransky--Sen'kov, including Emparan--Reall. The application uses a common primitive angular frame, the orbit theorem, Lucietti--Tomlinson's spectral regularity and boundary-metric laws, smooth corners, four-rod family realization and exterior uniqueness. The physical Weyl length is $\alpha\lambda/2$ with $\alpha=8M/(3\pi)$. The comparison exteriors must belong to the uniqueness class, including global hyperbolicity. The cited two-spin result establishes stable causality. Global hyperbolicity of that comparison family remains an input here.
+
+\head{Exact controls and verification}
+Boundary models for Tangherlini and a balanced singly spinning ring instantiate all four geometric inputs in Lean. The one- and two-spin ring controls give $(\lambda_H,\lambda_D,j_1,j_2)=(3/7,9/7,8/7,0)$ and $(5/28,15/28,13/14,1/7)$. At equal mass, $j_1^2=8/9$ and $j_2=0$, Myers--Perry, the thin ring and the fat ring have distinct $\lambda_H=1/9,\ 1/3,\ (4-\sqrt{13})/3$, respectively. The balanced real-frame example with generator entry $22/91$ fails the lattice condition. The diagram and exterior theorems use only the three standard Lean axioms. Independent human review is pending.
+
+{\small\href{https://arxiv.org/abs/2008.12761}{Lucietti--Tomlinson, Prop.~1, Thm.~4 and \S\S5.5--5.6}
+\enspace$\cdot$\enspace\href{https://arxiv.org/abs/0812.3036}{Hollands--Yazadjiev, Thms.~4--5}
+\enspace$\cdot$\enspace\href{https://arxiv.org/abs/1010.0213}{Chru\'sciel--Szybka}}
+\end{document}
