@@ -155,6 +155,9 @@ import BlackLens.SameSidePolynomialDegree
 import BlackLens.SameSideChainTerminal
 import BlackLens.GeneralGramMinor
 import BlackLens.GeneralGramPrincipal
+import BlackLens.GeneralTransferNative
+import BlackLens.GeneralTransferData
+import BlackLens.GeneralTransferMixed
 
 /-!
 # Black lens study
