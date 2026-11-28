@@ -410,6 +410,7 @@ import BlackLens.RingSplitPressureLeftSpin
 import BlackLens.RingSplitLeftMeasuredNorm
 import BlackLens.RingSplitSharpReturn
 import BlackLens.RingSplitSmallTimeExclusion
+import BlackLens.RingTheoremS
 
 /-!
 # Black lens study
