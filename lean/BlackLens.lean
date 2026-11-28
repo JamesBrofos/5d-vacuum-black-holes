@@ -23,6 +23,7 @@ import BlackLens.FiveRodMatrices
 import BlackLens.FiveRodCornerSymmetry
 import BlackLens.FiveRodCornerMatrices
 import BlackLens.FiveRodCornerProducts
+import BlackLens.FiveRodDiscriminant
 import BlackLens.FiveRodCornerLimit
 import BlackLens.FiveRodCornerControls
 import BlackLens.FiveRodRingCollapse
