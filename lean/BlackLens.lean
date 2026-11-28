@@ -181,6 +181,9 @@ import BlackLens.GeneralTransferSources
 import BlackLens.GeneralTransferDual
 import BlackLens.GeneralTransferInversePoles
 import BlackLens.GeneralTransferDet
+import BlackLens.GeneralTransferCollected
+import BlackLens.GeneralTransferInfinity
+import BlackLens.GeneralTransferMoments
 
 /-!
 # Black lens study
