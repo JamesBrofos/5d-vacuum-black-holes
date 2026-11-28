@@ -4,8 +4,8 @@
 
 | Winding | Two-spin status |
 |---|---|
-| \(n\le-1\) or \(n\ge2\) | Outer relative gap strictly positive. Covers every lens winding in this family. |
-| \(n=0\) | Outer balance excluded at positive lengths. The relative gap can approach zero at extremality. |
+| \(n\le-1\) or \(n\ge2\) | The outer residue ratio is at least \((\lvert n-1\rvert+\sqrt h)^2\). This covers every lens winding in this family. |
+| \(n=0\) | The full-neighborhood bound \(b_{ER}\ge(3/5)\sqrt h\) excludes balance at positive lengths. The relative gap can approach zero at extremality. [Bound](notes/five-rod-winding-gap.md) |
 | \(n=1\) | Joint balance open. Either corner separately balances with both spins nonzero. The complementary relative infimum is zero on each surface. |
 
 **Singly spinning Lean port.** The literal all-integer extension of the winding-one theorem is false. An exact winding-two point in ℚ(√55) balances both corners under the two-sign, four-matrix-entry hypotheses. Its lower D residue is negative, its left axis sign fails and the spectral matrix lacks full symmetry. The corrected port retains the lower D sign at positive lens windings. [Counterexample and matrix bridge](notes/five-rod-all-winding-matrices.md)
