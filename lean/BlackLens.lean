@@ -29,6 +29,7 @@ import BlackLens.FiveRodCornerControls
 import BlackLens.FiveRodRingCollapse
 import BlackLens.FiveRodDoubleCollapse
 import BlackLens.FiveRodDoubleLimit
+import BlackLens.FiveRodDoubleWitness
 import BlackLens.FiveRodReductionControls
 import BlackLens.FiveRodReductionCharges
 import BlackLens.FiveRodReductionFactors
