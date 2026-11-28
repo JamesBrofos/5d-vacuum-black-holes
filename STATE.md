@@ -15,7 +15,7 @@ A spherical horizon has only the two exterior axes, and its exterior in the publ
 
 All five-rod rings fail simultaneous balance. For a split diagram the two nonzero outer slopes give incompatible bounds for the product of the balanced residues. The four-rod balanced ring at \(h=3/7\) remains the control. [Five-rod split proof](notes/split-ring-closure.md) · [Same-side estimate](notes/bubble-five-rod.md)
 
-For an arbitrary ring with two or more finite axes, full balance requires \(h<1-\sqrt3/2\). For a split chain the exterior residues differ by more than one. The smaller residue must occur on the side with zero outer slope and total finite length exceeding the other side's total by more than \(h\). For a one-sided chain terminal balance forces zero slope and full balance requires \(h<1/16\) and a length-dependent spin bound. These are reviewed hand proofs with exact checks. [Outer corners](notes/split-ring-outer-corners.md) · [All placements, spin and angular bounds](notes/ring-horizon-residues.md)
+For an arbitrary ring with two or more finite axes, full balance requires \(h<1/16\). At any index two balanced exterior corners on opposite sides force \(h<1/20\) and bound the total finite length. [Time budget](notes/ring-time-budget.md) For a split chain the exterior residues differ by more than one. The smaller residue must occur on the side with zero outer slope and total finite length exceeding the other side's total by more than \(h\). For a one-sided chain terminal balance forces zero slope and full balance requires \(h<1/16\) and a length-dependent spin bound. These are reviewed hand proofs with exact checks. [Outer corners](notes/split-ring-outer-corners.md) · [All placements, spin and angular bounds](notes/ring-horizon-residues.md)
 
 The 61,922-evaluation near-extremal survey produced no discovery. Of 1,248 continuation stages, 508 were signed, length-eligible and passed the open-rod tests. Interval controls certify isolated six-gauge roots, nonzero corner gaps and all open-rod signs, with the full symmetry residual enclosed below \(10^{-40}\). [Search and limitations](notes/split-ring-near-extremal.md)
 
@@ -25,4 +25,4 @@ Three or more finite axes at small positive \(h\). For the surviving split order
 
 The new primitive search has 174 eligible final fits among 528 on eight layouts. No candidate met the discovery rule. [Coverage](notes/ring-survivor-search.md)
 
-The one-sided six-rod case reduces to a single pattern, (L,H,L,(1,1),L,R), up to reflections. See [penultimate lattice proof and collapse estimates](notes/ring-interior-one-side.md).
+The one-sided six-rod case reduces to a single pattern, \(L,H,L,(1,1),L,R\), up to reflections. See [penultimate lattice proof and collapse estimates](notes/ring-interior-one-side.md).

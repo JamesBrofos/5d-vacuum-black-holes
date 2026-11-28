@@ -1,6 +1,6 @@
 # Can a regular vacuum ring have additional finite axes?
 
-**Target R as written is false. The physical classification remains open.** In the five-dimensional, stationary, asymptotically flat, biaxial vacuum class with one nondegenerate horizon, the outstanding case is a ring with at least three finite axes and small positive normalized horizon length. The [previous report](REPORT-2026-11-28-bubbles.md) records the spherical classification and the five-rod ring exclusions.
+**Target R as written is false. The physical classification remains open.** In the five-dimensional, stationary, asymptotically flat, biaxial vacuum class with one nondegenerate horizon, the outstanding case is a ring with at least three finite axes and small positive normalized horizon length. If both sides carry finite axes, two balanced exterior corners already force \(h<1/20\). A fully balanced ring with extra axes in any placement requires \(h<1/16\). Both are reviewed hand proofs. [Distance-weighted time identity and length bound](notes/ring-time-budget.md). The [previous report](REPORT-2026-11-28-bubbles.md) records the spherical classification and the five-rod ring exclusions.
 
 The run began 28 November at 17:10:30 UTC on `rings-2026-11-28` from `10544b0`. Commit `5583d03` records the [brief](briefs/2026-11-28-ring-classification.md). Current work compares the two-spin four-rod ring with longer chains, studies the small-horizon limit, and searches the surviving six- and seven-rod diagrams. Results, verification status and time-window usage will be updated after each task.
 
