@@ -6,7 +6,7 @@
 |---|---|
 | \(n\le-1\) or \(n\ge2\) | The outer residue ratio is at least \((\lvert n-1\rvert+\sqrt{(h+d+e)/(1+d+e)})^2\). The outer corner alone fails. [Lean bound](lean/BlackLens/FiveRodOuterRelative.lean) |
 | \(n=0\) | \(b_{ER}\ge3\sqrt h/5\) globally. The sharp extremal bound for the free maximum, and for the outer gap on the inner-balanced surface, is √3 times √h to leading order. [Reviewed exact proof](notes/five-rod-zero-sharp-rate.md) |
-| \(n=1\) | Either corner can balance separately. For bounded second velocity the sharp limiting lower bound on the complementary \(\lvert b\rvert/\sqrt h\) is \(5\sqrt3/4\). With both corners free the sharp bound on their maximum is \(5\sqrt3/8\). Both spins can be nonzero. [Reviewed exact proof](notes/five-rod-one-sharp-rate.md) |
+| \(n=1\) | Either corner can balance separately. The sharp limiting lower bound on the complementary \(\lvert b\rvert/\sqrt h\) is \(5\sqrt3/4\). With both corners free the sharp bound on their maximum is \(5\sqrt3/8\). Both spins can be nonzero. [Sharp rate](notes/five-rod-one-sharp-rate.md) · [Velocity dependence](notes/five-rod-extremal-velocity.md) |
 
 **Boundary and search.** Exterior-axis matrices converge away from the collapsed endpoint to the singly spinning extremal Myers–Perry data. On the certified branches the area inferred from left-end matching is asymptotic to \(2\pi^2\sqrt h\). A regular degenerate horizon remains open. No discovery threshold hit occurred in 2,048 numerical interior corrections. [Exterior and area](notes/five-rod-extremal-exterior.md) · [Search](notes/five-rod-two-spin-interior.md)
 
