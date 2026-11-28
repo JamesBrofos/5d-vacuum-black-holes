@@ -386,7 +386,10 @@ import BlackLens.RingTerminalShiftedReading
 import BlackLens.RingExteriorShiftedBounds
 import BlackLens.RingSmallerExteriorOrdering
 import BlackLens.RingExteriorSpinEstimates
+import BlackLens.RingNativeLargeTime
+import BlackLens.RingFirstTimeMeasuredReduction
 import BlackLens.RingSmallerSideReflection
+import BlackLens.RingFirstPressureScaleOrder
 import BlackLens.RingFiveRodClassification
 import BlackLens.RingSplitLongWitness
 import BlackLens.RingSixPressureReadings
@@ -395,6 +398,7 @@ import BlackLens.RingTerminalPressureSeparation
 
 import BlackLens.RingTerminalMassComparison
 import BlackLens.RingTerminalMassReduction
+import BlackLens.RingFirstInteriorShiftScalar
 import BlackLens.RingSplitPressureSectors
 import BlackLens.RingSplitPressureLeftSpin
 import BlackLens.RingSplitLeftMeasuredNorm
