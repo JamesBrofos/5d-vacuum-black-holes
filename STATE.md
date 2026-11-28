@@ -1,10 +1,14 @@
 # Study state
 
-**Updated 13:42 UTC on 28 November 2026.** On branch `two-spin-2026-11-28`, based at `b373bc4`. The 12:05:01 UTC start and 22:05:01 UTC stop time for the two-spin brief apply. At 13:42 UTC the user redirected the study to the general single-horizon conjecture. [General report](REPORT-2026-11-28-general.md) · [Precise conjecture](notes/general-conjecture.md) · [Earlier results](REPORT-2026-11-28-two-spin.md) · [Register](RESULTS.md)
+**Updated 13:59 UTC on 28 November 2026.** On branch `two-spin-2026-11-28`, based at `b373bc4`. The 12:05:01 UTC start and 22:05:01 UTC stop time for the two-spin brief apply. At 13:42 UTC the user redirected the study to the general single-horizon conjecture. [General report](REPORT-2026-11-28-general.md) · [Precise conjecture](notes/general-conjecture.md) · [Earlier results](REPORT-2026-11-28-two-spin.md) · [Register](RESULTS.md)
 
 ## Current step
 
-For arbitrary primitive single-horizon rod structures, determine if spectrally symmetric normalized data with strict endpoint signs and every axis corner balanced force the horizon index to be at most one. Both rotations are unrestricted. The general one-spin slice is a fallback. Experiment with different mechanisms and exact examples before certifying. Further Lean is confined to statements for arbitrary length and the structural lemmas they require. The six-/seven-rod search covers diverse diagrams as a counterexample test; the user ended fixed-family six-rod work. Search near-balance statistics are relative cone mismatches. Any index-greater-than-one candidate triggers interruption of ordinary work, interval verification, all open signatures and a report entry.
+For arbitrary primitive single-horizon rod structures, determine if spectrally symmetric normalized data with strict endpoint signs and every axis corner balanced force the horizon index to be at most one. Both rotations are unrestricted. The general one-spin slice is a fallback. Experiment with different mechanisms and exact examples before certifying. Further Lean is confined to statements for arbitrary length and the structural lemmas they require. The six-/seven-rod search covers diverse diagrams as a counterexample test; the user ended fixed-family six-rod work. Search near-balance statistics are relative residue mismatches. Any index-greater-than-one candidate triggers interruption of ordinary work, interval verification, all open signatures and a report entry.
+
+## Verified general results
+
+The two exterior principal minors and shifted angular horizon form prove \(p^2≤\rho_R/\rho_L\) without a spin restriction. The two components and complete original-matrix argument passed separate mathematical reviews. The remaining main task is an end-to-end Lean theorem from the original arbitrary-list hypotheses. Independent six-/seven-rod number-field controls have indices two and three, strictly signed endpoints and the predicted inequalities. Nonextreme lens searches continue. [General theorem](notes/general-index-theorem.md) · [Exact controls](notes/general-mixed-controls.md)
 
 ## Results available at the redirect
 
@@ -16,7 +20,7 @@ For arbitrary primitive single-horizon rod structures, determine if spectrally s
 
 | Specialist | Task |
 |---|---|
-| A | Common positive form and bounds on horizon-adjacent primitive vectors, including competing all-k single-spin approaches. |
-| B | Original arbitrary-primitive mixed-side transfers, charged corner products on both sides, and exact six-/seven-rod examples. Finish the verified same-side all-k structural checkpoint. |
-| C | Nonextremal numerical counterexample search at six and seven rods, signed normalized data on multiple rod diagrams; report candidates immediately. |
-| Director | Statement, independent experiments with mixed-axis Gram matrices and induction, exact controls, skeptic reviews, general report, builds and record. |
+| A | Formalize the all-length exterior Gram decomposition, triangular minor bounds and native pivot interface. |
+| B | Formalize arbitrary native transfers, mixed pole sources, infinity coefficients and exterior time pivots. |
+| C | Complete numerical survey and formalize native shifted horizon interpolation and determinant expansion. |
+| Director | Formalize angular interpolation, norm bounds, quantitative residue inequality and assembly. Maintain the report, verification and search stop rule. |

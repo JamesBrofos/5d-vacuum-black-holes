@@ -1,6 +1,6 @@
 # A common positive form for arbitrary primitive axial lists and a horizon index bound
 
-**Exact matrix argument, submitted for review.** Consider any asymptotically flat rod diagram with one finite horizon \(H\), any number of finite axes before or after it, primitive rod bases, strictly positive lengths, spectral symmetry and the usual signed upper and lower endpoints. Order the physical axes (including the two exterior axes) as \(A_1,\ldots,A_N\), omitting \(H\), and let the two horizon-adjacent axes be \(A_d,A_{d+1}\). Use the doubled spectral coordinate \(y=2k\). Set
+**Exact matrix argument, independently reviewed.** Consider any asymptotically flat rod diagram with one finite horizon \(H\), any number of finite axes before or after it, primitive rod bases, strictly positive lengths, spectral symmetry and the usual signed upper and lower endpoints. Order the physical axes (including the two exterior axes) as \(A_1,\ldots,A_N\), omitting \(H\), and let the two horizon-adjacent axes be \(A_d,A_{d+1}\). Use the doubled spectral coordinate \(y=2k\). Set
 \[
  U_i=-2r_{A_i}^{+}\quad(i<N),\qquad L_i=2r_{A_i}^{-}\quad(i>1),\qquad
  H_-=-2r_H^-,\qquad H_+=2r_H^+.
@@ -56,7 +56,7 @@ On \(S_R=(A_{d+1},\ldots,A_N,t_R)\) the upper decomposition gives the determinan
 \[
  L_{d+1}H_-\prod_{d<i<N}\frac{L_{i+1}}{U_i}\le1 .             \tag{6}
 \]
-In fact (4) makes the left sides of (5) and (6) equal. Under joint balance all ratios cancel, leaving the horizon bounds \(U_dH_+=L_{d+1}H_-\le1\). Empty lists are included. The two principal determinants and inequalities are checked on every exact example in the script, including two-spin Myers–Perry. These bounds use only the simple-pole moments of the original matrices and endpoint signs. They combine with a separate estimate \(I^2\le U_d L_{d+1}H_-H_+\) whenever that estimate is established.
+In fact (4) makes the left sides of (5) and (6) equal. Under joint balance all ratios cancel, leaving the horizon bounds \(U_dH_+=L_{d+1}H_-\le1\). Empty lists are included. The two principal determinants and inequalities are checked on every exact example in the script, including two-spin Myers–Perry. The independently reviewed horizon interpolation gives \(I^2\le U_d L_{d+1}H_-H_+\). Multiplying (5) and (6) then proves the quantitative index inequality for every signed datum and \(|I|\le1\) at joint balance. [Horizon interpolation](general-horizon-form.md) · [Integrated theorem](general-index-theorem.md)
 
 ## A lattice determinant as an orthogonal minor
 
@@ -72,8 +72,8 @@ There is also a two-dimensional positive form without the two time slots. Drop t
 \]
 This follows by orthogonal projection onto the columns of \(G^{-1/2}B\). Both diagonals of \(J\) are at most one since (3) has \(G\succeq mm^T\) and \(G\succeq nn^T\). In particular the *same* positive form \(J^{-1}\) controls both horizon neighbors, and \(I^2\le\det G_{\{d,d+1\}}\det J\). The mixed-basis inequality (1) additionally retains the corner weights that cancel at balance.
 
-## Exact controls and the missing estimate
+## Exact controls and the mixed-minor estimate
 
 Four distinct six- and seven-rod diagonal signed diagrams with varying finite lengths and with axes on both sides verify every residue block, the entire matrix equality, each determinant in (4), and (1). Their left/right finite counts are \((1,2),(2,1),(2,2),(1,3)\). In the seven-rod \((2,2)\) diagram the two collections of outer upper and lower columns have a full-rank mixed pairing in the inverse spatial Gram form. Subtracting their two positive contributions from \(G\) at once can give an indefinite matrix. This prevents simply deleting both collections and retaining positivity. The non-diagonal signed six-rod lens, two split data, and a rotating same-side datum test varying axial vectors or time jumps. [Rational checks](../scripts/general_index_form.py) · [Signed non-diagonal witness](six-rod-singly-spinning.md)
 
-For the balanced four-rod winding-zero ring with \(j_1=8/7,\omega_1=1/2\), (1) gives \(I=0,\mathcal D=1/3\). The singly spinning Myers–Perry family with \(j_1=\omega_1=t,j_2=\omega_2=0\) has \(I^2=1,\mathcal D=1/(1-t^2)\). Already at \(t=9/10\), the ratio is \(100/19>4\). Thus a uniform bound on the scalar ratio cannot by itself give a lattice-index obstruction. The other minors of the orthogonal change of basis, or more information about the spectral endpoint positions, are needed to deal with this failure.
+For the balanced four-rod winding-zero ring with \(j_1=8/7,\omega_1=1/2\), (1) gives \(I=0,\mathcal D=1/3\). The singly spinning Myers–Perry family with \(j_1=\omega_1=t,j_2=\omega_2=0\) has \(I^2=1,\mathcal D=1/(1-t^2)\). Already at \(t=9/10\), the ratio is \(100/19>4\). This family shows why the mixed minor alone leaves index two open. The principal determinants (5)–(6) combined with the horizon interpolation give \(|I|\le1\) even along this limit. [General index theorem](general-index-theorem.md)

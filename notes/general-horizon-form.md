@@ -49,7 +49,7 @@ For independent \(v_-,v_+\), (3) is positive definite on \(0<t<1\). Taking its d
  v_-^TNv_-\le D_+H_-\sqrt{t/(1-t)},\qquad
  v_+^TNv_+\le R_-H_+\sqrt{(1-t)/t}.
 \]
-Both right sides equal \(\sqrt{D_+H_-R_-H_+}\).
+Both right sides equal \(\sqrt{D_+H_-R_-H_+}\). If the horizon vectors are dependent, primitivity gives \(v_+=\pm v_-\). Complete \(v_-\) to an integral unimodular basis; the form with diagonal \((s,1/s)\) in that basis has determinant one and assigns both squared norms \(s=\sqrt{D_+H_-R_-H_+}>0\).
 
 ## Implication under full balance
 
