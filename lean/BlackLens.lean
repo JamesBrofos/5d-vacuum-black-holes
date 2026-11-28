@@ -309,6 +309,21 @@ import BlackLens.RingReturningHorizonBound
 import BlackLens.RingSixMiddleMoment
 import BlackLens.RingTerminalLeftReading
 import BlackLens.RingOneSidedPressureFormula
+import BlackLens.RingExteriorAngularCofactors
+import BlackLens.RingFirstAxisDualRow
+import BlackLens.RingExteriorDualPairings
+import BlackLens.RingTerminalDualMass
+import BlackLens.RingRightShiftedPartial
+import BlackLens.RingRightShiftedEndpoints
+import BlackLens.RingRightShiftedInterpolation
+import BlackLens.RingSixMiddlePressure
+import BlackLens.RingOrdinaryDualSquares
+import BlackLens.RingTerminalTimeBudget
+import BlackLens.RingTerminalAngularMinor
+import BlackLens.RingTerminalAffineSign
+import BlackLens.RingSixPressureReadings
+import BlackLens.RingSixJumpBound
+import BlackLens.RingTerminalPressureSeparation
 
 /-!
 # Black lens study
