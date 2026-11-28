@@ -1,119 +1,79 @@
-\documentclass[10pt,twocolumn,letterpaper]{article}
-\usepackage[hmargin=0.9in,vmargin=0.8in]{geometry}
-\usepackage{amsmath,amssymb,amsthm}
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb}
 \usepackage[hidelinks]{hyperref}
-\newtheorem{theorem}{Theorem}
-\newtheorem{proposition}[theorem]{Proposition}
-\newtheorem*{corollary}{Corollary}
-\title{A three-residue obstruction to balance for vacuum black lenses}
-\author{Black Lens Study}
-\hypersetup{pdftitle={A three-residue obstruction to balance for vacuum black lenses},
-  pdfauthor={Black Lens Study}}
-\date{}
+\hypersetup{pdftitle={A horizon-index bound for five-dimensional vacuum black holes},
+  pdfauthor={Black Lens Study},pdfsubject={Single-horizon rod structures and axis balance}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6\baselineskip}
+\newcommand{\source}[2]{\href{#1}{#2}}
 
 \begin{document}
-\maketitle
-\raggedbottom
+\begin{center}
+  {\LARGE A horizon-index bound for five-dimensional\\[2pt] vacuum black holes\par}
+  \vspace{0.5em}
+  Black Lens Study \enspace$\cdot$\enspace 28 November 2026
+\end{center}
 
-\begin{abstract}
-We prove the positive-balance conjecture of Lucietti and Tomlinson for
-the simplest four-rod structure with horizon \(L(n,1)\), for every
-nonzero integer \(n\) and unrestricted angular momenta. The Lean proof
-requires three axis residue signs. Lucietti and Tomlinson established
-nonexistence in the static and two singly spinning cases and gave
-numerical evidence for the doubly spinning case~\cite{lens}.
-\end{abstract}
+We prove that a regular, asymptotically flat, stationary, biaxisymmetric vacuum
+black hole in five dimensions with a single connected, nondegenerate horizon
+has horizon cross-section \(S^3\) or \(S^1\!\times S^2\), under the global
+hypotheses of Lucietti and Tomlinson~[1]. The result allows both angular
+momenta and any finite number of axis rods on either side of the horizon.
+On each axis rod a primitive integer vector specifies which circle of
+rotations shrinks. If \(v_H^-\) and \(v_H^+\) are the vectors immediately
+adjacent to the horizon, then \(p=|\det(v_H^-,v_H^+)|\) is its topological
+index~[2]. A lens-space horizon \(L(p,q)\) with \(p\ge2\) is therefore excluded.
 
-Let the ordered rods be \(I_L,I_H,I_D,I_R\), with horizon \(I_H\) and
-axis vectors \((0,1),(n,1),(1,0)\), respectively, on \(I_L,I_D,I_R\).
-Write \(d=\lambda_D\), \(h=\lambda_H=1-\omega_1j_1-\omega_2j_2\),
-\(f_\mu=f_\mu^D\), and \(p=j_2+nj_1\). The polynomials \(D\) and \(C\)
-are given in~\cite[Eqs.~(28), (37)]{lens}. Regularity requires \(C=0\).
-
-The three residues are those of the adapted axis entries
-\(\widetilde F_{L,22},\widetilde F_{D,22},\widetilde F_{R,22}\) at
-\(z_1,z_2,z_3\), respectively. In units \(8M/(3\pi)=1\), they are
-\begin{align*}
- r_L^+ &=-\frac{h(1-\omega_1j_1)+j_2f_0+f_1(\omega_1p-n)}
-                    {2h(h+d)},\\
- r_D^- &=\frac{D}{2hd},\qquad r_R^-=\frac{A}{2d(h+d)},\\
- A &=(d+nf_1)(1-\omega_2j_2+d)+f_1\omega_1j_2 .
-\end{align*}
-We independently derived all six residues from the rod matrices and
-verified the formulas in Lean. At the common endpoint \(z_a\),
-continuity gives \(P_a=X_a^{-1}X_{a+1}\)~\cite[Eq.~(106)]{rods}.
-Equation~(12) of~\cite{lens} misprints this as \(X_aX_{a+1}^{-1}\).
-At the static point \(n=1,t=2\) the printed order gives \(r_D^-=0\).
-Continuity gives \(r_D^-=3/2\), in agreement with \(D=3\) and \(h=d=1\).
-
-\begin{theorem}[Three-residue positivity]
-Let \(n\in\mathbb Z\setminus\{0\}\). Suppose the moduli equations
-\cite[Eqs.~(26)--(27)]{lens} hold with \(h,d>0\). If
-\(r_L^+<0\), \(r_D^->0\) and \(r_R^->0\), then \(C>0\).
-\end{theorem}
-
-\begin{corollary}
-Under the global hypotheses of~\cite{rods,lens}, no regular,
-asymptotically flat, stationary, biaxisymmetric five-dimensional vacuum
-black hole with this rod structure and a single nondegenerate horizon
-exists for \(n\ne0\).
-\end{corollary}
-
-Lean derives (26)--(27) from the finite gauge and asymptotic charges,
-and the residue signs from the open-rod signatures and vanishing
-endpoint determinants. The rod solution and smooth-corner matching law
-are geometric inputs~\cite[Thm.~4, App.~B.1]{rods}. The balanced
-\(n=0\) ring has \(C=0\).
-
-Write \(m=|n|\), \(\rho=C/[d(h+d)]\), and
-\(L=1-\omega_1(\omega_1-nf_0)\).
-On the main chart \(L\ne0\), Lean proves the strict bound
-\(\rho>m(m+2)/(m+1)\) in
-\texttt{scaledC\_generic\_sharp\_bound}. For \(m\ge3\), Lean also proves
-\(\rho>2\) on both charts in
-\texttt{balance\_ratio\_gt\_two\_of\_three\_le\_abs}.
-
-\begin{proposition}[Exact computation]
-Let \(\mathcal A_n\) consist of real solutions of the moduli equations
-with \(h,d>0\) and all six endpoint signs
-of~\cite[Eqs.~(19)--(20)]{lens}. Then
+The algebraic theorem starts from the original normalized transfer matrices,
+spectral symmetry and the strict endpoint residue signs. At a corner between
+axis rods \(i\) and \(i+1\), let \(R_i=|r_i^+|/|r_{i+1}^-|\) compare the
+two incident residue magnitudes in left-to-right order. Smoothness requires
+\(R_i=1\). Let \(\rho_L\) and \(\rho_R\) be the products of these ratios over
+corners to the left and right of the horizon, respectively, with an empty product equal to one. Before imposing
+balance, we obtain
 \[
- \inf_{\mathcal A_n}\rho =
- \begin{cases}
-  3/2, & m=1,\\
-  8/3, & m=2,\\
-  2,   & m\ge3 .
- \end{cases}
+                       p^2\le\rho_R/\rho_L .
 \]
-\end{proposition}
-For \(m=1,2\), the upper horizon sign excludes \(L=0\) and the static
-family approaches the main-chart bound. For \(m\ge3\), the
-\href{https://github.com/JamesBrofos/black-lens/blob/043074b03fba3c82bfe8c07c59006e62667f1a53/notes/exceptions-nonzero.md}{exact reconstruction}
-on \(L=0\) gives a family in \(\mathcal A_n\) approaching
-\(2\). The limiting argument lies outside Lean.
-At \(n=3,10\) the main-chart infima are \(15/4,120/11\), respectively.
-The infimum over \(\mathcal A_n\) is \(2\) in both cases.
+Principal minors of the two exterior Gram matrices bound the endpoint
+residues. Interpolation of the angular matrix along the horizon then yields,
+for independent adjacent vectors, a common positive definite quadratic form
+of determinant one in which each squared length is at most
+\(\sqrt{\rho_R/\rho_L}\). The determinant bound follows by comparing the area
+spanned by the vectors with the product of their lengths. Parallel vectors
+have index zero. Full balance sets both products to one and forces \(p\le1\).
 
-\paragraph{Formalization and authorship.}
-The proofs are in
-\href{https://github.com/JamesBrofos/black-lens/tree/e184ba6a49bed339ea86a9d2093d9c56ed875ab6}{\texttt{JamesBrofos/black-lens} on GitHub},
-at revision \texttt{e184ba6a49be}. The original proof of Theorem~1 is at
-\href{https://github.com/JamesBrofos/black-lens/tree/043074b03fba3c82bfe8c07c59006e62667f1a53}{\texttt{043074b03fba}}.
-In \texttt{BlackLens},
-\texttt{balance\_pos\_of\_three\_residues} proves Theorem~1 and
-\texttt{no\_balance\_of\_three\_residues} excludes \(C=0\).
-The proofs use only \texttt{propext},
-\texttt{Classical.choice} and \texttt{Quot.sound} in Lean~4.34.1.
-Anthropic's Claude Code set up the study and transcribed the moduli
-equations. OpenAI Codex agents derived and reviewed arguments, wrote
-Lean proofs and verification scripts, and drafted this summary.
+The same estimate quantifies the obstruction. With \(k>0\) finite axis rods
+and \(p\ge2\), some corner has relative residue mismatch
+\(\lvert R_i-1\rvert/(R_i+1)\ge\tanh(\log(p)/k)\). In the original
+four-rod family~[3], the squared index is the winding term \(n^2\), and
+three axis residue signs alone force the balance function \(C\) to be strictly
+positive for every nonzero winding \(n\).
+The balanced black ring realizes \(p=0\), and doubly rotating
+Myers--Perry attains equality at \(p=1\). Exact six- and seven-rod examples exhibit consecutive balanced
+corners alongside an unbalanced one. A numerical search
+over 18 lens diagrams found no counterexample in 3,672 nonextreme trials.
 
-\begin{thebibliography}{2}
-\bibitem{rods} J.~Lucietti and F.~Tomlinson,
-\emph{Moduli space of stationary vacuum black holes from integrability},
-\href{https://arxiv.org/abs/2008.12761}{arXiv:2008.12761}.
-\bibitem{lens} J.~Lucietti and F.~Tomlinson,
-\emph{On the nonexistence of a vacuum black lens},
-\href{https://doi.org/10.1007/JHEP02(2021)005}{J. High Energy Phys. \textbf{02} (2021), 005}.
-\end{thebibliography}
+\small
+\textbf{Formalization.} Lean checks the index and mismatch bounds from the
+signed rod data. The geometric conclusion uses the published reduction from
+regular spacetimes to these data~[1] and the horizon topology theorem~[2].
+The main Lean theorem is \texttt{balanced\_horizon\_index} at revision
+\texttt{11d972e}. Its status is provisional pending user review.
+
+\begingroup\footnotesize
+\setlength{\parskip}{1pt}
+[1] J. Lucietti and F. Tomlinson, \emph{Moduli space of stationary vacuum black holes from integrability},
+\source{https://arxiv.org/abs/2008.12761}{arXiv:2008.12761}.\par
+[2] S. Hollands and S. Yazadjiev, \emph{Uniqueness theorem for 5-dimensional black holes with two axial Killing fields},
+\source{https://arxiv.org/abs/0707.2775}{arXiv:0707.2775}.\par
+[3] J. Lucietti and F. Tomlinson, \emph{On the nonexistence of a vacuum black lens},
+\source{https://arxiv.org/abs/2012.00381}{arXiv:2012.00381}.
+\endgroup
+
+{\footnotesize Claude Code set up the study and transcribed the moduli equations.
+OpenAI Codex agents derived and reviewed the arguments, wrote the Lean proofs and checks,
+and drafted this abstract.}
 \end{document}
