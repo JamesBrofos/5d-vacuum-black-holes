@@ -40,4 +40,6 @@ The general single-horizon study is complete. The [general report](REPORT-2026-1
 
 ## Trust
 
+The end-to-end spacetime formalization is in progress. The [outer statement](notes/spacetime-target.md) specifies the spacetime hypotheses and remaining geometric implications. The [lens-space construction](lean/BlackLens/HorizonLensQuotient.lean) tests the topology definitions for every coprime pair, including higher-index horizons. The [spacetime metric](lean/BlackLens/SpacetimeVacuum.lean) defines the vacuum equation intrinsically and checks it on five-dimensional Minkowski space.
+
 Lean derives the endpoint residue signs, corner balance and index bound from the normalized rod data, boundary determinant formulas and regular corner metric. The geometric corollary uses Lucietti and Tomlinson’s spacetime-to-boundary reduction and the orbit-space and horizon topology results of Hollands and Yazadjiev. [Boundary metric theorem](lean/BlackLens/RegularMetricIndex.lean) · [General hypotheses and sources](notes/general-conjecture.md) · [Four-rod assumptions](notes/problem.md)

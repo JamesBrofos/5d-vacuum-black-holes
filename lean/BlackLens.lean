@@ -216,6 +216,13 @@ import BlackLens.GeometricEndpoint
 import BlackLens.GeometricDataIndex
 import BlackLens.RegularAxisChart
 import BlackLens.RegularMetricIndex
+import BlackLens.SpacetimeVacuum
+import BlackLens.SpacetimeCausality
+import BlackLens.SpacetimeAsymptoticEnd
+import BlackLens.SpacetimeMinkowskiEnd
+import BlackLens.HorizonLensQuotient
+import BlackLens.HorizonSectionTopology
+import BlackLens.SpacetimeHorizonSection
 
 /-!
 # Black lens study
