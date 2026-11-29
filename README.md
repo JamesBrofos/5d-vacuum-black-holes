@@ -8,6 +8,13 @@
 
 This strengthens uniqueness at a fixed rod diagram by determining which diagrams are possible in the first place. [One-page proof sketch](classification-summary.pdf) · [Guide to the notes](notes/README.md)
 
+<details>
+<summary><b>Background for non-specialists</b></summary>
+
+In ordinary four-dimensional general relativity, a famous set of uniqueness theorems shows that every stationary black hole in vacuum is a Kerr black hole, fixed entirely by its mass and spin. Add a fifth dimension, as string theory and many models of quantum gravity do, and that simplicity breaks down. In 2002 physicists found a "black ring," whose horizon is shaped like a doughnut rather than a sphere, and the equations seemed to allow many more exotic shapes: horizons that are twisted three-dimensional "lens spaces," and black holes surrounded by extra topological "bubbles." Whether any of these can exist as smooth, physically sensible solutions was an open question. This repository answers it for the standard symmetric setting: black holes that don't change in time, rotate in two independent planes, and have a single non-extremal horizon. In that setting, the only possibilities are the known spherical Myers–Perry black hole and the Pomeransky–Sen'kov black ring. Every other shape is ruled out, because it would require a conical singularity somewhere along its rotation axes. The proof reduces Einstein's equations to a finite set of boundary data along those axes and shows that the smoothness conditions can be met only in those two cases. Every step from the published equations onward is machine-checked in the Lean proof assistant, while the reduction from a full spacetime to that boundary data rests on cited theorems from the literature.
+
+</details>
+
 ## What the classification covers
 
 The intended spacetime is five-dimensional, analytic, stationary, asymptotically flat and vacuum, with positive mass, two commuting rotational symmetries and one connected nonextremal horizon. Its domain of outer communication satisfies the global hypotheses of Hollands–Yazadjiev §2, including global hyperbolicity. A *rod* is an interval on the boundary of the space obtained by quotienting out the symmetries. It records where a particular circle of rotation shrinks, or where the horizon lies. Smoothness requires primitive integer rotation generators, smooth axis junctions and balance without a conical defect. [Geometric hypotheses](notes/trust-boundary.md)
