@@ -6,7 +6,7 @@ continuously while both neighboring circles keep the label $(0,1)$.
 The question is whether the observed \emph{lengths} and angular momenta can also
 be those of an explicit solution.
 
-\begin{definition}[Physical comparison data]\label{def:physical}
+\begin{definition}\label{def:physical}
   In one common ordered, oriented angular basis record the lists of finite axes
   to the left and right of $H$, each generator and its physical Weyl length, the
   physical horizon length $\ell_H$, and the ordered pair $J=(J_1,J_2)$.
@@ -21,7 +21,7 @@ be those of an explicit solution.
   the two angular coordinates.
 \end{definition}
 
-\begin{proposition}[Recovering a ring parameter]\label{prop:ringparam}
+\begin{proposition}\label{prop:ringparam}
   Suppose the geometric inputs of \cref{hyp:geometry} have the four-rod shape of
   \cref{thm:rods} and the two momenta are normalized at their measured mass by
   \cref{eq:units}.
@@ -34,9 +34,14 @@ be those of an explicit solution.
   Work first in the order $L,H,D,R$.
   Change the finite complementary frame and orient the collapsing generator as
   in \cref{def:physical}.
-  In this frame spectral symmetry gives the four-rod charge and potential
-  equations \citep[(251)--(252)]{lt}, and corner balance gives the zero of the
-  balance polynomial $C_{\rm bal}$.
+  Denote the two components of the upper endpoint potential $b_D^+$ in this
+  frame by $f^D_0,f^D_1$.
+  Spectral symmetry gives their equations and the two charge equations
+  \citep[(251)--(252)]{lt}.
+  At the ordinary corner $D|R$ put
+  $C_{\rm bal}=-2\lambda_D(\lambda_H+\lambda_D)(r_D^++r_R^-)$.
+  This is the balance polynomial of \citet[(37)]{lens} at zero winding.
+  By \cref{def:balance} it vanishes.
   The denominator $\mathcal D=2\lambda_H\lambda_D r_D^-$ is strictly positive by
   \cref{def:signed}.
   The reduction from the original list, including the allowed frame change, is
@@ -119,7 +124,7 @@ be those of an explicit solution.
   \proofsource{RingFourRodChartInverse}{fourRod_chart_inverse}{233}.
 \end{proof}
 
-\begin{example}[A regular ring passes the test]\label{ex:ring}
+\begin{example}\label{ex:ring}
   Take $u=1/2$, $v=0$.
   Then $U=1/4$ and \cref{eq:er} gives
   \begin{align*}
@@ -135,27 +140,29 @@ be those of an explicit solution.
   bulk vacuum metric in Lean.
 \end{example}
 
-\begin{hypothesis}[Measurement, comparison solutions and uniqueness]
+\begin{hypothesis}
 \label{hyp:comparison}
-  Use $\mathcal I$ of \cref{def:physical} on the exterior $X$ under study and on
-  actual comparison exteriors in the same global class.
-  The rods of $X$ in this record agree with the canonical rods of
-  \cref{hyp:geometry} after multiplying the normalized lengths by $\alpha/2$;
-  its momenta are the very ones in \cref{eq:units} at its positive mass.
-  Each explicit balanced ring at a specified mass and parameter has the record
-  computed from its published metric.
-  For every positive physical $\ell$ and ordered pair $J$ there is a subextremal
-  Myers--Perry comparison exterior with empty finite-axis lists, horizon length
-  $\ell$ and momenta $J$.
-
-  Two members with the same full record and $J\ne(0,0)$ have isometric domains
-  of outer communication, by \citet[Theorem~5]{hy09} in the $D=5,s=4$ case.
-  For $J=(0,0)$ the staticity criterion $\sum_i\Omega_i J_i=0$ applies to this
-  connected non-toroidal section, giving a hypersurface-orthogonal time
-  symmetry.
-  Static asymptotically flat vacuum uniqueness then gives the
-  Schwarzschild--Tangherlini metric, with scale fixed by $\ell_H$
-  \citep{fl,gis,tangherlini}.
+  Use $\mathcal I$ of \cref{def:physical} for the exterior $X$ and the
+  comparison exteriors, all in the class of \cref{ass:class}.
+  Assume the following identifications and uniqueness statements.
+  \begin{enumerate}[label=(\roman*),leftmargin=*]
+  \item The rods measured on $X$ agree with the canonical rods of
+    \cref{hyp:geometry} after multiplying the normalized lengths by $\alpha/2$.
+    Its measured momenta give $j_i$ by \cref{eq:units} at its positive mass.
+  \item Each explicit balanced ring at the specified mass and parameter has
+    the interval lengths and momenta computed from its published metric.
+  \item For each physical horizon length $\ell>0$ and ordered pair $J$ there
+    exists a nondegenerate Myers--Perry comparison exterior with empty
+    finite-axis lists, horizon length $\ell$ and momenta $J$.
+  \item Two members with the same full record and $J\ne(0,0)$ have isometric
+    domains of outer communication, by \citet[Theorem~5]{hy09} with $D=5,s=4$.
+  \item If $J=(0,0)$, then $\sum_i\Omega_i J_i=0$.
+    For a connected non-toroidal section the staticity criterion gives a
+    stationary field orthogonal to a family of spacelike hypersurfaces.
+    Static vacuum uniqueness identifies the asymptotically flat exterior as
+    Schwarzschild--Tangherlini, with scale fixed by $\ell_H$
+    \citep{fl,gis,tangherlini}.
+  \end{enumerate}
   The formal assumptions are
   \proofsource{SphereClassification}{PublishedExteriorUniqueness}{37} and the
   family and measurement equalities in
@@ -189,7 +196,7 @@ Each level of $t$ is therefore Cauchy.
 The collar estimate and the geometric realization of the comparison maps are
 steps outside the formal classification.
 
-\begin{theorem}[Exterior classification]\label{thm:exteriors}
+\begin{theorem}\label{thm:exteriors}
   Let $X$ satisfy \cref{ass:class,hyp:geometry,hyp:comparison}.
   Its domain of outer communication is isometric to that of a Myers--Perry black
   hole or a balanced Pomeransky--Sen'kov black ring, including the singly
@@ -220,7 +227,7 @@ steps outside the formal classification.
   equivalence relation interpreted as isometry of the domains in \cref{def:doc}.
 \end{proof}
 
-\begin{example}[The same mass and spins can occur three times]\label{ex:three}
+\begin{example}\label{ex:three}
   Fix $M>0$, $j_2=0$, and $j_1=\sqrt{8}/3$.
   For singly spinning Myers--Perry the horizon length in mass units is
   $1-j_1^2=1/9$.
@@ -241,11 +248,11 @@ steps outside the formal classification.
   of \cref{def:units}.
 \end{example}
 
-\input{fig-charges}
+\input{figures/fig-charges}
 
 \paragraph{What has been checked.}
 The unconditional finite-dimensional statement is \cref{thm:rods}, with the
-explicit predicates of \cref{def:index,def:signed}.
+explicit predicates of \cref{def:admissible,def:signed,def:balance}.
 \Cref{thm:exteriors} additionally uses the geometry and the comparison
 measurements.
 Lean checks a full real-transport instance for the physical Tangherlini metric.

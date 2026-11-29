@@ -39,213 +39,83 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-A sphere and a ring can have the same mass and angular momenta in
-five-dimensional vacuum gravity.
-What observation distinguishes them, and what excludes a third kind of horizon?
-We describe the two rotations by recording which circle shrinks on each interval
-along the boundary of their orbit space.
-We prove that signed single-horizon data with a primitive angular lattice and
-balance at every ordinary corner admit just two interval diagrams.
-We then explain how the geometric reduction, the measured data of the known
-solutions and exterior uniqueness identify the exterior as Myers--Perry or
-Pomeransky--Sen'kov.
-The argument applies to the regular, stationary, biaxially symmetric,
-asymptotically flat class specified below.
-The finite-dimensional implications are formalized in Lean.
-The passage from a general spacetime to their hypotheses includes analytic
-arguments on paper.
+Under the geometric and comparison hypotheses specified below, every regular,
+analytic, asymptotically flat, stationary vacuum black hole in five dimensions
+with two axial symmetries and a single connected, nondegenerate horizon has
+the exterior geometry of a Myers--Perry black hole or a balanced
+Pomeransky--Sen'kov black ring.
+The horizon sections are respectively $S^3$ and $S^1\times S^2$.
+The proof records the circle of rotations fixing each axis interval on the
+boundary of the space of symmetry orbits.
+The vacuum equations constrain the metric at the ends of these intervals.
+Smoothness at each axis junction then excludes every sequence except the
+spherical diagram and the ring diagram with one finite axis.
+Matching the surviving intervals and the two angular momenta to explicit
+solutions gives the exterior isometry by uniqueness.
+In particular, a lens space of order at least two cannot occur as a horizon
+section in this class.
 \end{abstract}
 
-\section{Two rotations and a horizon}\label{sec:geometry}
+\section{Introduction}\label{sec:introduction}
 
-Take a point of ordinary Euclidean space and rotate it about the vertical axis.
-The circle traced by the point has circumference $2\pi r$, where $r$ is its
-distance from the axis.
-At $r=0$ the entire circle consists of one point.
-Four spatial dimensions allow two independent rotations of this kind.
-Much of the classification turns on a simple question.
-If a circle shrinks at one pole of a black hole, which circle shrinks at the
-other pole?
+Which geometries can surround a single black hole in five-dimensional vacuum
+gravity?
+Even two black holes with the same mass and angular momenta can have horizons
+of different topology.
+Here the topology refers to a spatial section of the horizon, a
+three-dimensional manifold in a spacetime with four spatial dimensions.
+\citet{tangherlini} obtained a static solution with a spherical section $S^3$.
+\citet{mp} found a family with the same topology that can rotate independently
+in two planes.
+\citet{er} then constructed a rotating black ring with section
+$S^1\times S^2$.
+They exhibited a range of masses and angular momenta for which one spherical
+hole and two distinct rings have the same charges.
+\citet{ps} found a ring with two independent angular momenta.
 
-There are two distinct questions to answer.
-The first asks which sequences of shrinking circles can meet the smoothness
-conditions.
-It leads to \cref{thm:rods}.
-The second asks whether an observer can identify the exterior geometry once
-those circles, their interval lengths and the angular momenta have been
-measured.
-We answer it in \cref{thm:exteriors}.
-The example in \cref{fig:charges} explains why the interval lengths enter that
-measurement.
+What additional measurement distinguishes these solutions?
+Consider all points obtained from one another by a time translation and the
+two rotations as a single point.
+The resulting space of orbits has a boundary divided into intervals.
+On each axis interval a particular circle of rotations fixes every point
+above it.
+One can record that circle, the order of the intervals and their lengths.
+\citet{harmark} described such interval diagrams for explicit solutions.
+\citet{hy07} proved a uniqueness theorem using the diagram and the asymptotic
+charges.
+They showed that a horizon section must be a sphere, a ring, or a lens space
+(a finite cyclic quotient of $S^3$).
+For the rotating case, the later theorem of \citet[Theorem~5]{hy09} uses the
+interval data and the two angular momenta.
+Uniqueness answers what happens when these measurements agree.
+It leaves open which measurements a smooth vacuum metric can realize.
 
-\begin{example}[Two planes of rotation]\label{ex:flat}
-  Identify $\RR^4$ with $\mathbb C^2$.
-  A point then has the form $(r_1e^{i\phi_1},r_2e^{i\phi_2})$.
-  Each angle has period $2\pi$.
-  With time coordinate $t$, the flat metric is
-  \begin{align}
-    ds^2=-dt^2+dr_1^2+r_1^2d\phi_1^2+dr_2^2+r_2^2d\phi_2^2.
-    \label{eq:flat}
-  \end{align}
-  If we identify points related by time translations and rotations, only
-  $(r_1,r_2)$ remains.
-  The quadrant $r_1,r_2\geq 0$ is thus the \emph{orbit space}.
-  In its interior both rotations move the point.
-  On $r_2=0$ the second rotation fixes it.
-  At the origin both rotations fix it.
-  To draw the quadrant as a half-plane, put
-  \begin{align}
-    \rho=r_1r_2,\qquad z=\tfrac12(r_2^2-r_1^2).
-    \label{eq:flatweyl}
-  \end{align}
-  Indeed, $r_1^2=\sqrt{\rho^2+z^2}-z$ and $r_2^2=\sqrt{\rho^2+z^2}+z$.
-  The two edges become the negative and positive $z$-axes, as shown in
-  \cref{fig:weyl}.
-  On the negative axis the shrinking rotation has direction $(0,1)$, and on the
-  positive axis it has direction $(1,0)$.
-\end{example}
+\citet{lt} reduced this existence question to constraints on the metric along
+the intervals.
+For a proposed lens with one finite axis, \citet{lens} proved that two singly
+spinning configurations develop a conical singularity and gave numerical
+evidence for the general two-spin case.
+One can detect a conical singularity by measuring small circles.
+On a regular axis the ratio of the orbit circumference to its proper radius
+tends to $2\pi$.
+Even excluding that particular diagram would leave a further possibility.
+Extra axis intervals farther from the horizon could change the exterior while
+preserving the topology of its horizon section.
 
-\input{fig-coordinates}
+We take the intervals in arbitrary finite number on either side of the horizon.
+Our first result, \cref{thm:rods}, shows that the endpoint conditions allow
+only a spherical diagram with no finite axis or a ring diagram with one.
+Our second result, \cref{thm:exteriors}, identifies the exterior in each case
+up to isometry, a diffeomorphism preserving the spacetime metric.
+It uses the boundary data of the actual spacetime and the measured parameters
+of the comparison solutions, as specified in
+\cref{hyp:geometry,hyp:comparison}.
+The single-spin black ring and the static spherical hole are included.
 
-\begin{definition}[Black hole exterior]\label{def:doc}
-  A spacetime is a manifold with a metric of signature $(-,+,+,+,+)$ and a
-  choice of future direction.
-  A future causal curve has timelike or lightlike tangent.
-  Fix an asymptotically flat end, where an observer far away can emit and
-  receive light signals.
-  The \emph{domain of outer communication} is the region that can both receive a
-  signal from that end's past null infinity and send a signal to its future null
-  infinity.
-  The future event horizon bounds the region from which escape to future null
-  infinity is possible.
-  A \emph{horizon section} is a spacelike cut meeting the horizon generators
-  once.
-  In five dimensions a section is three-dimensional.
-  \Cref{fig:doc} illustrates the signal condition for a static spherical
-  exterior.
-\end{definition}
+\section{Preliminaries}\label{sec:geometry}
 
-\input{fig-doc}
-
-\begin{assumption}[Spacetimes under consideration]\label{ass:class}
-  We consider an analytic vacuum spacetime, meaning that the metric is locally
-  analytic in suitable coordinates and its Ricci curvature tensor satisfies
-  $\mathrm{Ric}(g)=0$, with one ordinary asymptotically flat end of positive ADM
-  mass $M$.
-  We use units $G_5=c=1$.
-  The ADM mass and the angular momenta $J_1,J_2$ are the conserved energy and
-  rotational charges measured at spatial infinity.
-  A \emph{Killing field} generates a flow preserving the metric.
-  The complete stationary Killing field $T$ is time translation of unit norm
-  squared $-1$ at infinity in the limit.
-  Two commuting axial Killing fields $m_1,m_2$ commute with $T$ and generate an
-  effective action of $\TT^2=S^1\times S^1$ with the periods of \cref{ex:flat}.
-  Effective means that only the identity fixes every point.
-
-  We impose the end, action and slice hypotheses of \citet[\S2(a)--(d), $D=5$,
-  $s=4$]{hy09}.
-  In particular, the exterior is globally hyperbolic (it admits a spacelike
-  surface that every inextendible causal curve crosses exactly once).
-  There is a connected acausal spacelike hypersurface, asymptotic to a
-  constant-time slice, whose closure has a compact horizon section as its
-  manifold boundary.
-  Acausal means that no two of its points are joined by a causal curve.
-  There is one connected, nondegenerate horizon.
-  Its null generator is $K=T+\Omega_1m_1+\Omega_2m_2$ with constant angular
-  velocities.
-  Nondegeneracy means its surface gravity $\kappa$, defined by
-  $\nabla_KK=\kappa K$ on the horizon, is nonzero.
-  Axes, their junctions and the horizon are regular.
-  We use the differentiated asymptotic falloff in the cited end hypotheses.
-\end{assumption}
-
-For \cref{ass:class} the orbit-space theorem gives a closed Weyl half-plane with
-boundary $\rho=0$.
-Write $\Gamma_{ab}=g(X_a,X_b)$ for the \emph{Gram matrix} of $X=(T,m_1,m_2)$.
-In physical Weyl coordinates $\rho^2=-\det\Gamma$.
-This recovers $\rho=r_1r_2$ directly from \cref{eq:flat}.
-The second coordinate in \cref{eq:flatweyl} is its harmonic conjugate in the
-quadrant, with the origin and orientation chosen as in \cref{fig:weyl}.
-The boundary splits into maximal intervals, called \emph{rods}, on which the
-same symmetry degenerates.
-On an open axis rod some angular field vanishes.
-On the open horizon rod $K$ is null and orthogonal to all three fields.
-The ordered boundary, with $a,b\geq0$, has the form
-\begin{align}
-  L,A_1,\ldots,A_a,H,B_1,\ldots,B_b,R .
-  \label{eq:diagram}
-\end{align}
-$L,R$ extend to infinity.
-All other intervals have positive finite Weyl length.
-This is a difference of $z$ coordinates, and has units of length squared in five
-spacetime dimensions.
-$H$ denotes the orbit image of the horizon section.
-No part of the drawing represents a spatial line running through the black hole.
-The orbit and interval theorems are due to \citet[Theorem~4 and \S4]{hy09}.
-
-\begin{definition}[Admissible angular lattice and horizon index]
-\label{def:index}
-  A vector $v=(m,n)\in\ZZ^2$ specifies the circle generated by $m m_1+n m_2$.
-  A \emph{primitive} vector satisfies $\gcd(|m|,|n|)=1$ so the parametrization
-  goes around once.
-  The two choices $\pm v$ give the same circle.
-  We require each axis vector to be primitive in the same angular lattice,
-  $v_L=(0,1)$, $v_R=(1,0)$, and $|\det(v,w)|=1$ at each ordinary corner, where
-  two axes meet.
-  Indeed, the two rotations on the independent local polar planes must give a
-  basis of the period lattice for a smooth corner.
-  Let $v_-$ and $v_+$ denote the axis vectors immediately before and after $H$.
-  Define
-  \begin{align}
-    p=|\det(v_-,v_+)| .\label{eq:index}
-  \end{align}
-  These two axes meet opposite ends of an interval of positive length.
-  Smoothness at an ordinary corner places no unit-determinant condition on this
-  pair.
-\end{definition}
-
-\begin{proposition}[Reading the horizon]\label{prop:top}
-  For the regular horizon section in \cref{ass:class}, parallel neighboring
-  circles give $S^1\times S^2$ and neighboring circles that form an integral
-  basis give $S^3$.
-  If the section is a lens space $L(n,q)$ with $n>0$ and $\gcd(n,|q|)=1$, then
-  $p=n$.
-\end{proposition}
-\begin{proof}
-  The orbit theorem identifies the section with two solid tori glued along their
-  common boundary torus.
-  To see the tori, move from an interior orbit of $H$ to one endpoint.
-  The shrinking circle sweeps out a disk, while its primitive complement remains
-  a circle.
-  Thus the disk boundary, or \emph{meridian}, on each side is the circle
-  labelled by $v_-$ or $v_+$.
-  If the meridians are parallel, the same circle caps off at both ends, making
-  $S^2$, and its complement gives the $S^1$ factor.
-  If the meridians form a basis, use them as the two angles of
-  \begin{align}
-    (\cos\theta\,e^{i\phi_1},\sin\theta\,e^{i\phi_2})\in S^3\subset\mathbb C^2,
-    \qquad 0\leq\theta\leq\pi/2.
-  \end{align}
-  Each angle collapses at its assigned end, giving precisely the gluing above.
-  In general the two meridians kill the corresponding loops of the torus, giving
-  the fundamental group (loops up to continuous deformation)
-  $\ZZ^2/\langle v_-,v_+\rangle$.
-  For independent vectors the number of elements is the area $|\det(v_-,v_+)|$
-  of their lattice parallelogram.
-  Parallel primitive vectors give an infinite cyclic group.
-  The lens space $L(n,q)$ is $S^3$ modulo the free rotation
-  $(z_1,z_2)\mapsto(e^{2\pi i/n}z_1,e^{2\pi iq/n}z_2)$.
-  Its simply connected cover $S^3$ has $n$ sheets, so its fundamental group has
-  $n$ elements.
-  Comparing the orders proves the claim.
-  The geometric gluing used here is \citet[Proposition~2 and \S4]{hy07}.
-\end{proof}
-
-For example, the neighbors $(0,1)$ and $(2,1)$ allow $p=2$ in \cref{eq:index}.
-Appending $(1,0)$ beyond $(2,1)$ gives an admissible pair of labels at the
-ordinary junction, since $|\det((2,1),(1,0))|=1$.
-This candidate black lens has the rod order studied by \citet{lens}.
-To decide whether the metric can be regular we need Einstein's equations.
+\input{spacetimes}
+\input{orbits}
 
 \input{boundary}
 \input{chains}

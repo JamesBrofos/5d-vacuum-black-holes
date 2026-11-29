@@ -1,7 +1,7 @@
 \section{Why a ring has only one finite axis}\label{sec:chain}
 
 To finish the ring case, suppose that $p=0$ and the data are signed, admissible
-and balanced in the sense of \cref{def:index,def:signed}.
+and balanced in the sense of \cref{def:admissible,def:signed,def:balance}.
 At least one finite axis is present, since $v_L$ and $v_R$ are independent.
 There are two ways to distribute the axes.
 \Cref{prop:s} will in fact apply independently of $p$.
@@ -14,7 +14,7 @@ classification.
 
 \subsection{Finite axes on one side}\label{sec:oneside}
 
-\begin{lemma}[Terminal estimates]\label{lem:terminal}
+\begin{lemma}\label{lem:terminal}
   Orient the diagram with all finite axes to the right.
   If there are at least two, the terminal pole estimates supply real numbers
   $0<L_0<1$, $0\leq u\leq L_0$ and $m$ satisfying
@@ -25,14 +25,22 @@ classification.
   \end{align}
 \end{lemma}
 
-Here is where these estimates come from.
+To extract the estimates from the matrices in \cref{def:transfer}, take the
+pole column $(b_1,b_2,1)\trans$ at a node, express it in the frame of a given
+rod by the intervening transitions, and apply the desired row.
+The resulting scalar is the row's \emph{reading} at that pole.
+Its square times the doubled residue magnitude is the nonnegative weight used
+in a diagonal entry of the Gram calculation of \cref{lem:principal}.
+We use the term \emph{pressure identity} for a relation between such weights
+obtained from the exterior time row and the corner equations.
 The first finite generator is $\pm(0,1)$ since it is parallel to the left
 exterior; its sign can be chosen by changing the angular orientation.
 A separate one-spin exclusion treats vanishing transverse momentum for a chain
 of length at least two.
 For the remaining case let $Y,Z$ denote the last two ordinary nodes in the
-normalized ordinate starting at zero and let $q$ be the doubled positive
-magnitude at $Z$.
+normalized ordinate starting at zero.
+Write $q=2r_R^-$ for the doubled lower residue of the right exterior axis at
+$Z$.
 Take $u=Y/Z$, $L_0=1-1/q$.
 In terms of the lower right exterior time potential $\beta_R$,
 $m=q(1+\omega_1\beta_R)$ is the signed reading of the shifted exterior angular
@@ -54,8 +62,6 @@ The last ordinary square uses $m^2/q$ of the total exterior norm.
 The first distinct pole bounds $m^2$ from above.
 Substitution of the two terminal pressure identities and this last square into
 \cref{eq:terminalcs} gives \cref{eq:terminal}.
-A pressure identity here is an identity for pole weights obtained from the time
-row of the matrix in \cref{eq:native}.
 The extraction, including the case of exactly two proposed axes, is given in
 \proofsource{RingOneSidedOriented}{oriented_ring_unbalanced}{38},
 \proofsource{RingTerminalMassReduction}{terminal_mass_contradiction}{8}, and the
@@ -63,13 +69,13 @@ The extraction, including the case of exactly two proposed axes, is given in
 It requires two distinct ordinary nodes.
 A four-rod ring has just one.
 
-\begin{proposition}[One-sided rings]\label{prop:oneside}
+\begin{proposition}\label{prop:oneside}
   If at least one of the two lists in \cref{eq:diagram} is empty and $p=0$, full
   balance of signed admissible data forces exactly one finite axis.
 \end{proposition}
 \begin{proof}
   Reflection reverses the interval order and swaps the angular coordinates so
-  that the exterior labels return to those of \cref{def:index}.
+  that the exterior labels return to those of \cref{def:admissible}.
   This preserves the signed conditions, the lattice, balance and $p$.
   Put the proposed axes on the right.
   To exclude two or more, we show that \cref{eq:terminal} is impossible.
@@ -112,7 +118,7 @@ allowing equality.
 The smaller side in what follows is selected by this comparison of residues.
 It can be identified before knowing the number of axes on either side.
 
-\begin{lemma}[The first finite axis]\label{lem:singleton}
+\begin{lemma}\label{lem:singleton}
   Under these assumptions a balanced split diagram with $p=0$ has at least two
   finite axes on the smaller side.
 \end{lemma}
@@ -137,18 +143,19 @@ It can be identified before knowing the number of axes on either side.
 For two or more axes on the left there is a time reading at their \emph{first
 interior junction}.
 It differs from the exterior time reading in \cref{lem:singleton}.
-In general define $\tau$ as the time component of the first finite rod's upper
-pole column transported into the left exterior frame, namely
+Let $s$ be the length of the first finite rod $A_1$, whose lower end is at zero.
+Define $\tau$ as the time component of its upper pole column transported into
+the left exterior frame,
 $[F_L^{-1}P_0(s)F_{A_1}(b^+_{A_1},1)\trans]_1$.
 Under the balance and ordering hypotheses the first generator aligns with
 $(1,0)$.
 Orient it as $(1,0)$ and take $(0,1)$ as its complement.
-Let this rod have length $s$ and upper potential $(f_0,f_1)$, and let $\beta$ be
-the upper time potential of $L$.
+Write $(f_0,f_1)$ for its upper potential and $\beta$ for the first component
+of the upper potential of $L$.
 In this frame the first interior reading is $\tau=f_0-\beta f_1/s$ up to choices
 of signs; only $|\tau|$ is needed.
 
-\begin{lemma}[First interior time estimate]\label{lem:time}
+\begin{lemma}\label{lem:time}
   Assume signed admissible data with at least two left finite axes, at least one
   right finite axis and $P\leq q$.
   Balance implies $|\tau|<1$.
@@ -200,9 +207,9 @@ This is the scalar step in
 The estimate keeps the sum of all remaining pole squares.
 Setting the unexamined poles to zero would give a result for a shorter list.
 
-\input{fig-split}
+\input{figures/fig-split}
 
-\begin{proposition}[The ordered split exclusion, Theorem S]\label{prop:s}
+\begin{proposition}\label{prop:s}
   Signed admissible data with at least two left finite axes, at least one right
   finite axis and $P\leq q$ cannot balance.
 \end{proposition}
@@ -265,7 +272,7 @@ Setting the unexamined poles to zero would give a result for a shorter list.
   \proofsource{RingTheoremS}{smaller_side_split_unbalanced}{13}.
 \end{proof}
 
-\begin{theorem}[Classification of rod diagrams]\label{thm:rods}
+\begin{theorem}\label{thm:rods}
   Every signed, balanced single-horizon datum with an admissible angular lattice
   has exactly one of the following shapes.
   With no finite axis the order is $L,H,R$ and $p=1$.
@@ -284,7 +291,7 @@ Setting the unexamined poles to zero would give a result for a shorter list.
   This is \proofsource{Main}{Review.rod_diagrams}{32}.
 \end{proof}
 
-\input{fig-horizons}
+\input{figures/fig-horizons}
 
 By \cref{lem:residues}, \cref{thm:rods} applies to the geometric inputs.
 If the horizon section were $L(n,q)$ of order $n\geq2$, \cref{prop:top} would

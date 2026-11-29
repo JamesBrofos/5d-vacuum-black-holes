@@ -98,6 +98,17 @@
 \newtheorem{remark}{Remark}
 \newtheorem{fact}{Fact}
 
+% End statements with a diamond. Proofs keep the amsthm square.
+\newcommand{\statementend}{\ensuremath{\lozenge}}
+\newcommand{\markstatement}[1]{%
+  \AtBeginEnvironment{#1}{\pushQED{%
+    \renewcommand{\qedsymbol}{\statementend}\qed}}%
+  \AtEndEnvironment{#1}{\popQED}}
+\markstatement{definition}
+\markstatement{assumption}
+\markstatement{hypothesis}
+\markstatement{example}
+
 \NewDocumentEnvironment{problem}{oo}{
   \par\noindent\textbf{Problem%
   \IfValueT{#1}{~#1}%
