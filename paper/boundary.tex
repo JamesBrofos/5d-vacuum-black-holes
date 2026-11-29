@@ -1,0 +1,384 @@
+\section{What the metric supplies on an interval}\label{sec:boundary}
+
+Recall from \cref{eq:flat} that a vanishing circle makes one row of the Gram
+matrix zero.
+The other two rows still contain information.
+On an open axis the stationary field and a complementary angular field span a
+Lorentzian two-plane.
+On the horizon away from its poles the two angular fields span a positive
+definite two-plane.
+Thus the determinant of the surviving two-by-two block has opposite signs in the
+two situations.
+We shall see that even the way this determinant goes to zero at the end of an
+interval constrains the distant intervals.
+
+\begin{definition}[Mass units]\label{def:units}
+  Set $\alpha=8M/(3\pi)$.
+  If $z_0$ is the first finite endpoint, write $y=2(z-z_0)/\alpha$ on the
+  boundary.
+  For a rod of physical Weyl length $\ell$, and for the two rotations, put
+  \begin{align}
+    \lambda=\frac{2\ell}{\alpha},\qquad
+    \omega_i=\sqrt{\alpha}\,\Omega_i,\qquad
+    j_i=\sqrt{\frac{27\pi}{32}}\,\frac{J_i}{M^{3/2}}.
+    \label{eq:units}
+  \end{align}
+  In these units the single-horizon mass identity gives
+  $h=\lambda_H=1-\omega_1j_1-\omega_2j_2$ \citep[(216)--(220)]{lt}.
+  Whenever we use physical boundary blocks below in mass units, the metric is
+  $g/\alpha$, the time field is $\sqrt\alpha\, T$ and the two angular fields
+  keep their original periods.
+\end{definition}
+
+Why is finite-dimensional algebra available at all?
+For $\rho>0$ the vacuum equations for the three Killing fields include the
+matrix equation
+\begin{align}
+  \partial_\rho(\rho\,\Gamma_\rho\Gamma^{-1})
+  +\partial_z(\rho\,\Gamma_z\Gamma^{-1})=0.
+  \label{eq:reduced}
+\end{align}
+Subscripts denote partial derivatives.
+An auxiliary linear system has \cref{eq:reduced} as its compatibility condition:
+differentiating a solution in the two coordinate orders must give the same
+answer.
+One can solve the linear system along each boundary interval.
+The changes of basis between solutions on successive intervals multiply.
+This is the origin of the rational matrices below \citep[\S\S2--3]{lt}.
+
+\begin{definition}[Normalized rod datum and its matrices]\label{def:native}
+  A datum consists of $(j_1,j_2,\omega_1,\omega_2)$ and the two finite-axis
+  lists in \cref{eq:diagram}.
+  Each finite axis carries its length, an invertible adapted basis matrix $F_I$
+  and a two-component upper potential $b_I^+$.
+  The potentials are scalar functions obtained by integrating the vacuum twist
+  equations, which measure how the Killing fields rotate relative to one
+  another.
+  Their differential definitions are given in \cref{app:matrices}.
+  Their additive constants are set by $b_I^-=(0,0)$ at the lower end of each
+  finite rod; on $H$ the upper value is $(j_1,j_2)$.
+  The axis frame has the block form $F_I=\diag(1,A_I)$ with $A_I$ a real
+  invertible two-by-two matrix of determinant $\pm1$.
+  It has the shrinking angular generator in the last row of $F_I^{-1}$.
+  In the geometric application it comes from the rotations of \cref{def:index}.
+  The two exterior frames, the horizon frame, and the exterior endpoint
+  potentials are fixed functions of the datum.
+  Their explicit construction is in \cref{app:matrices}.
+
+  Here is the rational matrix that will be used on rod $I$.
+  For an indeterminate $y$, node $Z$ and end potential $b$ form
+  \begin{align}
+    X_I(b,y-Z)=F_I
+       \begin{pmatrix}-1&0&b_1\\0&-1&b_2\\0&0&y-Z\end{pmatrix}
+       F_I^{-1}.
+    \label{eq:block}
+  \end{align}
+  The forward transition at $I|J$ is $P_Z=X_I(b_I^+,y-Z)^{-1}X_J(b_J^-,y-Z)$ for
+  $y\ne Z$.
+  Put $C=\diag(-1,1,-1)$.
+  Let $P_{<I}$ be the ordered product of the transitions before $I$, and
+  $P_{>I}$ that of all the transitions from the upper end of $I$ onward.
+  An empty product is the identity.
+  Define
+  \begin{align}
+    K_I(y)=-F_I^{-1}P_{<I}^{-1} C\, P_{>I}\trans(F_I^{-1})\trans.
+    \label{eq:native}
+  \end{align}
+  The variable $y$ in \cref{eq:block,eq:native} is a spectral parameter.
+  In the boundary metric identities we evaluate it at the ordinate of the point
+  being measured.
+  This is why the same symbol can serve both purposes.
+\end{definition}
+
+After multiplication by the product of the node factors, each entry of
+\cref{eq:native} is a polynomial.
+In fact \cref{eq:block} has determinant $y-Z$ and its inverse has only one such
+denominator.
+When the finite lengths are positive the nodes are distinct, so $K_I$ has at
+most simple poles.
+At a finite end $Z$ of $I$ define its residue $r_I^\pm$ by
+\begin{align}
+  (K_I)_{33}(y)=\frac{2r_I^\pm}{y-Z}+O(1).
+  \label{eq:res}
+\end{align}
+Here $-$ denotes the lower end and $+$ the upper end; the factor of two follows
+the doubled ordinate of \cref{def:units}.
+Matrix indices in the paper start at one.
+
+\begin{definition}[Signed data and balance]\label{def:signed}
+  A datum is \emph{signed} when the finite lengths including $h$ are strictly
+  positive, the axis frames and zero lower gauges obey \cref{def:native}, the
+  cleared matrix $(\prod_Z(y-Z))\,C\prod_Z P_Z(y)$ is symmetric as a polynomial
+  in $y$, and the incident residues at every finite end have the following
+  signs:
+  \begin{align}
+     r_I^->0,\quad r_I^+<0 \quad&\text{on axes, at ends which exist},\\
+     r_H^-<0,\quad r_H^+>0 \quad&\text{on the horizon}.
+  \end{align}
+  Multiplying by the common scalar denominator makes symmetry off the nodes
+  equivalent to this polynomial identity.
+  We call the datum \emph{balanced} when, at every ordinary axis--axis junction
+  $I|J$,
+  \begin{align}
+    r_I^+ + r_J^-=0. \label{eq:balance}
+  \end{align}
+  There is one such equation per finite axis.
+  Neither pole of $H$ is an ordinary junction.
+\end{definition}
+
+\begin{hypothesis}[Geometric boundary data]\label{hyp:geometry}
+  Use the orbit space, horizon section, projection, primitive rods and angular
+  kernels of the same spacetime.
+  The necessary boundary matrix form identifies its actual two-field block $G_I$
+  on each open rod with
+  \begin{align}
+   (G_I)_{ab}=-(K_I)_{ab}+
+       \frac{(K_I)_{a3}(K_I)_{3b}}{(K_I)_{33}},
+       \qquad \det G_I=-\frac{1}{(K_I)_{33}},\quad a,b\in\{1,2\}.
+       \label{eq:schur}
+  \end{align}
+  It supplies spectral symmetry, the adapted frames, positive lengths, and
+  identification with the measured intervals.
+  The determinant has its physical interior sign and tends continuously to zero
+  at each incident finite endpoint.
+  At an ordinary corner both incident slopes
+  $s_I=\lim_{y\to Z}\det G_I(y)/((y-Z)/2)$ satisfy $s_I^2=-4g(T,T)$ in the
+  normalization of \cref{def:units}, with the same stationary norm on both
+  sides.
+  Finally, any lens presentation of the measured section has order
+  \cref{eq:index}.
+  These are the four components of
+  \proofsource{PublishedGeometricInputs}{PublishedGeometricInputs}{212}.
+  The boundary identities and the regular-axis slope law are
+  \citet[Proposition~1, Theorem~4, (124)--(131), (286)--(287)]{lt}.
+  We describe the analytic matching required to apply them in
+  \cref{app:transport}.
+\end{hypothesis}
+
+\begin{lemma}[The endpoint signs and cancellation]\label{lem:residues}
+  Under \cref{hyp:geometry} the measured datum is signed and balanced and has an
+  admissible angular lattice.
+\end{lemma}
+\begin{proof}
+  Let $q(y)=\det G_I(y)$.
+  If $r_I^\pm=0$ in \cref{eq:res}, the singularity is removable and $(K_I)_{33}$
+  stays bounded.
+  This contradicts $q\to0$ and $q(K_I)_{33}=-1$ from \cref{eq:schur}.
+  Hence
+  \begin{align}
+    \lim_{y\to Z}\frac{q(y)}{(y-Z)/2}=-\frac1{r_I^\pm}.
+  \end{align}
+  On an axis $q<0$.
+  At its lower end $y-Z>0$, so $r_I^->0$.
+  At its upper end $y-Z<0$, giving $r_I^+<0$.
+  The horizon has $q>0$, reversing the two signs.
+  At an ordinary corner equality of the squared slopes gives
+  $(r_I^+)^2=(r_J^-)^2$.
+  The opposite signs give \cref{eq:balance}.
+  In elementary polar coordinates smoothness says the circumference of a small
+  circle divided by its proper radius tends to $2\pi$.
+  This condition on each incident primitive axis is what justified the common
+  slope law; the end at infinity fixes the periods.
+  For example the polar metric $dR^2+c^2R^2d\phi^2$ with $2\pi$-periodic $\phi$
+  gives circumference $2\pi cR$.
+  A value $c\ne1$ describes a cone at its tip.
+  Choosing the period at infinity does not enforce $c=1$ on a separate finite
+  axis.
+  The remaining signed conditions are in \cref{hyp:geometry}, and its orbit data
+  supply \cref{def:index}.
+  The formal deduction is
+  \proofsource{RingAdmissibleData}{published_admissible}{19}.
+\end{proof}
+
+\section{An integer bounded by residues}\label{sec:bound}
+
+For a signed datum we use $p=|\det(v_-,v_+)|$ also for the real angular rows of
+$F_I^{-1}$.
+Under the lattice hypothesis this is the integer in \cref{def:index}.
+Write $U_I=-2r_I^+$ and $V_I=2r_I^-$ for the positive upper and lower axis
+magnitudes.
+At the horizon put $H_-=-2r_H^-$ and $H_+=2r_H^+$.
+Let $D_+$ be $U_I$ on the axis just before the horizon, and $R_-$ be $V_I$ on
+the axis just after it.
+Form two products of positive numbers,
+\begin{align}
+  \mathcal R_L=\prod_{I|J\ {\rm left\ of}\ H} \frac{U_I}{V_J},
+  \qquad
+  \mathcal R_R=\prod_{I|J\ {\rm right\ of}\ H} \frac{V_J}{U_I}.
+  \label{eq:ratios}
+\end{align}
+In each factor $I$ occurs before $J$ as $y$ increases.
+The ratios are taken from the respective exterior toward $H$, which accounts for
+the reversal of numerator and denominator.
+An empty product is one.
+
+\begin{lemma}[The two exterior estimates]\label{lem:principal}
+  For signed data,
+  \begin{align}
+    D_+H_+\mathcal R_L\leq1,\qquad R_-H_-\mathcal R_R\leq1.
+    \label{eq:principal}
+  \end{align}
+  On either side, a nonzero omitted angular column in the Gram calculation below
+  makes that side's inequality strict.
+\end{lemma}
+\begin{proof}
+  We give the left calculation.
+  Number the axes on this side $I_1=L,\ldots,I_d$ in increasing order.
+  Pair the left exterior time row and the $d$ axis rows of the transfer matrices
+  in their common spectral frame.
+  For rows $s_i,s_j$ on rods $i\leq j$ the entry in question is
+  \begin{align*}
+    -s_i P_{<i}^{-1} C (P_{>j})\trans s_j\trans .
+  \end{align*}
+  The rows in the original coordinates are $(1,0,0)$ for an exterior time row
+  and $(0,m_i,n_i)$ for an axis row.
+  Pad the vectors $m=(m_i)$, $n=(n_i)$ with zeros in the two time slots, and let
+  $e_L,e_R$ denote the unit vectors in those slots.
+  The matrix of first inverse-power coefficients is
+  $mm\trans-nn\trans+e_Le_L\trans-e_Re_R\trans$.
+  For each rational mixed pairing this coefficient equals the sum of its finite
+  residues.
+  Moving terms of like sign to the same side gives two decompositions of the
+  same matrix $\mathcal G$ into sums of column squares.
+  Three facts about this calculation are worth making explicit.
+  The pole column in an incident frame is $(b_1,b_2,1)\trans$ by
+  \cref{eq:block}.
+  In a mixed entry across that junction the transition cancels, giving zero
+  residue.
+  Consequently, when rows are restricted to the indicated side, one
+  decomposition is square triangular up to ordering, with squared determinant
+  $\prod_{i=2}^d V_{I_i}/H_+$.
+  To see the time pivot, let $c_L$ be the left time component of the transported
+  upper horizon column.
+  The same time residue is $-c_L$ from the time transfer and $H_+c_L^2$ from its
+  signed square.
+  The coefficient $+1$ of the left time row and the nonpositive remaining time
+  residues force $c_L\ne0$, so $H_+c_L=-1$.
+  Its weighted square is $1/H_+$.
+  At the other pole $H_-c_R=1$ by the right time coefficient $-1$.
+  In the other decomposition a square triangular block $B$ has diagonal
+  $1,\sqrt{U_{I_1}},\ldots,\sqrt{U_{I_d}}$.
+  Thus
+  \begin{align}
+    \det\mathcal G=\frac{\prod_{i=2}^d V_{I_i}}{H_+},
+    \qquad \mathcal G=BB\trans+\sum_\nu w_\nu w_\nu\trans .
+    \label{eq:grams}
+  \end{align}
+  The row-by-row identities, including the exterior time normalization, are the
+  pole-moment calculation
+  \proofsource{GeneralGramOriginal}{original_poleMoment}{102}.
+  The triangular pivots and their minors are derived in
+  \researchnote{general-index-form}{the exterior Gram calculation}.
+
+  For positive definite $A$, $\det(A+ww\trans)=\det(A)(1+w\trans A^{-1}w)$:
+  conjugate by $A^{-1/2}$ and use that $vv\trans$ has just one possible nonzero
+  eigenvalue, $v\trans v$.
+  Apply this identity successively to $BB\trans$ in \cref{eq:grams}.
+  We obtain $\prod_{i=1}^d U_{I_i}\leq\prod_{i=2}^d V_{I_i}/H_+$, strictly if a
+  retained comparison omits any nonzero column.
+  Dividing the positive factors gives the first inequality in
+  \cref{eq:principal}.
+  Reading from $R$ reverses upper and lower ends and uses the time factor
+  $1/H_-$.
+  This gives the second inequality.
+  Both are \proofsource{GeneralGramOriginal}{principal_bounds}{110}.
+\end{proof}
+
+\begin{lemma}[The horizon estimate]\label{lem:horizon}
+  Signed data satisfy
+  \begin{align}
+    p^2\leq (D_+H_-)(R_-H_+). \label{eq:horizonineq}
+  \end{align}
+\end{lemma}
+\begin{proof}
+  Let $[A,B]$ be the horizon interval, $t=(y-A)/(B-A)$, $j=(j_1,j_2)\trans$, and
+  $P=(I_2\mid -tj)$.
+  The shifted two-row matrix $S=PK_HP\trans$ has no horizon poles: $P$ kills the
+  column $(0,0,1)\trans$ at $A$ and $(j_1,j_2,1)\trans$ at $B$.
+  Put $w^\perp=(-w_2,w_1)\trans$.
+  The endpoint and determinant calculations for this matrix give
+  \begin{align}
+   -S(A)&=\frac{v_-^\perp(v_-^\perp)\trans}{D_+H_-},
+   &-S(B)&=\frac{v_+^\perp(v_+^\perp)\trans}{R_-H_+},
+   &\det(-S(y))&\leq t(1-t). \label{eq:horizonparts}
+  \end{align}
+  Here the collapsing vector fixes the kernel at either pole.
+  For a test angular row $w$, take its shifted row, the horizon row, and the
+  incident axis row in the mixed Gram calculation.
+  Their change of basis has determinant of magnitude $|\det(w,v_\pm)/(y-Z)|$ at
+  the corresponding pole $Z$.
+  Since $\det K_H=-1$, the double-pole coefficient of their Gram determinant is
+  $-\det(w,v_\pm)^2$.
+  The mixed pairings are bounded, so the same coefficient is $w\trans S(Z)w$
+  times the two signed doubled residues.
+  This gives the endpoint scales in \cref{eq:horizonparts}.
+  For the last inequality, expand $\det S/[(y-A)(B-y)]$ in partial fractions.
+  Its constant at infinity is $1/(B-A)^2$.
+  To determine its residues, put $c=(tj_1,tj_2,1)\trans$.
+  The cofactor identity is $\det S=-c\trans K_H^{-1}c$.
+  At an exterior pole the mixed pairing to the axis on the far side is regular
+  and invertible (its determinant has absolute value one).
+  Congruence by that matrix takes the inverse horizon residue to the axis
+  residue.
+  This gives a nonpositive inverse residue on the left and a nonnegative one on
+  the right.
+  The minus sign in the cofactor cancels the negative sign of $(y-A)(B-y)$ at
+  these poles.
+  On $(A,B)$ every polar term is therefore nonpositive.
+  The detailed endpoint and inverse-residue identities are
+  \proofsource{GeneralHorizonNative}{native_expansion}{14} and the
+  \researchnote{general-horizon-form}{horizon calculation}.
+
+  The polynomial part of $S$ is affine.
+  Each remaining pole contributes $D/(y-x)$ with $D$ positive semidefinite at
+  $x<A$ and negative semidefinite at $x>B$.
+  Testing against a vector and differentiating twice proves convexity, since the
+  second derivative is $2D/(y-x)^3$.
+  Consequently $-S(y)$ dominates $(1-t)(-S(A))+t(-S(B))$ as a quadratic form.
+  For two columns $u,v$, the determinant of $(1-t)uu\trans+tvv\trans$ is
+  $t(1-t)\det(u,v)^2$, by factoring through the matrix with columns $u,v$.
+  Determinant is increasing on positive semidefinite two-by-two matrices in this
+  ordering (use a positive definite approximation if singular).
+  Substituting \cref{eq:horizonparts} gives
+  \begin{align}
+    \frac{t(1-t)p^2}{D_+H_-R_-H_+}\leq \det(-S(y))\leq t(1-t).
+  \end{align}
+  For $0<t<1$ cancellation proves \cref{eq:horizonineq}.
+  See \proofsource{GeneralHorizonNative}{native_index_sq_le}{65}.
+\end{proof}
+
+\begin{proposition}[The integer bound]\label{prop:bound}
+  For signed data $p^2\leq1/(\mathcal R_L\mathcal R_R)$.
+  Under balance $p\leq1$.
+  If an admissible lattice is present and there is any finite axis, balance
+  forces $p=0$.
+\end{proposition}
+\begin{proof}
+  Multiply the two inequalities in \cref{eq:principal}.
+  The four horizon factors in their product are exactly those in
+  \cref{eq:horizonineq}.
+  This proves the first assertion.
+  By \cref{eq:balance} each ratio in \cref{eq:ratios} equals one at balance.
+  Suppose now there is a finite axis on the left.
+  At its outermost ordinary junction the adjacent primitive label $(m,n)$ and
+  $(0,1)$ have determinant of absolute value one, so $|m|=1$.
+  The omitted angular column in \cref{eq:grams} contains the first components of
+  these left axis labels.
+  It is nonzero.
+  A finite axis on the right gives $|n|=1$ against $(1,0)$ and makes the right
+  inequality strict instead.
+  Thus $p^2<1$ at balance.
+  Integrality from \cref{def:index} gives $p=0$.
+  With no finite axis the neighbors are the exterior pair and $p=1$ directly.
+  See \proofsource{GeneralSingleHorizon}{index_product_bound}{15} and
+  \proofsource{RingFullClassification}
+    {admissible_index_zero_of_finite_axis}{27}.
+\end{proof}
+
+The candidate of index two after \cref{prop:top} now fails.
+There is, however, no restriction on the \emph{number} of ordinary corners in
+the conclusion $p=0$.
+Adding axis rods farther away from $H$ need not change either neighboring
+vector.
+To finish the diagram theorem we must determine how many such intervals can
+satisfy \cref{eq:balance} simultaneously.

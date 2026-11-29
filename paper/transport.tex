@@ -1,0 +1,178 @@
+\section{Constructing the boundary matrices}\label{app:matrices}
+
+To specify the potentials in \cref{def:native}, lower a Killing field's index
+with the metric and write $m_i^\flat=g(m_i,\cdot)$ for the resulting one-form.
+In five dimensions the horizon twist potentials in physical units obey
+\begin{align*}
+  d\chi_i=\star(m_1^\flat\wedge m_2^\flat\wedge dm_i^\flat).
+\end{align*}
+Here $d$ is the exterior derivative, $\wedge$ is the antisymmetric product, and
+the Hodge star $\star$ uses the metric and orientation to turn the displayed
+four-form into a one-form.
+On a finite axis choose the surviving pair $e_0=T,e_1$ complementary to its
+primitive generator.
+The corresponding Ernst potentials obey
+\begin{align*}
+  db_\mu=\widetilde\star(e_0^\flat\wedge e_1^\flat\wedge de_\mu^\flat),\qquad \mu=0,1 ,
+\end{align*}
+where $\widetilde\star$ uses the orientation of the adapted basis.
+The vacuum equations make the right sides closed.
+Integrating them along a rod gives potential differences, much as integrating a
+potential gradient along a path gives a voltage difference.
+The choices of zero and mass units in \cref{def:native} turn these differences
+into the entries below \citep[(14), (46)--(54)]{lt}.
+
+Here we complete the definition of \cref{eq:block,eq:native}, so the reader can
+form the data of a rod list without guessing the gauges.
+Use indices $1,2,3$ in the stationary and angular order.
+Write $b=(b_1,b_2)\trans$.
+The left exterior frame is $F_L=I$, the right exterior frame exchanges the
+second and third coordinates, and
+\begin{align}
+   F_H=\begin{pmatrix}-\omega_1&-\omega_2&1\\1&0&0\\0&1&0\end{pmatrix},
+   \qquad F_H^{-1}=\begin{pmatrix}0&1&0\\0&0&1\\1&\omega_1&\omega_2\end{pmatrix}.
+\end{align}
+The last row of $F_H^{-1}$ represents the horizon generator of \cref{ass:class}
+in mass units.
+The lower potentials of the finite rods are zero.
+Sum over all finite rods, including $H$, to form
+\begin{align}
+  S=-\sum_I F_I
+      \begin{pmatrix}0&0&(b_I^+)_1\\0&0&(b_I^+)_2\\0&0&-\lambda_I\end{pmatrix}
+       F_I^{-1}.
+\end{align}
+The remaining potentials are $b_L^+=(S_{13},S_{23})\trans$ and
+$b_R^-=(-S_{12},-S_{32})\trans$, with $b_L^-=b_R^+=0$ at infinity.
+Substitution into \cref{eq:block} now gives every factor.
+Multiplying $X_I(b,x)^{-1}$ by $x$ before forming a transition clears its sole
+denominator.
+For a given rod, multiply all backward factors to its left in reverse order and
+all forward factors to its right in increasing order, as in \cref{eq:native}.
+This construction is \proofsource{GeneralTransferData}{GeneralTransfer.Data}{12}
+with the matrix conventions of
+\proofsource{SameSideMatrices}{Corner.forward}{69}.
+
+\section{The analytic step behind the matrix form}\label{app:transport}
+
+The implication from \cref{hyp:geometry} to \cref{thm:rods} can be read without
+a theory of spectral equations.
+To apply it to a spacetime, one must explain why the rational matrices of
+\cref{eq:native} belong to the measured Gram matrix of that spacetime.
+Ordinary flatness of a linear system gives transport in the interior.
+The normalization of its solutions at a horizon pole or at infinity is a further
+question.
+
+Fix a real spectral value $k$ in the interior of any boundary rod.
+In this appendix work in Weyl coordinates with the same units for $k$ and $z$
+and put $t=\rho^2$ (here $t$ is a squared radius).
+Write $\Gamma$ for the bulk Gram, and put
+\begin{align}
+ u=k-z+\sqrt{(k-z)^2+t},\qquad v=z-k+\sqrt{(k-z)^2+t}.
+\end{align}
+In translated mass units $y=2k$ is the spectral variable in \cref{eq:native}.
+Then $t=uv$, $z=k+(v-u)/2$, and the open half-plane becomes the quadrant
+$u,v>0$.
+The two real roots of the auxiliary spectral equation are $u$ and $-v$.
+On these roots take a matrix solution $Y_L$ or $Y_R$, respectively.
+\citet[(61)--(65)]{lt} give the equations
+\begin{align}
+ (Y_L)_v&=\tfrac12\Gamma_z\Gamma^{-1}Y_L,&
+ (Y_L)_u&=v\Gamma_t\Gamma^{-1}Y_L,\nonumber\\
+ (Y_R)_v&=u\Gamma_t\Gamma^{-1}Y_R,&
+ (Y_R)_u&=-\tfrac12\Gamma_z\Gamma^{-1}Y_R .\label{eq:transport}
+\end{align}
+The derivative with respect to $z$ on the right holds $t$ fixed.
+
+\begin{lemma}[A conserved pairing]\label{lem:transport}
+  For two solutions of \cref{eq:transport} for the same symmetric invertible
+  $\Gamma$, $Y_R\trans\Gamma^{-1}Y_L$ is constant on the quadrant.
+\end{lemma}
+\begin{proof}
+  Differentiate the product with respect to $v$.
+  Using symmetry and the derivative of the inverse gives
+  \begin{align*}
+  \partial_v(Y_R\trans\Gamma^{-1}Y_L)
+   &=Y_R\trans\Gamma^{-1}\big(u\Gamma_t-\Gamma_v+\tfrac12\Gamma_z\big)\Gamma^{-1}Y_L\\
+   &=0.
+  \end{align*}
+  The three terms arise, in order, from $Y_R\trans$, $\Gamma^{-1}$ and $Y_L$.
+  The chain rule gives $\Gamma_v=u\Gamma_t+\Gamma_z/2$.
+  With respect to $u$ the corresponding sum uses $\Gamma_u=v\Gamma_t-\Gamma_z/2$
+  and again vanishes.
+  A function with both derivatives zero on this connected quadrant is constant.
+\end{proof}
+
+The two frames are normalized independently, by the left and right asymptotic
+axes.
+To understand the constant in \cref{lem:transport}, translate the origin of the
+flat comparison to $z=k$ and write
+\begin{align*}
+ \Gamma_0&=\diag(-1,u,v),\\
+ D_L&=\diag(-1,-u/(u+v),u+v),\\
+ D_R&=\diag(-1,-(u+v),-v/(u+v)).
+\end{align*}
+Direct multiplication gives $D_R\trans\Gamma_0^{-1}D_L=\diag(-1,1,-1)=C$.
+In the curved case the hand proof estimates each frame against its own flat
+frame along a segment of length $R$ approaching infinity.
+Differentiated falloff, including the behavior on the rotation axes, bounds the
+conjugated coefficient error by $O(R^{-3/2})$.
+Its integral tends to zero.
+Together with the end values of the frames and the bulk inverse Gram at their
+common evaluation point this fixes the same constant $C$.
+The angular components acquire different powers of $R$ in the two conjugations.
+Pointwise decay away from the axes alone would leave this comparison
+unjustified.
+See the \researchnote{real-transport-infinity}{normalization at infinity}.
+
+At a junction away from the chosen $k$, write
+\begin{align*}
+ a=\sqrt{\rho^2+(z-z_c)^2}+(z-z_c),\qquad
+ b=\sqrt{\rho^2+(z-z_c)^2}-(z-z_c).
+\end{align*}
+In a constant adapted frame the required local form is
+\begin{align*}
+  \Gamma=K_0(a,b)\diag(1,a,b)
+\end{align*}
+with smooth $K_0$ of bounded inverse.
+At an axis--horizon pole one of the last two generators is the corotating
+horizon generator.
+The divided columns must be jointly regular as both $a$ and $b$ vanish.
+Separate limits on the two rods would not suffice for carrying a frame across
+the junction.
+The \researchnote{weyl-corner-regularity}{corner factorization} and
+\researchnote{real-rod-short-segments}{open-rod estimates} supply the geometric
+arguments.
+
+Finally take $u=v=\varepsilon\downarrow0$ at the chosen rod.
+After the already determined transition factors and basis changes have been
+taken out, both frames have top rows tending to $(-I_2\mid b_I)$ and their last
+rows are respectively $+\varepsilon e_3\trans+O(\varepsilon^2)$ and
+$-\varepsilon e_3\trans+O(\varepsilon^2)$.
+The upper block of the inverse Gram tends to $G_I^{-1}$ and its mixed blocks
+remain bounded.
+Its last diagonal entry grows as $-\det G_I/\varepsilon^2$.
+The two small factors therefore leave a finite term in the conserved pairing.
+In the adapted frame the resulting middle matrix is
+\begin{align}
+ W=\begin{pmatrix}G_I^{-1}&-G_I^{-1}b_I\\
+          -b_I\trans G_I^{-1}&b_I\trans G_I^{-1}b_I+\det G_I\end{pmatrix}.
+\end{align}
+Put $A=F_I^{-1}P_{<I}^{-1}$, $B=F_I^{-1}P_{>I}$.
+The pairing in this limit is $C=B\trans W A$.
+Hence $-W^{-1}=-A C B\trans=K_I$, since $C^{-1}=C$.
+Its bottom entry is $-1/\det G_I$ and its upper Schur block gives
+\cref{eq:schur}.
+On $L$ the prefix and $F_L$ are identities.
+Symmetry of $K_L=-C(P_{>L})\trans$ therefore gives symmetry of $CP_{>L}$ since
+$C=C\trans=C^{-1}$.
+Clearing denominators, each skew entry is a polynomial vanishing on an open
+interval.
+It vanishes identically.
+The general existence of transports with these boundary and infinity estimates
+is the \researchnote{direct-rod-identities}{analytic argument for the measured
+metric}.
+From the stated limits and differential equations the implications are checked
+in \proofsource{RealTransportInputs}{RealTransportInputs.published}{34} and
+\proofsource{Main}{Review.RealTransport.Canonical.exteriors}{245}.
+A full instance for the static spherical bulk is
+\proofsource{TangherliniRealRods}{geometricInputs}{214}.

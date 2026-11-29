@@ -1,0 +1,263 @@
+\section{From intervals to a black hole metric}\label{sec:exterior}
+
+Two metrics can give the same sequence of shrinking circles.
+On a ring, for instance, the Weyl length between the first two nodes can vary
+continuously while both neighboring circles keep the label $(0,1)$.
+The question is whether the observed \emph{lengths} and angular momenta can also
+be those of an explicit solution.
+
+\begin{definition}[Physical comparison data]\label{def:physical}
+  In one common ordered, oriented angular basis record the lists of finite axes
+  to the left and right of $H$, each generator and its physical Weyl length, the
+  physical horizon length $\ell_H$, and the ordered pair $J=(J_1,J_2)$.
+  Choose the sign of each finite generator so its first nonzero component is
+  positive.
+  This gives a canonical record $\mathcal I$.
+  Changing that representative of a collapsing circle does not change a measured
+  angular momentum.
+  Reversing an asymptotic angular coordinate does change the sign of the
+  corresponding $J_i$ and $\Omega_i$.
+  Reflecting the diagram and restoring the standard exterior labels interchanges
+  the two angular coordinates.
+\end{definition}
+
+\begin{proposition}[Recovering a ring parameter]\label{prop:ringparam}
+  Suppose the geometric inputs of \cref{hyp:geometry} have the four-rod shape of
+  \cref{thm:rods} and the two momenta are normalized at their measured mass by
+  \cref{eq:units}.
+  There is a balanced Pomeransky--Sen'kov family parameter at that mass whose
+  two finite lengths and both signed angular momenta give the canonical record
+  constructed from these geometric rods and the supplied $J$ by
+  \cref{def:units,def:physical}.
+\end{proposition}
+\begin{proof}
+  Work first in the order $L,H,D,R$.
+  Change the finite complementary frame and orient the collapsing generator as
+  in \cref{def:physical}.
+  In this frame spectral symmetry gives the four-rod charge and potential
+  equations \citep[(251)--(252)]{lt}, and corner balance gives the zero of the
+  balance polynomial $C_{\rm bal}$.
+  The denominator $\mathcal D=2\lambda_H\lambda_D r_D^-$ is strictly positive by
+  \cref{def:signed}.
+  The reduction from the original list, including the allowed frame change, is
+  made in
+  \proofsource{RingFourRodPhysicalData}{published_four_rod_physical_data}{87}.
+
+  Put $a=\lambda_D$, $h=\lambda_H$, $u=\omega_1$, $v=\omega_2$, $k=j_2$,
+  $U=u^2$, $c=1-U$.
+  Introduce $s=\mathcal D/a>0$, $q=1-u j_1$, $\zeta=k^2/s$, $\theta=q+U\zeta$
+  and $B_0=c-Ua$.
+  Substituting $sf^D_0=kc$ and $sf^D_1=-uak$ from the potential equations gives
+  \begin{align}
+   as &=q^2-Uk^2-B_0\zeta, & U(a+h)&=c(1-\theta), \nonumber\\
+   k(s+B_0+cq)&=vqs,       & s&=1-q-\theta. \label{eq:four}
+  \end{align}
+  If $u=0$, then $q=\theta=1$ and $s=-1$, a contradiction.
+  Hence $U>0$ and the second identity shows $1-\theta\ne0$.
+  Multiply the third identity by $k/s$ and use $vk=q-h$, which is the mass
+  identity of \cref{def:units}.
+  Subtract from the first identity to get $as=qh+c\zeta(s+q)$.
+  Multiplying by $U$, substituting $U\zeta=\theta-q$ and $s+q=1-\theta$, and
+  using the second identity leaves $(1-\theta)(Ua-c\theta)=0$.
+  Thus $Ua=c\theta$ and
+  \begin{align}
+     U(1+2a+h)=1,\qquad 0<U<1,\qquad \theta=\frac{a}{2a+h}.
+     \label{eq:fourlength}
+  \end{align}
+  In particular $0<\theta<1/2$.
+  Put $t=2-U+h/a$.
+  Substituting \cref{eq:fourlength} into \cref{eq:four} gives
+  \begin{align}
+    (t+U)\theta&=1, & q&=(2-U)\theta(1-\theta), \nonumber\\
+    t k&=v s, & s&=(1-\theta)[1-(2-U)\theta].
+    \label{eq:signedring}
+  \end{align}
+  Now $t>1$ and $s>0$, so the second spin vanishes precisely when its angular
+  velocity vanishes.
+  This step allows us to include that edge before dividing by any spin.
+
+  If $v=0$, then $\theta=q$.
+  Substitution in \cref{eq:fourlength,eq:signedring} gives the singly spinning
+  Emparan--Reall parameters
+  \begin{align}
+    h=\frac{1-U}{2-U},\qquad a=\frac{(1-U)^2}{U(2-U)},\qquad
+    j_1=\frac1{u(2-U)},\quad j_2=0 . \label{eq:er}
+  \end{align}
+  If $v\ne0$, the identity $Uv^2s=t^2(\theta-q)>0$ and
+  $\theta-q=\theta[(1+c)\theta-c]$ give $1/(t+U)>c/(1+c)$, hence $t<c+1/c$,
+  while $h/a>0$ gives $t>1+c$.
+  The same substitution fixes the transverse velocity magnitude:
+  \begin{align*}
+    v^2=\frac{t^2[U^2-(t-2)c]}{U(t-1+U)(t-2+2U)}.
+  \end{align*}
+  All three denominator factors are positive since $U>0$ and $t>2-U$.
+  The two bounds on $t$ are the open chart bounds of \citet[(266)--(270)]{lt}.
+  The corresponding explicit metric parameters in the convention of
+  \citet[Appendix~B]{cht} are obtained by setting
+  \begin{align}
+    x=\sqrt{c(t-c)},\quad \mu=\frac{x-c}{x+c},\quad
+    \nu=\frac{1-x}{1+x},\quad k_{\rm PS}=\sqrt{\frac{2Mc}{3\pi U}}.
+    \label{eq:inverse}
+  \end{align}
+  Indeed the bounds imply $\sqrt c<x<1$, hence $0<\nu<\mu<1$.
+  At the singly spinning edge one obtains $x=1$, $\nu=0$ and $\mu=U/(2-U)$.
+  The Weyl endpoints and asymptotic charges of the explicit metric \citep[(7),
+  (11)--(12)]{ps} reproduce \cref{eq:fourlength,eq:signedring} in the reference
+  angular orientation; the translation between the two angle conventions is
+  \citet[(B.4)]{cht}.
+  The substitution for the lengths and charges is
+  \proofsource{PomeranskySenkovComparison}{Metric.physical_data}{428}.
+  The inverse direction at every specified positive mass is
+  \proofsource{PomeranskySenkovComparison}{every_parameter}{524}.
+  For the signs, $u j_1=1-q=s+\theta>0$ and $vk=v^2s/t>0$ on the open branch.
+  Independent angular reversals therefore give all four choices of spin signs,
+  preserving the common orientation convention of \cref{def:physical} on both
+  exteriors.
+  Reflection treats the other interval order and swaps the readouts.
+  Undoing \cref{eq:units} proves equality of the physical records.
+  The inversion is
+  \proofsource{RingFourRodChartInverse}{fourRod_chart_inverse}{233}.
+\end{proof}
+
+\begin{example}[A regular ring passes the test]\label{ex:ring}
+  Take $u=1/2$, $v=0$.
+  Then $U=1/4$ and \cref{eq:er} gives
+  \begin{align*}
+    (\lambda_H,\lambda_D,j_1,j_2)=(3/7,9/7,8/7,0).
+  \end{align*}
+  Both lengths are positive, $1-u j_1=3/7$, and the neighboring $(0,1)$ vectors
+  give $p=0$.
+  The full signed and balanced boundary datum at this point, including its
+  endpoint residues, is checked in
+  \proofsource{PublishedExampleWitnesses}{balancedRingInputs}{21}.
+  This is an example for the boundary identities.
+  Its extension of the boundary Gram matrix is not a verification of a four-rod
+  bulk vacuum metric in Lean.
+\end{example}
+
+\begin{hypothesis}[Measurement, comparison solutions and uniqueness]
+\label{hyp:comparison}
+  Use $\mathcal I$ of \cref{def:physical} on the exterior $X$ under study and on
+  actual comparison exteriors in the same global class.
+  The rods of $X$ in this record agree with the canonical rods of
+  \cref{hyp:geometry} after multiplying the normalized lengths by $\alpha/2$;
+  its momenta are the very ones in \cref{eq:units} at its positive mass.
+  Each explicit balanced ring at a specified mass and parameter has the record
+  computed from its published metric.
+  For every positive physical $\ell$ and ordered pair $J$ there is a subextremal
+  Myers--Perry comparison exterior with empty finite-axis lists, horizon length
+  $\ell$ and momenta $J$.
+
+  Two members with the same full record and $J\ne(0,0)$ have isometric domains
+  of outer communication, by \citet[Theorem~5]{hy09} in the $D=5,s=4$ case.
+  For $J=(0,0)$ the staticity criterion $\sum_i\Omega_i J_i=0$ applies to this
+  connected non-toroidal section, giving a hypersurface-orthogonal time
+  symmetry.
+  Static asymptotically flat vacuum uniqueness then gives the
+  Schwarzschild--Tangherlini metric, with scale fixed by $\ell_H$
+  \citep{fl,gis,tangherlini}.
+  The formal assumptions are
+  \proofsource{SphereClassification}{PublishedExteriorUniqueness}{37} and the
+  family and measurement equalities in
+  \proofsource{Main}{Review.Canonical.exteriors}{188}.
+\end{hypothesis}
+
+There are two useful geometric checks on \cref{hyp:comparison}.
+First, in the static spherical metric the horizon interval length is $\mu/2$ in
+terms of the mass parameter $\mu>0$.
+Specifying $\ell_H$ therefore fixes $\mu$.
+The rotating Myers--Perry comparison can likewise be selected by
+$\ell_H,J_1,J_2$ \citep{mp}\citep[\S5.2]{harmark}\citep[\S2.1]{lt}.
+Second, a ring used for comparison must have a globally hyperbolic exterior.
+For the singly spinning ring see \citet[\S4.4]{erextension}.
+For the two-spin interior, \citet{stable} prove that the covector $dt$ of the
+stationary time coordinate is timelike.
+This makes time strictly increasing on future causal curves.
+To obtain a Cauchy surface one also needs that a curve cannot leave the exterior
+at a finite value of $t$.
+The \researchnote{ps-exterior-cauchy}{Cauchy-time argument} bounds
+$|d\log\delta|\leq C\,dt$ along such curves near the horizon, where $\delta$ is
+the positive coordinate distance to the outer horizon root.
+The bound is uniform up to either axis for each fixed member.
+The asymptotically flat metric bounds the radial speed at infinity.
+The future tail of a curve with finite upper time limit thus stays in a compact
+region.
+There $dt$ controls the length in a positive definite auxiliary metric, so the
+curve has an endpoint and extends.
+Reversing time gives the past statement.
+Each level of $t$ is therefore Cauchy.
+The collar estimate and the geometric realization of the comparison maps are
+steps outside the formal classification.
+
+\begin{theorem}[Exterior classification]\label{thm:exteriors}
+  Let $X$ satisfy \cref{ass:class,hyp:geometry,hyp:comparison}.
+  Its domain of outer communication is isometric to that of a Myers--Perry black
+  hole or a balanced Pomeransky--Sen'kov black ring, including the singly
+  spinning Emparan--Reall ring.
+  On the ring branch a parameter can be chosen so that the entire record of
+  \cref{def:physical} agrees.
+\end{theorem}
+\begin{proof}
+  Apply \cref{lem:residues,thm:rods}.
+  With three rods choose the Myers--Perry exterior of the measured $\ell_H,J$.
+  Its two lists are empty and it has the same horizon length and momenta, giving
+  equality of all four fields of $\mathcal I$.
+  If either component of $J$ is nonzero, rotating uniqueness in
+  \cref{hyp:comparison} gives the isometry.
+  If both vanish, the two static exteriors have the same horizon length and
+  static uniqueness applies.
+
+  With four rods choose the parameter furnished by \cref{prop:ringparam}.
+  The family readout in \cref{hyp:comparison} identifies this parameter's record
+  with that of its explicit metric.
+  The independent measurement equality in \cref{hyp:comparison} identifies the
+  canonical record assembled from the geometric rods with $\mathcal I(X)$.
+  The measured and comparison records are thus equal.
+  Since $u j_1>0$ in the reference order, at least one component of the physical
+  $J$ is nonzero in either order.
+  Rotating uniqueness gives the asserted isometry.
+  This is \proofsource{Main}{Review.Canonical.exteriors}{188} with the
+  equivalence relation interpreted as isometry of the domains in \cref{def:doc}.
+\end{proof}
+
+\begin{example}[The same mass and spins can occur three times]\label{ex:three}
+  Fix $M>0$, $j_2=0$, and $j_1=\sqrt{8}/3$.
+  For singly spinning Myers--Perry the horizon length in mass units is
+  $1-j_1^2=1/9$.
+  For a ring parametrized by $0<\mu<1$ on the edge $\nu=0$, substitution of
+  $U=2\mu/(1+\mu)$ in \cref{eq:er} gives $j_1^2=(1+\mu)^3/(8\mu)$ and
+  $h=(1-\mu)/2$.
+  Setting the first expression to $8/9$ and factoring gives
+  \begin{align*}
+    9(1+\mu)^3-64\mu=(3\mu-1)(3\mu^2+10\mu-9).
+  \end{align*}
+  The physical roots are $1/3$ and $(2\sqrt{13}-5)/3$.
+  Their horizon lengths are $1/3$ and $(4-\sqrt{13})/3$.
+  Thus three genuinely different records have the same charges at the same mass.
+  An observer who also knows the horizon interval length can distinguish all
+  three.
+  \Cref{fig:charges} draws the three intersections.
+  This is the nonuniqueness originally exhibited by \citet{er}, in the variables
+  of \cref{def:units}.
+\end{example}
+
+\input{fig-charges}
+
+\paragraph{What has been checked.}
+The unconditional finite-dimensional statement is \cref{thm:rods}, with the
+explicit predicates of \cref{def:index,def:signed}.
+\Cref{thm:exteriors} additionally uses the geometry and the comparison
+measurements.
+Lean checks a full real-transport instance for the physical Tangherlini metric.
+The ring example in \cref{ex:ring} and the separate exact rotating metric checks
+have different scopes.
+The \researchnote{real-transport-headlines}{transport guide} identifies them
+individually.
+This draft and the underlying formalization were developed with AI assistance
+under James Brofos's direction.
+The prose arguments have been compared with the cited Lean statements by AI
+reviewers.
+The mathematics awaits independent human expert review.
+
+\appendix
+\input{transport}

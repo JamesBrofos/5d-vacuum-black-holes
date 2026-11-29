@@ -1,0 +1,28 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.02cm,y=1.02cm,>=Stealth,font=\small]
+  \coordinate (o) at (0,0); \coordinate (top) at (1.65,1.65);
+  \coordinate (right) at (3.3,0); \coordinate (bottom) at (1.65,-1.65);
+  \fill[blue!4] (o)--(top)--(right)--(bottom)--cycle;
+  \draw[horizon] (bottom)--(o)--(top);
+  \draw[black!70,thick] (top)--(right)--(bottom);
+  \node[above left] at (.72,.72) {future horizon};
+  \node[below left] at (.72,-.72) {past horizon};
+  \node[above right] at (2.47,.83) {future null infinity};
+  \node[below right] at (2.47,-.83) {past null infinity};
+  \draw[axisone,->] (2.475,-.825)--(1.65,0);
+  \draw[axistwo,->] (1.65,0)--(2.475,.825);
+  \fill (1.65,0) circle (1.6pt) node[left=2pt] {$P$};
+  \node[anchor=west] at (3.38,0) {spatial infinity};
+  \draw[->] (-1.98,-.53)--(-1.98,.16) node[below left=2pt] {future};
+\end{tikzpicture}
+\caption{A radial causal diagram for one exterior of the eternal static
+  spherical hole.
+  The conformal coordinates place infinity at a finite distance on the page and
+  preserve the $45^\circ$ light directions.
+  An incoming radial light ray can reach $P$ from past null infinity; an
+  outgoing ray from $P$ reaches future null infinity.
+  This is the two-way requirement in \cref{def:doc}.
+  Angular directions are suppressed.}
+\label{fig:doc}
+\end{figure}

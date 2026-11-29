@@ -1,0 +1,296 @@
+\section{Why a ring has only one finite axis}\label{sec:chain}
+
+To finish the ring case, suppose that $p=0$ and the data are signed, admissible
+and balanced in the sense of \cref{def:index,def:signed}.
+At least one finite axis is present, since $v_L$ and $v_R$ are independent.
+There are two ways to distribute the axes.
+\Cref{prop:s} will in fact apply independently of $p$.
+We treat the two distributions separately because the endpoint equations
+available in the two cases differ.
+The lengthy pole calculations in this section are cited as lemmas of the
+formalization.
+We give the scalar contradictions and the argument assembling them into the
+classification.
+
+\subsection{Finite axes on one side}\label{sec:oneside}
+
+\begin{lemma}[Terminal estimates]\label{lem:terminal}
+  Orient the diagram with all finite axes to the right.
+  If there are at least two, the terminal pole estimates supply real numbers
+  $0<L_0<1$, $0\leq u\leq L_0$ and $m$ satisfying
+  \begin{align}
+    m^2 &\leq \frac{N}{A_0}, \qquad
+    (1-m)^2+\frac{L_0^2Ju}{N}m^2 \leq \frac{L_0Ju(1+N^2)}{2}, \label{eq:terminal}\\
+    N&=1-u,\qquad A_0=N+L_0(1+u),\qquad J=L_0+(1-L_0)u. \nonumber
+  \end{align}
+\end{lemma}
+
+Here is where these estimates come from.
+The first finite generator is $\pm(0,1)$ since it is parallel to the left
+exterior; its sign can be chosen by changing the angular orientation.
+A separate one-spin exclusion treats vanishing transverse momentum for a chain
+of length at least two.
+For the remaining case let $Y,Z$ denote the last two ordinary nodes in the
+normalized ordinate starting at zero and let $q$ be the doubled positive
+magnitude at $Z$.
+Take $u=Y/Z$, $L_0=1-1/q$.
+In terms of the lower right exterior time potential $\beta_R$,
+$m=q(1+\omega_1\beta_R)$ is the signed reading of the shifted exterior angular
+row at the last node in the normalization in which its squared contribution is
+$m^2/q$.
+Let $V_i,d_i$ be the weighted lower-pole components (including the square root
+of the pole magnitude) of this shifted row and of the derivative of the relation
+among the three terminal angular rows.
+The mixed identity gives $\sum_{h<x_i<Y}(Y-x_i)V_i d_i=(Z-Y)(1-m)$.
+By Cauchy--Schwarz,
+\begin{align}
+ (Z-Y)^2(1-m)^2
+ \leq
+ \left(\sum_{h<x_i<Y}\frac{Y-x_i}{x_i}V_i^2\right)
+ \left(\sum_{h<x_i<Y}x_i(Y-x_i)d_i^2\right).
+ \label{eq:terminalcs}
+\end{align}
+The last ordinary square uses $m^2/q$ of the total exterior norm.
+The first distinct pole bounds $m^2$ from above.
+Substitution of the two terminal pressure identities and this last square into
+\cref{eq:terminalcs} gives \cref{eq:terminal}.
+A pressure identity here is an identity for pole weights obtained from the time
+row of the matrix in \cref{eq:native}.
+The extraction, including the case of exactly two proposed axes, is given in
+\proofsource{RingOneSidedOriented}{oriented_ring_unbalanced}{38},
+\proofsource{RingTerminalMassReduction}{terminal_mass_contradiction}{8}, and the
+\researchnote{ring-one-sided-terminal-mass}{terminal calculation}.
+It requires two distinct ordinary nodes.
+A four-rod ring has just one.
+
+\begin{proposition}[One-sided rings]\label{prop:oneside}
+  If at least one of the two lists in \cref{eq:diagram} is empty and $p=0$, full
+  balance of signed admissible data forces exactly one finite axis.
+\end{proposition}
+\begin{proof}
+  Reflection reverses the interval order and swaps the angular coordinates so
+  that the exterior labels return to those of \cref{def:index}.
+  This preserves the signed conditions, the lattice, balance and $p$.
+  Put the proposed axes on the right.
+  To exclude two or more, we show that \cref{eq:terminal} is impossible.
+  Write
+  \begin{align*}
+    a_0=N/A_0,\quad s=L_0^2Ju/N,\quad b=L_0Ju(1+N^2)/2,\\
+    U=1+s+L_0/2,\qquad V=1-b-L_0a_0/2 .
+  \end{align*}
+  By \cref{eq:terminal}, $F=(1-m)^2+sm^2-b+(L_0/2)(m^2-a_0)\leq0$.
+  Yet direct multiplication gives
+  \begin{align}
+    UF=(Um-1)^2+UV-1. \label{eq:square}
+  \end{align}
+  The sign check here is a polynomial calculation on a bounded rectangle.
+  For reproducibility, $4A_0N(UV-1)$ equals
+  \begin{align*}
+    &(2N+2L_0^2Ju+L_0N)
+    (2A_0-L_0Ju(1+N^2)A_0-L_0N)-4A_0N .
+  \end{align*}
+  Put $u=L_0z$, $0\leq z\leq1$.
+  Substituting $L_0=x/(1+x)$, $z=y/(1+y)$ and clearing positive denominators
+  gives a polynomial with nonnegative coefficients and a positive term for
+  $x>0$, $y\geq0$.
+  The same calculation at $z=1$ treats the missing edge of the substitution.
+  These exact expansions are the coefficient check in
+  \proofsource{RingTerminalMassComparison}{weighted_mass_gap}{63}.
+  Hence $UV-1>0$.
+  Since $U>0$, \cref{eq:square} contradicts $F\leq0$ for either sign of $m$.
+  Zero axes would give $p=1$ by \cref{prop:bound}.
+  See \proofsource{RingOneSidedAllSpins}{one_sided_balanced_ring}{64}.
+\end{proof}
+
+\subsection{Axes on both sides}\label{sec:split}
+
+Suppose both lists are populated.
+Let $P$ be the upper doubled residue magnitude on $L$ and $q$ the lower doubled
+magnitude on $R$.
+After the reflection used in \cref{prop:oneside}, we may assume $P\leq q$,
+allowing equality.
+The smaller side in what follows is selected by this comparison of residues.
+It can be identified before knowing the number of axes on either side.
+
+\begin{lemma}[The first finite axis]\label{lem:singleton}
+  Under these assumptions a balanced split diagram with $p=0$ has at least two
+  finite axes on the smaller side.
+\end{lemma}
+\begin{proof}
+  Two consequences of the exterior moment identities concern different axis
+  vectors.
+  First, on the smaller left side, the squared exterior time reading is strictly
+  below one.
+  The angular row bound and the integer outer-junction condition then force the
+  first finite generator to have second component zero.
+  Second, for parallel horizon neighbors with both sides populated, the signed
+  projected-spin estimate forces both components of the left horizon neighbor to
+  be nonzero.
+  For the estimates see
+  \proofsource{RingSmallerExteriorOrdering}{smaller_first_generator}{209} and
+  the winding-spin result used in
+  \proofsource{RingSmallerExteriorOrdering}{smaller_side_has_two_axes}{216}.
+  If the left list were a singleton, the two estimates would apply to the same
+  axis vector, a contradiction.
+\end{proof}
+
+For two or more axes on the left there is a time reading at their \emph{first
+interior junction}.
+It differs from the exterior time reading in \cref{lem:singleton}.
+In general define $\tau$ as the time component of the first finite rod's upper
+pole column transported into the left exterior frame, namely
+$[F_L^{-1}P_0(s)F_{A_1}(b^+_{A_1},1)\trans]_1$.
+Under the balance and ordering hypotheses the first generator aligns with
+$(1,0)$.
+Orient it as $(1,0)$ and take $(0,1)$ as its complement.
+Let this rod have length $s$ and upper potential $(f_0,f_1)$, and let $\beta$ be
+the upper time potential of $L$.
+In this frame the first interior reading is $\tau=f_0-\beta f_1/s$ up to choices
+of signs; only $|\tau|$ is needed.
+
+\begin{lemma}[First interior time estimate]\label{lem:time}
+  Assume signed admissible data with at least two left finite axes, at least one
+  right finite axis and $P\leq q$.
+  Balance implies $|\tau|<1$.
+\end{lemma}
+
+We recall one part of the proof to explain how uniformity in the rod count is
+obtained.
+Under the contrary assumption $|\tau|\geq1$, compare the angular momentum read
+from the first interior junction with the same momentum read from the far
+exterior.
+Let the left horizon ordinate be $d$, the upper horizon ordinate be $Y$, and the
+last ordinate be $Z$.
+The first two ordinary nodes are $0,s$, as in \cref{fig:split}.
+Write $r$ for the positive doubled magnitude at $s$ and $\alpha_R$ for the
+absolute right exterior time potential.
+The magnitudes to be compared are $(Z-d)q\alpha_R$ and $(Y-s)r|\tau|$.
+Order these numbers, denote the larger by $m_*$ and the ratio of the smaller to
+the larger by $t$.
+Write $m$ for the smaller magnitude and $j=|j_1|$.
+The time normalization and the two pressure fractions give nonnegative weights
+$E,X,Y_0$ and a fraction $\lambda<1$ such that
+\begin{align*}
+ E+X+Y_0 &<1-m_*-m,\\
+ \lambda(m+X)&<m_*^2, & (1-\lambda)(m_*+Y_0)&<m^2.
+\end{align*}
+Cauchy--Schwarz gives $(j-m_*)^2\leq EY_0$ and $(j-m)^2\leq EX$.
+There is also a signed estimate on the larger reading: $m_*-j<m_*^2/2$.
+It follows by shifting the interior or terminal row according to which reading
+is larger.
+These bounds come from
+\proofsource{RingNativeLargeTime}{large_inner_reading_budget}{79},
+\proofsource{RingFirstInteriorShiftReading}{first_shifted_reading}{111} and
+\proofsource{RingTerminalShiftedReading}{terminal_shifted_reading}{120}.
+Together they imply $0<m_*<1$, $0<t<13/25$, and force the polynomial
+\begin{align}
+  m_*(1-t-m_*/2)^2(1-t^2m_*)-
+  [1-(1+t)m_*][m_*(1+t^3)-t] \label{eq:deficit}
+\end{align}
+to be strictly negative.
+The polynomial is nonnegative on the resulting rectangle.
+An exact coefficient check on eight rational rectangles covering $0\leq m_*<1$,
+$0\leq t<13/25$ proves this.
+The inequalities producing \cref{eq:deficit} and the rectangle identities are in
+\proofsource{RingFirstInteriorShiftScalar}
+  {measured_first_time_contradiction}{12} and
+\proofsource{RingFirstTimePolynomial}{first_time_deficit}{43}.
+This is the scalar step in
+\proofsource{RingUniversalFirstTime}{universal_first_time}{16}.
+The estimate keeps the sum of all remaining pole squares.
+Setting the unexamined poles to zero would give a result for a shorter list.
+
+\input{fig-split}
+
+\begin{proposition}[The ordered split exclusion, Theorem S]\label{prop:s}
+  Signed admissible data with at least two left finite axes, at least one right
+  finite axis and $P\leq q$ cannot balance.
+\end{proposition}
+\begin{proof}
+  Suppose there is balance.
+  By \cref{lem:time}, $\tau^2\leq1$.
+  Let $a_x,b_x$ be the nonnegative pole weights of the two exterior time rows on
+  their respective sides.
+  Set
+  \begin{align}
+    E_L=\sum_{x\leq d}(Y-x)a_x,\qquad E_R=\sum_{x\geq Y}(x-d)b_x .
+    \label{eq:budgets}
+  \end{align}
+  Both adjacent horizon contributions are retained.
+  The time moment gives $E_L+E_R=1-h$.
+  Put $g=d(P-1)$, $B_0=g^2+d(2g-1)$, $j=|j_1|$ and $j'=|j_2|$.
+
+  Let $k=(Z-d)q$, $x_0=1/P$, $u=(Z-d)/d$, and $G=(d-s)(r-1)$.
+  The first left generator is parallel to the right exterior generator.
+  Computing the spin cost for the difference of these two rows gives
+  $j^2/E_R\leq(1-x_0+u)g-G$.
+  The shifted time row on the right gives $j^2/E_R\geq(1-q^{-2})k$, with
+  $E_R>0$.
+  If $g\geq2/5$, the first two left pressure identities bound the former
+  expression strictly below $(1-q^{-2})k$.
+  This excludes that range by
+  \proofsource{RingSplitPressureSectors}{first_pressure_small}{316}.
+
+  In the remaining range the bound from the second finite generator and the
+  right exterior bounds give
+  \begin{align}
+    0<B_0,\quad E_R<\tfrac{20}{19}B_0,\quad
+    \tfrac{65}{48}B_0\leq E_L-j'+j,\quad j<\tfrac{15}{14}E_R.
+    \label{eq:splitcost}
+  \end{align}
+  In this time range the angular estimate gives $|c-z|<|z|<1$ for the
+  appropriately oriented integer winding $c$ and normalized angular jump $z$.
+  Thus $0<|c|<2$, so $c=\pm1$ and the successor is diagonal.
+  This is \proofsource{RingFirstTurnDiagonal}{diagonal_jump}{39}.
+  The first finite generator reads $j$ and its successor reads a combination
+  $\pm j_1+j_2$ up to sign.
+  The cost of that second reading gives the third inequality.
+  The derivation from the pole squares is
+  \proofsource{RingSplitNativeMeasurements}{bounds_of_spin_estimates}{31}
+  followed by \proofsource{RingSplitPressureSectors}{small_sector_charges}{357}.
+  One more estimate is needed.
+  Apply Cauchy--Schwarz to the shifted left exterior row, keeping its full
+  squared norm.
+  The bound on that norm forces $E_L<j'$ in this range, as established in
+  \proofsource{RingSplitLeftMeasuredNorm}{left_measured_norm}{11} and
+  \proofsource{RingSplitPressureLeftSpin}{left_spin_surplus}{127}.
+  Therefore
+  \begin{align*}
+    \tfrac{65}{48}B_0\leq E_L-j'+j<j<\tfrac{15}{14}\tfrac{20}{19}B_0 .
+  \end{align*}
+  This is impossible since $65/48>150/133$ and $B_0>0$.
+  This proves the proposition for arbitrary spin signs, without an assumption on
+  $p$.
+  The assembled proof is
+  \proofsource{RingTheoremS}{smaller_side_split_unbalanced}{13}.
+\end{proof}
+
+\begin{theorem}[Classification of rod diagrams]\label{thm:rods}
+  Every signed, balanced single-horizon datum with an admissible angular lattice
+  has exactly one of the following shapes.
+  With no finite axis the order is $L,H,R$ and $p=1$.
+  With a finite axis there is exactly one, $p=0$, and the order is $L,H,D,R$
+  with $v_D=\pm v_L$, or $L,D,H,R$ with $v_D=\pm v_R$.
+\end{theorem}
+\begin{proof}
+  By \cref{prop:bound}, the presence of any finite axis forces $p=0$.
+  If both sides were populated, orient the smaller exterior residue to the left.
+  \Cref{lem:singleton} now gives the left count needed by \cref{prop:s}, which
+  contradicts balance.
+  The one populated side is a singleton by \cref{prop:oneside}.
+  Its axis neighbors the horizon and is parallel to the opposite exterior.
+  Primitivity fixes its vector up to sign.
+  For the empty lists \cref{def:index} gives $p=1$.
+  This is \proofsource{Main}{Review.rod_diagrams}{32}.
+\end{proof}
+
+\input{fig-horizons}
+
+By \cref{lem:residues}, \cref{thm:rods} applies to the geometric inputs.
+If the horizon section were $L(n,q)$ of order $n\geq2$, \cref{prop:top} would
+give $p=n$, contradicting \cref{prop:bound}.
+Conversely the two surviving gluings in \cref{fig:rods} give $S^3$ and
+$S^1\times S^2$ by \cref{prop:top}.
+This last statement uses the geometric gluing theorem.
+The topology field used by Lean to exclude a lens requires only the forward
+implication from a lens presentation to its order.
