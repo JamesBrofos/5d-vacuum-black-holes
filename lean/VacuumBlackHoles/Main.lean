@@ -1,10 +1,11 @@
 import VacuumBlackHoles.Nonexistence
-import VacuumBlackHoles.RingFourRodPhysicalData
+import VacuumBlackHoles.CanonicalExteriors
+import VacuumBlackHoles.RealTransportInputs
 
 /-!
 # Single-horizon classification
 
-Start with `rod_diagrams` for the algebraic classification and `exteriors` for its
+Start with `rod_diagrams` for the algebraic classification and `Canonical.exteriors` for its
 geometric interpretation. Each proof below links directly to the library theorem it
 restates. The geometric hypotheses enter in the final section.
 -/
@@ -124,7 +125,8 @@ theorem four_rod_data (inputs : PublishedGeometricInputs project gram)
       inputs.orbitRods.rods.physicalData (physicalScale M) J = p.physicalData M :=
   PublishedGeometry.published_four_rod_physical_data inputs M J normalized ring
 
-/-- The measured domain of outer communication is isometric to a Myers–Perry
+/-- The original marked formulation. For unmarked exteriors use `Canonical.exteriors`.
+The measured domain of outer communication is isometric to a Myers–Perry
 exterior or to a balanced Pomeransky–Sen'kov exterior, including its singly spinning
 Emparan–Reall boundary.
 
@@ -172,7 +174,93 @@ theorem exteriors {E : Type*} (inputs : PublishedGeometricInputs project gram)
   VacuumBlackHoles.published_single_horizon_exterior_of_member_data inputs uniqueness memberData
     x M identified normalized
 
+namespace Canonical
+
+/-- Classification of unmarked domains of outer communication in the common ordered
+and oriented asymptotic angular basis. On each finite axis, `physical` records the
+primitive generator whose first nonzero coordinate is positive. The comparison family
+uses this same convention for both Weyl orders and all spin signs. Its parameter has
+no free finite-generator sign. The geometric input can use arbitrary native signs.
+
+The hypotheses supply exterior uniqueness for this physical measurement, the actual
+family members’ canonical records, and identification of the measured rods and
+momenta. The conclusion compares the exteriors themselves by `docIsometry`. -/
+theorem exteriors {E : Type*} (inputs : PublishedGeometricInputs project gram)
+    {docIsometry : Setoid E} {physical : E → CanonicalPhysicalData}
+    {mp : {l : ℝ // 0 < l} → ℝ × ℝ → E}
+    {ps : PositiveMass → CanonicalRingParameter → E}
+    (uniqueness : PublishedExteriorUniqueness docIsometry (fun e => (physical e).val) mp)
+    (memberData : ∀ M p, (physical (ps M p)).val = p.val.physicalData M)
+    (x : E) (M : PositiveMass)
+    (identified : (physical x).val =
+      (inputs.orbitRods.rods.physicalData (physicalScale M) (physical x).val.angular).canonical)
+    (normalized : NormalizedMomenta M inputs.matrixForm.data (physical x).val.angular) :
+    docIsometry.r x (mp (physicalHorizonLength inputs.orbitRods.rods M) (physical x).val.angular) ∨
+      ∃ p : CanonicalRingParameter, (physical x).val = p.val.physicalData M ∧ docIsometry.r x (ps M p) :=
+  canonical_exteriors inputs uniqueness memberData x M identified normalized
+
+#print axioms exteriors
+end Canonical
+
 #print axioms rod_diagrams
 #print axioms exteriors
+
+namespace RealTransport
+
+/-- The two possible rod diagrams and their indices, for rods measured on a single
+exterior. The characteristic equations, normalized infinity pairing and open-rod
+limits in `inputs.transport` give the necessary matrix form on its physical Gram.
+The geometric signature and smooth ordinary-corner slopes give the signs and balance. -/
+theorem rod_diagrams (inputs : RealTransportInputs project gram) :
+    (inputs.transport.data.leftAxes = [] ∧ inputs.transport.data.rightAxes = [] ∧
+      inputs.transport.data.index = 1) ∨
+      (inputs.transport.data.index = 0 ∧ inputs.transport.data.FourRodRing) := by
+  obtain ⟨signed, balanced, lattice⟩ := published_admissible inputs.published
+  exact Review.rod_diagrams _ signed lattice balanced
+
+/-- Marked exterior classification from real transport of the measured Gram.
+The meanings of exterior isometry, measured intervals, momenta, mass, family
+members and uniqueness are those of `Review.exteriors`. The new record supplies
+the real equations and both boundary normalizations that yield the rod matrices. -/
+theorem exteriors {E : Type*} (inputs : RealTransportInputs project gram)
+    {docIsometry : Setoid E} {physical : E → PhysicalExteriorData}
+    {mp : {l : ℝ // 0 < l} → ℝ × ℝ → E}
+    {ps : PositiveMass → PomeranskySenkovParameter → E}
+    (uniqueness : PublishedExteriorUniqueness docIsometry physical mp)
+    (memberData : ∀ M p, physical (ps M p) = p.physicalData M)
+    (x : E) (M : PositiveMass)
+    (identified : physical x =
+      inputs.orbitRods.rods.physicalData (physicalScale M) (physical x).angular)
+    (normalized : NormalizedMomenta M inputs.transport.data (physical x).angular) :
+    docIsometry.r x (mp (physicalHorizonLength inputs.orbitRods.rods M) (physical x).angular) ∨
+      ∃ p : PomeranskySenkovParameter, physical x = p.physicalData M ∧ docIsometry.r x (ps M p) :=
+  Review.exteriors inputs.published uniqueness memberData x M identified normalized
+
+namespace Canonical
+
+/-- Unmarked exterior classification from real transport, recording the canonical
+primitive generators in a common oriented angular basis. The measurement and comparison
+hypotheses are exactly those of `Review.Canonical.exteriors`. General existence of the
+two normalized transports in `inputs` is supplied by the geometric hand argument. -/
+theorem exteriors {E : Type*} (inputs : RealTransportInputs project gram)
+    {docIsometry : Setoid E} {physical : E → CanonicalPhysicalData}
+    {mp : {l : ℝ // 0 < l} → ℝ × ℝ → E}
+    {ps : PositiveMass → CanonicalRingParameter → E}
+    (uniqueness : PublishedExteriorUniqueness docIsometry (fun e => (physical e).val) mp)
+    (memberData : ∀ M p, (physical (ps M p)).val = p.val.physicalData M)
+    (x : E) (M : PositiveMass)
+    (identified : (physical x).val =
+      (inputs.orbitRods.rods.physicalData (physicalScale M) (physical x).val.angular).canonical)
+    (normalized : NormalizedMomenta M inputs.transport.data (physical x).val.angular) :
+    docIsometry.r x (mp (physicalHorizonLength inputs.orbitRods.rods M) (physical x).val.angular) ∨
+      ∃ p : CanonicalRingParameter, (physical x).val = p.val.physicalData M ∧ docIsometry.r x (ps M p) :=
+  Review.Canonical.exteriors inputs.published uniqueness memberData x M identified normalized
+
+#print axioms exteriors
+end Canonical
+
+#print axioms rod_diagrams
+#print axioms exteriors
+end RealTransport
 
 end VacuumBlackHoles.Review
