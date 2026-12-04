@@ -1,0 +1,39 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
+  \foreach \dx/\topology in {0/{S^3},4.5/{S^1\times S^2}} {
+    \begin{scope}[xshift=\dx cm]
+      \node at (1.05,1.85) {$\topology$};
+      \draw[black!30] (0,.18)--(2.1,.18);
+      \draw[black!30] (0,1.45)--(0,.15) (2.1,1.45)--(2.1,.15);
+      \draw[<->,black!65] (-.65,0)--(3.28,0);
+      \draw[horizon] (0,0)--(2.1,0);
+      \node[below=3pt] at (1.05,0) {$H$};
+      \fill (0,0) circle (1.7pt); \fill (2.1,0) circle (1.7pt);
+      \node[below=3pt] at (-.43,0) {\scriptsize$(0,1)$};
+    \end{scope}
+  }
+  \draw[axisone,domain=0:90,samples=40] plot ({2.1*\x/90},{.18+1.15*cos(\x)});
+  \draw[axistwo,domain=0:90,samples=40] plot ({2.1*\x/90},{.18+1.15*sin(\x)});
+  \node[below=3pt] at (2.73,0) {\scriptsize$(1,0)$};
+  \begin{scope}[xshift=4.5cm]
+    \draw[axisone] (0,1.34)--(2.1,1.34);
+    \draw[axistwo,domain=0:180,samples=40] plot
+      ({2.1*\x/180},{.18+.82*sin(\x)});
+    \fill (2.78,0) circle (1.7pt);
+    \node[below=3pt] at (2.44,0) {\scriptsize$(0,1)$};
+    \node[below=3pt] at (3.17,0) {\scriptsize$(1,0)$};
+  \end{scope}
+  \draw[axisone] (.48,-.82)--(1.1,-.82) node[right,black] {first circle};
+  \draw[axistwo] (4.35,-.82)--(4.97,-.82) node[right,black] {second circle};
+\end{tikzpicture}
+\caption{Two models for collapsing circles over $H$, with their full rod
+  diagrams below (right-finite-axis order for the ring).
+  In the spherical model of \cref{prop:top} the circle radii are proportional to
+  $\cos\theta$ and $\sin\theta$.
+  In a product model for the ring they are constant and proportional to
+  $\sin\vartheta$, $0\leq\vartheta\leq\pi$.
+  Heights are schematic radii for these topology models.
+  Touching the baseline of a profile means the circle shrinks.}
+\label{fig:rods}
+\end{figure}

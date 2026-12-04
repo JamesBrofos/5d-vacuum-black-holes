@@ -1,0 +1,286 @@
+\subsection{Rotations and their orbits}
+
+An angle is a class in $\RR/(2\pi\ZZ)$.
+Each class has exactly one representative in $[0,2\pi)$.
+We identify this group with $S^1$ by $\theta\mapsto e^{i\theta}$ and write
+$\TT^2=S^1\times S^1$ for the two-torus.
+On an oriented Euclidean plane the rotation through $\theta$ has matrix
+\[
+  R(\theta)=
+  \begin{pmatrix}\cos\theta&-\sin\theta\\
+                  \sin\theta& \cos\theta\end{pmatrix}
+\]
+in an oriented orthonormal basis.
+
+\begin{lemma}\label{lem:rotation-planes}
+  A real orthogonal map on $\RR^4$ admits an orthonormal basis in which its
+  blocks are planar rotations and scalars $\pm1$.
+  If it preserves orientation, the basis can be chosen so that its matrix is
+  $\diag(R(\alpha_1),R(\alpha_2))$
+  \citep[Theorem~16.11]{gallier}.
+\end{lemma}
+
+\begin{proof}
+  A real eigenvalue of an orthogonal map is $+1$ or $-1$ and gives an
+  invariant line.
+  For a nonreal eigenvalue the real and imaginary parts of a complex
+  eigenvector span an invariant real plane.
+  The restriction to this plane is a rotation, since an orientation-reversing
+  orthogonal map in dimension two has real eigenvalues $1$ and $-1$.
+  In either case the orthogonal complement is invariant, so repetition yields
+  the stated blocks.
+  If the map preserves orientation, the number of negative lines is even.
+  Since the dimension is even, the number of positive lines is also even.
+  Pair equal-sign lines to give the remaining rotation planes, with angle $0$
+  for a positive pair and $\pi$ for a negative pair.
+\end{proof}
+
+\begin{definition}\label{def:orbit}
+  For a group $G$ acting on $Y$, the \emph{orbit} $Gx$ is the equivalence
+  class of $x$ for the relation $x\sim y$ if $y=g\cdot x$ for some $g\in G$.
+  The \emph{orbit space} $Y/G$ is the set of these classes with the quotient
+  topology.
+  The \emph{stabilizer} $G_x=\{g\in G:g\cdot x=x\}$ records which symmetries
+  fix $x$.
+  A point is fixed by a subgroup $C$ if $C\subseteq G_x$.
+\end{definition}
+
+\begin{example}\label{ex:flat}
+  Fix two orthogonal rotation planes as in \cref{lem:rotation-planes} and
+  identify their direct sum with $\mathbb C^2$.
+  On flat spacetime $\RR\times\mathbb C^2$ the group
+  $G=\RR\times\TT^2$ acts by
+  \[
+    (s,e^{i\alpha_1},e^{i\alpha_2})\cdot(t,w_1,w_2)
+    =(t+s,e^{i\alpha_1}w_1,e^{i\alpha_2}w_2).
+  \]
+  Write $r_j=|w_j|$ and $w_j=r_j e^{i\phi_j}$, with $\phi_j$ determined
+  modulo $2\pi$ when $r_j>0$.
+  Where $r_1r_2>0$ the flat metric is
+  \begin{equation}
+    ds^2=-dt^2+dr_1^2+r_1^2d\phi_1^2+dr_2^2+r_2^2d\phi_2^2.
+    \label{eq:flat}
+  \end{equation}
+  The pair $(r_1,r_2)$ determines the orbit since the time and the two phases
+  can be varied independently.
+  Taking $(t,w_1,w_2)=(0,r_1,r_2)$ gives a continuous representative for
+  every orbit, identifying the orbit space with $[0,\infty)^2$.
+
+  Set $C_1=S^1\times\{1\}$ and $C_2=\{1\}\times S^1$ inside $\TT^2$.
+  Their generators are $m_1=\partial_{\phi_1}$ and $m_2=\partial_{\phi_2}$,
+  with coefficient pairs $(1,0)$ and $(0,1)$ in this order.
+  Where both radii are positive the angular stabilizer is trivial.
+  Where $r_1=0<r_2$ the stabilizer is $C_1$, and where $r_2=0<r_1$ it is
+  $C_2$.
+  At $w_1=w_2=0$ the entire torus fixes the point.
+  In every case the time component of the stabilizer is zero.
+\end{example}
+
+\subsection{Weyl coordinates}
+
+\begin{definition}\label{def:gram}
+  Let $X_0=T$, $X_1=m_1$ and $X_2=m_2$ be the stationary and axial Killing
+  fields of \cref{ass:class}.
+  Their \emph{Gram matrix} has entries $\Gamma_{ab}=g(X_a,X_b)$.
+  The group action preserves both the fields and the metric, so these entries
+  descend to functions on the orbit space.
+\end{definition}
+
+\begin{definition}\label{def:weyl}
+  Where the orbit has dimension three and the metric on it is Lorentzian,
+  its orthogonal complement defines a Riemannian metric on the quotient.
+  Set $\rho=\sqrt{-\det\Gamma}$ for the Gram matrix of \cref{def:gram}.
+  When $\rho$ is harmonic for this quotient metric, \emph{Weyl coordinates}
+  are $\rho$ and a harmonic conjugate $z$ of $\rho$ on a domain where these
+  functions form a chart.
+  Concretely, in oriented coordinates $(x,y)$ where the quotient metric is a
+  positive multiple of $dx^2+dy^2$, the defining equations are
+  \[
+    z_x=-\rho_y,\qquad z_y=\rho_x.
+  \]
+  They determine $z$ up to an additive constant on a connected domain.
+  Reversing the orientation changes its sign up to this same freedom.
+\end{definition}
+
+\begin{lemma}\label{lem:flat-weyl}
+  For \cref{ex:flat}, orient the open quadrant by $dr_1\wedge dr_2$ and
+  choose the additive constant so that $z$ tends to zero at the origin.
+  The Weyl coordinates are
+  \begin{equation}
+    \rho=r_1r_2,\qquad z=\tfrac12(r_2^2-r_1^2).
+    \label{eq:flatweyl}
+  \end{equation}
+  The image of the open quadrant is the open upper half-plane
+  $\{(z,\rho):\rho>0\}$.
+  The map extends to a homeomorphism from the closed quadrant onto the closed
+  upper half-plane $\{(z,\rho):\rho\geq0\}$.
+\end{lemma}
+
+\begin{proof}
+  By \cref{eq:flat}, the Gram matrix is $\diag(-1,r_1^2,r_2^2)$ and the
+  quotient metric is $dr_1^2+dr_2^2$.
+  Taking $\sqrt{-\det\Gamma}$ gives $\rho=r_1r_2$, which is harmonic since
+  both pure second derivatives vanish.
+  The conjugacy equations give $z_{r_1}=-r_1$ and $z_{r_2}=r_2$, hence
+  \cref{eq:flatweyl}.
+  Since $z^2+\rho^2=(r_1^2+r_2^2)^2/4$, the inverse is
+  \[
+    r_1=\sqrt{\sqrt{z^2+\rho^2}-z},\qquad
+    r_2=\sqrt{\sqrt{z^2+\rho^2}+z}.
+  \]
+  Both radii are positive for $\rho>0$ and continuous for $\rho\geq0$.
+  On the boundary $r_2=0$ gives $z\leq0$ and $r_1=0$ gives $z\geq0$, as
+  shown in \cref{fig:weyl}.
+\end{proof}
+
+\input{figures/fig-coordinates}
+
+\begin{theorem}\label{thm:orbit-space}
+  Under \cref{ass:class}, the interior of the orbit space of time translations
+  and axial rotations has harmonic $\rho$ and global Weyl coordinates with
+  image $\rho>0$.
+  Adjoining the axes and the quotient of a torus-invariant horizon section
+  gives the closed half-plane $\rho\geq0$.
+  Its boundary consists of finitely many axis intervals and a single horizon
+  interval.
+  The two unbounded intervals are axes.
+\end{theorem}
+
+\noindent
+The topological statement is \citet[Theorem~4]{hy09} for $D=5$, $s=4$.
+Harmonicity of $\rho$, the global coordinates and the boundary lengths follow
+from \citet[\S4, Eqs.~(56)--(58) and the paragraph following (58)]{hy09}.
+We orient $z$ at infinity as in \cref{lem:flat-weyl}.
+
+\subsection{Boundary intervals and the horizon section}
+
+\begin{definition}\label{def:rod}
+  A \emph{rod} is a maximal boundary interval in \cref{thm:orbit-space} with
+  one degenerating symmetry on its interior.
+  On an \emph{axis rod} a circle in $\TT^2$ fixes each point above the
+  interval, so its generating field vanishes.
+  On the interior of the \emph{horizon rod} both angular fields are
+  independent.
+  The horizon generator $K$ of \cref{lem:horizon-generator} is null and
+  normal to the horizon, hence orthogonal to its tangent fields $T,m_1,m_2$.
+  In each case the indicated combination gives the kernel of $\Gamma$ there.
+  An \emph{ordinary corner} is the common endpoint of two axis rods.
+\end{definition}
+
+In increasing $z$ the order is
+\begin{equation}
+  L,A_1,\ldots,A_a,H,B_1,\ldots,B_b,R,\qquad a,b\geq0.
+  \label{eq:diagram}
+\end{equation}
+Here $H$ is the horizon rod, $L,R$ are the two unbounded axes and the $A_i,B_j$
+are finite axes.
+The \emph{Weyl length} of a finite rod with endpoints $z_j<z_{j+1}$ is the
+positive difference $z_{j+1}-z_j$.
+It has units of length squared in the physical normalization of
+\cref{def:weyl}, as one can already see in \cref{eq:flatweyl}.
+
+\begin{definition}\label{def:lattice}
+  The \emph{angular lattice} is the set of pairs $v=(m,n)$ for which the
+  time-$2\pi$ flow of $m m_1+n m_2$ acts as the identity on the spacetime.
+  In the angular basis fixed at infinity this lattice is $\ZZ^2$.
+  A nonzero $v$ is \emph{primitive} if $\gcd(|m|,|n|)=1$.
+  It gives the injective circle parametrization
+  $e^{i\theta}\mapsto(e^{im\theta},e^{in\theta})$.
+  The \emph{axis vector} is the primitive generator of the fixing circle,
+  determined up to sign.
+  The ordered rods with their lengths and axis vectors constitute the
+  \emph{interval structure}.
+\end{definition}
+
+\begin{definition}\label{def:admissible}
+  An axis labeling of \cref{eq:diagram} is \emph{admissible} if every label
+  is primitive in the common lattice of \cref{def:lattice}, the exterior
+  representatives are $v_L=(0,1)$ and $v_R=(1,0)$, and adjacent labels $v,w$
+  at every ordinary corner satisfy $|\det(v,w)|=1$.
+\end{definition}
+
+The exterior representatives come from the two stabilizers in \cref{ex:flat}.
+At a smooth ordinary corner the two local polar rotations form an integral
+basis of the period lattice, which gives this determinant condition
+\citep[Theorem~4 and Eq.~(32)]{hy09}.
+
+\begin{definition}\label{def:index}
+  Let $v_-$ and $v_+$ be the axis vectors immediately before and after $H$.
+  The \emph{horizon index} is
+  \begin{equation}
+    p=|\det(v_-,v_+)|.\label{eq:index}
+  \end{equation}
+  It is independent of the signs of the representatives.
+  These axes approach different endpoints of $H$, so admissibility imposes
+  its corner condition on other pairs.
+\end{definition}
+
+\begin{definition}\label{def:lens}
+  For $n\geq1$ and $q\in\ZZ$ coprime to $n$, let $\zeta=e^{2\pi i/n}$.
+  The \emph{lens space} $L(n,q)$ is the quotient of
+  $S^3=\{(u_1,u_2)\in\mathbb C^2:|u_1|^2+|u_2|^2=1\}$ by the cyclic group
+  generated by $(u_1,u_2)\mapsto(\zeta u_1,\zeta^q u_2)$.
+  Coprimality makes this action free.
+\end{definition}
+
+\begin{proposition}\label{prop:top}
+  A horizon section in \cref{ass:class} is $S^1\times S^2$ if $p=0$,
+  $S^3$ if $p=1$, and a lens space $L(p,q)$ for some $q$ if $p>1$.
+  In particular a section homeomorphic to $L(n,q)$ has $p=n$.
+\end{proposition}
+
+\begin{proof}
+  Choose a torus-invariant section as in the proof of
+  \citet[Proposition~2]{hy07}.
+  Following the null generators identifies it diffeomorphically with any
+  other smooth transverse section meeting each generator once.
+  On the chosen section the torus acts freely over the interior of $H$.
+  At its two endpoints the stabilizers are the circles generated by $v_-$ and
+  $v_+$, respectively.
+  Thus the section is $[0,1]\times\TT^2$ with the cosets of the corresponding
+  circle collapsed at each end.
+  Equivalently, it is two solid tori glued along a common boundary whose two
+  meridians are $v_-$ and $v_+$
+  \citep[Proposition~2 and Eq.~(35)]{hy07}.
+
+  If $p=0$, primitivity gives $v_+=\pm v_-$.
+  Choose a lattice vector completing $v_-$ to a basis.
+  Its circle factor persists over the whole interval, while the $v_-$ circle
+  collapses at both ends to give $S^2$.
+  This gives $S^1\times S^2$.
+
+  If $p>0$, choose a complementary vector $w$ so that $v_+=c v_-+p w$.
+  Primitivity gives $\gcd(|c|,p)=1$.
+  First use the torus with period lattice generated by $2\pi v_-$ and
+  $2\pi v_+$, and take the corresponding angles $\phi_-$ and $\phi_+$.
+  With these independent angles the same end collapses give $S^3$, via
+  \[
+    (\theta,\phi_-,\phi_+)\longmapsto
+    (\cos\theta\,e^{i\phi_+},\sin\theta\,e^{i\phi_-}),
+    \qquad 0\leq\theta\leq\pi/2.
+  \]
+  Passing to the original torus further identifies points by translation
+  through $2\pi w=2\pi(v_+-c v_-)/p$.
+  In the displayed complex coordinates this is precisely the generator in
+  \cref{def:lens} with $(n,q)=(p,-c)$.
+  For $p=1$ the group is trivial.
+  For all $p>0$ the simply connected cover $S^3$ has $p$ sheets, whereas
+  $S^1\times S^2$ has infinite fundamental group.
+  Thus the order $n$ of any lens section agrees with $p$.
+\end{proof}
+
+\begin{example}\label{ex:lens-rods}
+  Consider a single finite axis $B_1$ to the right of $H$, with labels
+  \[
+    v_L=(0,1),\qquad v_{B_1}=(2,1),\qquad v_R=(1,0).
+  \]
+  The ordinary corner between $B_1$ and $R$ has determinant $-1$, so the
+  labels satisfy \cref{def:admissible}.
+  Across $H$, the determinant is $-2$, giving $p=2$.
+  The prospective section is $L(2,1)$ since every integer coprime to $2$ is
+  $1$ modulo $2$.
+  This is the $n=2$ instance of the interval diagram of
+  \citet[\S2]{lens}.
+  Whether such a diagram admits a regular vacuum metric also depends on the
+  field equations.
+\end{example}

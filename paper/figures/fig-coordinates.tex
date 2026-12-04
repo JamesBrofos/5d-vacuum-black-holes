@@ -1,0 +1,52 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
+  % Orbits in the second complex plane at fixed time and nonzero first entry.
+  \begin{scope}[yshift=3.65cm]
+    \draw[->,guide] (-.96,0)--(1.12,0);
+    \draw[->,guide] (0,-.94)--(0,1.06);
+    \foreach \rad in {.32,.76}{
+      \draw[axistwo] (0,0) circle (\rad);
+      \fill[rotationbrown] (\rad,0) circle (1.4pt);
+    }
+    \fill (0,0) circle (1.7pt);
+    \node[anchor=west] at (1.35,.50) {$w_1$ fixed, $w_2=r_2e^{i\phi_2}$};
+    \node[anchor=west] at (1.35,.00) {circle orbit: $r_2>0$};
+    \node[anchor=west] at (1.35,-.50) {fixed point: $r_2=0$};
+  \end{scope}
+  \begin{scope}
+    \draw[->,axistwo] (0,0)--(2.35,0) node[below] {$r_1$};
+    \draw[->,axisone] (0,0)--(0,2.25) node[left] {$r_2$};
+    \draw[guide] (1.25,0) arc (0:90:1.25);
+    \draw[guide] (1.85,0) arc (0:90:1.85);
+    \draw[densely dashed,black!55] (0,0)--(30:1.85);
+    \fill (30:1.85) circle (1.6pt) node[right=2pt] {$P$};
+    \node[below=3pt] at (1.05,0) {$(0,1)$};
+    \node[left=2pt] at (0,1.12) {$(1,0)$};
+    \fill (0,0) circle (1.6pt);
+  \end{scope}
+  \draw[->,thick] (2.73,1.02)--(3.37,1.02);
+  \begin{scope}[xshift=5.65cm]
+    \draw[guide] (-.78125,0) arc (180:0:.78125);
+    \draw[guide] (-1.71125,0) arc (180:0:1.71125);
+    \draw[densely dashed,black!55] (0,0)--(120:1.71125);
+    \fill (120:1.71125) circle (1.6pt) node[above left] {$P'$};
+    \draw[->,axistwo] (0,0)--(-2.05,0);
+    \draw[->,axisone] (0,0)--(2.1,0) node[right] {$z$};
+    \draw[->,black!65] (0,0)--(0,2.12) node[above] {$\rho$};
+    \fill (0,0) circle (1.6pt);
+    \node[below=3pt] at (-1.1,0) {$(0,1)$};
+    \node[below=3pt] at (1.1,0) {$(1,0)$};
+  \end{scope}
+\end{tikzpicture}
+\caption{At fixed $t$ and $w_1\ne0$, varying the second rotation angle
+  traces a circle in the $w_2$-plane (top).
+  Its circumference is $2\pi r_2$ and its orbit at $r_2=0$ is one point.
+  In the quotient (bottom left), the entire circle has a single representative
+  $(r_1,r_2)$.
+  The label $(0,1)$ records which circle fixes the points above that edge.
+  Under \cref{eq:flatweyl} the quarter circle $r_1^2+r_2^2=R^2$ maps to
+  $z^2+\rho^2=R^4/4$ (bottom right), and the dashed ray through $P$ maps to the
+  dashed ray through $P'$.}
+\label{fig:weyl}
+\end{figure}

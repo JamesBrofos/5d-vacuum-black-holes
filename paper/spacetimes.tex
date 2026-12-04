@@ -1,0 +1,320 @@
+\subsection{Spacetime, infinity and the exterior}\label{sec:spacetime}
+
+\begin{definition}\label{def:spacetime}
+  A \emph{spacetime} $(\mathcal M,g)$ is a connected, time-oriented Lorentzian
+  manifold.
+  We use signature $(-,+,+,+,+)$.
+  A nonzero vector $v$ is timelike, null or spacelike according as $g(v,v)$
+  is negative, zero or positive.
+  The time orientation chooses continuously one of the two timelike cones as
+  future.
+  Its closure contains the future null directions.
+\end{definition}
+
+\begin{definition}\label{def:causal}
+  A future causal curve has future timelike or null tangent.
+  For a set $A$, its chronological future $I^+(A)$ consists of points reached
+  from $A$ by future timelike curves.
+  The causal future $J^+(A)$ also allows null motion and includes $A$ itself.
+  Reversing time gives $I^-(A)$ and $J^-(A)$.
+\end{definition}
+
+\begin{definition}\label{def:hypersurface}
+  A \emph{hypersurface} is an embedded submanifold of codimension one.
+  It is \emph{spacelike} if its induced metric is positive definite.
+\end{definition}
+
+\begin{definition}\label{def:acausal}
+  A subset is \emph{acausal} if no two distinct points of it can be joined
+  by a causal curve in the ambient spacetime.
+\end{definition}
+
+\begin{definition}\label{def:vacuum}
+  The Levi--Civita connection $\nabla$ is the torsion-free connection with
+  $\nabla g=0$.
+  With $[X,Y]$ the Lie bracket, our curvature conventions are
+  \begin{align}
+    R(X,Y)Z &= \nabla_X\nabla_Y Z-\nabla_Y\nabla_X Z-\nabla_{[X,Y]}Z,
+    \nonumber\\
+    \operatorname{Ric}(Y,Z) &= \operatorname{tr}\bigl(X\mapsto R(X,Y)Z\bigr).
+    \label{eq:ricci}
+  \end{align}
+  The \emph{vacuum} field equation with zero cosmological constant is
+  $\operatorname{Ric}=0$.
+  A spacetime is \emph{analytic} if it has a real analytic atlas in which the
+  metric components are real analytic.
+\end{definition}
+
+\begin{definition}\label{def:killing}
+  A \emph{Killing field} $X$ satisfies $\mathcal L_Xg=0$, so its flow acts
+  by isometries.
+  It is \emph{complete} if every orbit exists at all real flow parameters.
+  A \emph{stationary} Killing field $T$ is future timelike near infinity and
+  generates the time translations there, normalized by
+  $g(T,T)\to-1$.
+  An \emph{axial} Killing field generates a circle of isometries, with
+  parameter normalized to have period $2\pi$ on a generic orbit.
+  A group action is \emph{effective} if the identity is the only element
+  fixing every point.
+\end{definition}
+
+\begin{definition}\label{def:flat-end}
+  An ordinary \emph{stationary asymptotically flat end} $E$ has coordinates
+  $(\tau,x^1,\ldots,x^4)$ taking values in
+  $\RR\times\{x\in\RR^4:|x|>R_0\}$.
+  Write $R=|x|$, let $\eta$ be the Minkowski metric in these coordinates, and
+  put $h_{\mu\nu}=g_{\mu\nu}-\eta_{\mu\nu}$.
+  The stationary field equals $\partial_\tau$ on $E$.
+  The differentiated falloff means that, for some $\alpha>0$ and every
+  spatial multi-index $\beta$,
+  \begin{align}
+    \partial_\tau h_{\mu\nu}=0,\qquad
+    \partial_x^\beta h_{\mu\nu}=O(R^{-\alpha-|\beta|}) .
+    \label{eq:end-falloff}
+  \end{align}
+  This is the case $D=5$, $s=4$ of \citet[\S2, (1)]{hy09}.
+\end{definition}
+
+\begin{definition}\label{def:adm}
+  The \emph{Arnowitt--Deser--Misner (ADM) mass} $M$ is the energy measured at
+  spatial infinity in the rest frame of the stationary end.
+  In units $G_5=c=1$, let $q_{ij}$ be the induced spatial metric in
+  asymptotically Cartesian rest coordinates with $q_{ij}-\delta_{ij}$
+  of order $R^{-2}$ and its first derivatives of order $R^{-3}$.
+  With spatial indices summed from $1$ to $4$, the surface integral is
+  \begin{align}
+    M=\frac{1}{16\pi}\lim_{R\to\infty}\int_{S_R^3}
+      (\partial_j q_{ij}-\partial_i q_{jj})n^i\,dS .
+    \label{eq:adm-mass}
+  \end{align}
+  Here $S_R^3$ is the coordinate sphere, with Euclidean outward unit normal
+  $n$ and area element $dS$.
+  Equivalently, the stationary vacuum mass term in these coordinates is
+  $g_{\tau\tau}=-1+8M/(3\pi R^2)+o(R^{-2})$
+  \citep[\S2]{mp}.
+\end{definition}
+
+\begin{definition}\label{def:null-infinity}
+  The \emph{future null infinity} $\mathscr I^+$ of $E$ consists of the ideal
+  future endpoints of outgoing null geodesics escaping through that end.
+  Its \emph{past null infinity} $\mathscr I^-$ consists of the ideal past
+  endpoints of incoming null geodesics from the end.
+  In flat space the outgoing limit holds $\tau-R$ fixed as $R\to\infty$,
+  and the incoming limit holds $\tau+R$ fixed.
+  Taking $R\to\infty$ at fixed $\tau$ instead approaches spatial infinity.
+\end{definition}
+
+\begin{definition}\label{def:doc}
+  Relative to $E$, the \emph{domain of outer communication}, or exterior, is
+  \begin{align}
+    \mathcal D=I^+(E)\cap I^-(E).
+    \label{eq:doc}
+  \end{align}
+  An event in $\mathcal D$ can both receive a signal from a distant observer
+  in the end and return one there.
+  In terms of null infinity, these two signals come from $\mathscr I^-$ and
+  reach $\mathscr I^+$, respectively.
+  Formula \eqref{eq:doc} uses only the physical spacetime
+  \citep[\S2, (2)]{hy09}.
+\end{definition}
+
+\begin{definition}\label{def:event-horizon}
+  The \emph{black hole region} relative to $E$ is
+  $\mathcal B=\mathcal M\setminus J^-(E)$.
+  Its boundary $\partial\mathcal B$ in $\mathcal M$ is the
+  \emph{future event horizon}.
+  For the chosen exterior we use its future boundary
+  $\mathcal H^+=\partial\mathcal D\cap I^+(E)$.
+  This picks out the portion of the event horizon that can receive signals
+  from the end.
+\end{definition}
+
+\begin{definition}\label{def:null-generators}
+  A \emph{generator} of a smooth null horizon is a maximal null geodesic
+  within it.
+  Its tangent spans the null normal line, which lies in the tangent space of
+  the horizon and is orthogonal to that whole space.
+\end{definition}
+
+\begin{definition}\label{def:horizon-section}
+  A \emph{horizon section} is an embedded spacelike submanifold of the horizon
+  transverse to its generators and meeting each generator exactly once.
+  In five spacetime dimensions it has dimension three.
+\end{definition}
+
+\begin{definition}\label{def:conformal}
+  In a radial causal diagram the angular variables are suppressed.
+  A pair of \emph{conformal coordinates} $(s,y)$ writes the radial metric as
+  $F(s,y)(-ds^2+dy^2)$ with $F>0$.
+  Hence the two radial light directions have slopes $ds/dy=\pm1$.
+\end{definition}
+
+\begin{example}\label{ex:conformal}
+  For the static spherical black hole, put $f(r)=1-r_h^2/r^2$ in the exterior
+  $r>r_h$, where $r_h$ is the horizon radius \citep{tangherlini}.
+  The radial metric is $-f\,dt^2+f^{-1}dr^2$.
+  Defining $dr_*/dr=f^{-1}$, $u=t-r_*$ and $v=t+r_*$ gives
+  $-f\,du\,dv$, so each radial light ray has constant $u$ or constant $v$.
+  For a scale $b>0$, set $U=\arctan(u/b)$ and $V=\arctan(v/b)$.
+  Both coordinates now range over $(-\pi/2,\pi/2)$.
+  The conformal coordinates $s=(V+U)/2$ and $y=(V-U)/2$ put the exterior
+  inside the finite diamond in \cref{fig:doc}.
+  Its upper right edge is $V=\pi/2$, where outgoing light escapes to
+  $\mathscr I^+$.
+  Its upper left edge is $U=\pi/2$, where incoming light reaches the horizon.
+\end{example}
+
+\input{figures/fig-doc}
+
+\begin{definition}\label{def:cauchy}
+  A \emph{Cauchy hypersurface} meets every inextendible causal curve exactly
+  once.
+  Inextendibility means that the curve has neither a past nor a future
+  extension within the spacetime under consideration.
+\end{definition}
+
+\begin{definition}\label{def:global-hyperbolicity}
+  A spacetime is \emph{globally hyperbolic} if it admits a spacelike Cauchy
+  hypersurface.
+  For the exterior, both the hypersurface and the inextendible curves in
+  this definition belong to $\mathcal D$.
+\end{definition}
+
+\begin{definition}\label{def:asymptotic-slice}
+  A hypersurface \emph{asymptotic to a constant-time slice} approaches a
+  plane $\tau=\tau_0$ in the coordinates of the end.
+  Written there as a graph $\tau=\tau_0+u(x)$, its time offset $u(x)$
+  tends to zero as $|x|\to\infty$.
+  The slice condition in \citet[\S2(a)]{hy09} specifies no power of decay
+  for this offset.
+\end{definition}
+
+\subsection{Charges and the horizon generator}\label{sec:stationarity}
+
+\begin{definition}\label{def:angular-momenta}
+  The signed \emph{angular momentum} $J_i$ is the charge at infinity for
+  the axial field $m_i$.
+  Its vacuum Komar integral, in the units of \cref{def:adm}, is
+  \begin{align}
+    J_i=\frac{1}{16\pi}\lim_{R\to\infty}\int_{S_R^3}
+        \star d(m_i^\flat) .
+    \label{eq:komar-spin}
+  \end{align}
+  Here $m_i^\flat=g(m_i,\cdot)$ and $\star$ is the spacetime Hodge star.
+  The future normal orients the spatial slice and the outward normal gives
+  the sphere its boundary orientation.
+  Reversing the rotation reverses its charge \citep[\S2.1, (11)]{lt}.
+\end{definition}
+
+\begin{definition}\label{def:killing-horizon}
+  A \emph{Killing horizon} is a null hypersurface with a Killing field $K$
+  normal to it and nonzero on its generators away from a bifurcation
+  surface (a section where future and past horizons meet).
+  For a fixed normalization of $K$, its \emph{surface gravity} $\kappa$
+  satisfies $\nabla_K K=\kappa K$ on the horizon.
+  Nonzero surface gravity makes a Killing horizon \emph{nondegenerate}.
+\end{definition}
+
+\begin{definition}\label{def:mean-surface-gravity}
+  On a stationary horizon, choose a section $S_0$ transverse to the
+  stationary flow on the future branch and translate it along that flow.
+  Write $T=n+s$ with $s$ tangent to the translated sections and $n$ along
+  the null generators.
+  If $\nabla_n n=a n$, the \emph{mean surface gravity} is
+  $\bar\kappa=\int_{S_0} a\,dA/\int_{S_0} dA$, where $dA$ is the induced
+  area element.
+  The condition $\bar\kappa\ne0$ expresses nondegeneracy before identifying
+  a Killing generator \citep[\S2, (5), (20)]{hiw}.
+\end{definition}
+
+\begin{assumption}\label{ass:vacuum-end}
+  The spacetime is analytic and vacuum as in \cref{def:vacuum}.
+  Its exterior has one ordinary stationary asymptotically flat end as in
+  \cref{def:flat-end}, with positive ADM mass as in \cref{def:adm}.
+\end{assumption}
+
+\begin{assumption}\label{ass:rotations}
+  Two axial fields $m_1,m_2$ commute with each other and with $T$ and generate
+  an effective $\TT^2=S^1\times S^1$ action.
+  On the end the action is conjugate to the independent standard rotations
+  in the $(x^1,x^2)$ and $(x^3,x^4)$ planes, with $T=\partial_\tau$.
+  In these coordinates $m_i=x^{2i-1}\partial_{x^{2i}}
+  -x^{2i}\partial_{x^{2i-1}}$ for $i=1,2$.
+\end{assumption}
+
+The following four global hypotheses are respectively conditions (a)--(d)
+of \citet[\S2, p.~5]{hy09}.
+
+\begin{assumption}\label{ass:hy-a}
+  The exterior $\mathcal D$ contains a connected acausal spacelike
+  hypersurface $\Sigma$ asymptotic to the slice $\tau=0$ on $E$ in the sense
+  of \cref{def:asymptotic-slice}.
+  Its closure in the spacetime is a manifold with boundary
+  $\partial\overline\Sigma=S$, a compact connected horizon section in the
+  sense of \cref{def:horizon-section}.
+\end{assumption}
+
+\begin{assumption}\label{ass:hy-b}
+  The stationary field $T$ is complete in the sense of \cref{def:killing}.
+\end{assumption}
+
+\begin{assumption}\label{ass:hy-c}
+  The horizon is nondegenerate in the sense of
+  \cref{def:mean-surface-gravity}.
+\end{assumption}
+
+\begin{assumption}\label{ass:hy-d}
+  The exterior $\mathcal D$ is globally hyperbolic in the sense of
+  \cref{def:global-hyperbolicity}.
+\end{assumption}
+
+\begin{assumption}\label{ass:regularity}
+  The exterior has a single connected future horizon component.
+  The axes (fixed sets of rotation circles), their junctions, and the horizon
+  including its intersections with axes are regular points of spacetime.
+  At each such point the metric extends as a smooth nondegenerate Lorentzian
+  metric in a manifold chart and the symmetry acts smoothly there with the
+  periods in \cref{ass:rotations}.
+  The future exterior boundary $\mathcal H^+$ is a smooth null hypersurface.
+\end{assumption}
+
+In particular, at an ordinary axis a small orbit of the circle that shrinks
+once has circumference divided by proper normal radius tending to $2\pi$.
+Indeed, its linear action on the normal plane is rotation through one turn,
+and the smooth metric has a Euclidean leading term on that plane.
+
+\begin{assumption}\label{ass:class}
+  Our \emph{spacetime class} consists of the exteriors satisfying
+  \crefrange{ass:vacuum-end}{ass:regularity}.
+\end{assumption}
+
+\begin{lemma}\label{lem:horizon-generator}
+  Under \cref{ass:class}, the future exterior boundary $\mathcal H^+$ is
+  a Killing horizon.
+  There are constants $\Omega_1,\Omega_2$, its \emph{angular velocities}
+  relative to the chosen end and axial basis, such that
+  \begin{align}
+    K=T+\Omega_1m_1+\Omega_2m_2,\qquad
+    g(K,m_i)|_{\mathcal H^+}=0 .
+    \label{eq:horizon-generator}
+  \end{align}
+  The surface gravity of this generator is constant and nonzero.
+\end{lemma}
+\begin{proof}
+  If $T$ already follows the null generators, choose $K=T$ and both angular
+  velocities zero.
+  Otherwise weak rigidity for the two axial fields in \cref{ass:rotations}
+  gives the normal Killing field in \cref{eq:horizon-generator}.
+  The field equations give constant coefficients along the horizon
+  \citep[\S2.1, immediately before (9)]{fl}, as in
+  \citet[\S2, (3)--(4)]{hy09}.
+  The rotations preserve the end and its event horizon, so their fields are
+  tangent to the horizon and orthogonal to its null normal.
+  The vacuum zeroth law makes $\kappa$ constant on the connected horizon.
+  Choose a rotation-invariant section as in the proof of
+  \citet[Theorem~4]{hy09}.
+  Then $T-K$ is tangent to the section, so $n=K$ in
+  \cref{def:mean-surface-gravity}.
+  Thus $\bar\kappa=\kappa$, which is nonzero by \cref{ass:hy-c}
+  \citep[\S2]{hiw}.
+\end{proof}

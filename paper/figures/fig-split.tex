@@ -1,0 +1,23 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small]
+  \draw[<->,black!65,thick] (-.78,0)--(8.45,0);
+  \draw[horizon] (4.14,0)--(5.3,0) node[midway,above=3pt] {$H$};
+  \draw[<->,axisone] (.03,1.04)--(4.11,1.04) node[midway,above] {$d$};
+  \draw[<->,axistwo] (4.17,-.99)--(7.77,-.99) node[midway,below] {$Z-d$};
+  \foreach \x/\lbl in {0/0,1.5/s,4.14/d,5.3/Y,7.8/Z}{
+    \fill (\x,0) circle (1.7pt);
+    \node[below=3pt] at (\x,0) {$\lbl$};}
+  \node[above=3pt] at (0,0) {$P$}; \node[above=3pt] at (1.5,0) {$r$};
+  \node[above=3pt] at (7.8,0) {$q$};
+  \node[fill=white,inner xsep=3pt] at (2.53,0) {$\cdots$};
+  \node[fill=white,inner xsep=3pt] at (6.36,0) {$\cdots$};
+\end{tikzpicture}
+\caption{An ordered split diagram in \cref{lem:time,prop:s}.
+  Below the line are node coordinates.
+  Above $0,s,Z$ are the doubled residue magnitudes $P,r,q$.
+  The choice $P\leq q$ fixes the orientation.
+  Each dotted interval allows further nodes, all of which contribute to the sums
+  in \cref{eq:budgets}.}
+\label{fig:split}
+\end{figure}

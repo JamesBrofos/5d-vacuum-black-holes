@@ -1,0 +1,124 @@
+% !TeX program = lualatex
+% Build in this directory with latexmk -lualatex main.tex
+\documentclass[11pt]{article}
+\usepackage{standalone}
+\usepackage{custom}
+\definecolor{rotationblue}{RGB}{31,78,110}
+\definecolor{rotationbrown}{RGB}{148,78,34}
+\tikzset{axisone/.style={draw=rotationblue,very thick},
+         axistwo/.style={draw=rotationbrown,very thick,densely dashed},
+         horizon/.style={draw=black,line width=1.55pt},
+         guide/.style={draw=black!50,line width=.45pt}}
+\fancyhead[C]{{\bf Single-horizon black holes \hfill pg. \thepage}}
+\hypersetup{
+  hidelinks,
+  pdftitle={One horizon and two rotations: A classification of stationary
+    vacuum black hole exteriors in five dimensions}
+}
+\crefname{assumption}{assumption}{assumptions}
+\crefname{hypothesis}{hypothesis}{hypotheses}
+\crefname{example}{example}{examples}
+\crefname{proposition}{proposition}{propositions}
+\newcommand{\sourceURL}{%
+  https://github.com/JamesBrofos/5d-vacuum-black-holes/blob/%
+  4c665cd4dcad3f48fccb4186841bcd5d05996775}
+\newcommand{\proofsource}[3]{%
+  \href{\sourceURL/lean/VacuumBlackHoles/#1.lean\#L#3}%
+    {{\small\nolinkurl{#2}}}}
+\newcommand{\researchnote}[2]{\href{\sourceURL/notes/#1.md}{#2}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\TT}{\mathbb{T}}
+\newcommand{\trans}{^{\mathsf T}}
+\DeclareMathOperator{\diag}{diag}
+\title{One horizon and two rotations\\[.45em]
+  \large A classification of stationary vacuum black hole exteriors in five
+  dimensions}
+\author{}
+\date{Working draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+Under the geometric and comparison hypotheses specified below, every regular,
+analytic, asymptotically flat, stationary vacuum black hole in five dimensions
+with two axial symmetries and a single connected, nondegenerate horizon has
+the exterior geometry of a Myers--Perry black hole or a balanced
+Pomeransky--Sen'kov black ring.
+The horizon sections are respectively $S^3$ and $S^1\times S^2$.
+The proof records the circle of rotations fixing each axis interval on the
+boundary of the space of symmetry orbits.
+The vacuum equations constrain the metric at the ends of these intervals.
+Smoothness at each axis junction then excludes every sequence except the
+spherical diagram and the ring diagram with one finite axis.
+Matching the surviving intervals and the two angular momenta to explicit
+solutions gives the exterior isometry by uniqueness.
+In particular, a lens space of order at least two cannot occur as a horizon
+section in this class.
+\end{abstract}
+
+\section{Introduction}\label{sec:introduction}
+
+Which geometries can surround a single black hole in five-dimensional vacuum
+gravity?
+Even two black holes with the same mass and angular momenta can have horizons
+of different topology.
+Here the topology refers to a spatial section of the horizon, a
+three-dimensional manifold in a spacetime with four spatial dimensions.
+\citet{tangherlini} obtained a static solution with a spherical section $S^3$.
+\citet{mp} found a family with the same topology that can rotate independently
+in two planes.
+\citet{er} then constructed a rotating black ring with section
+$S^1\times S^2$.
+They exhibited a range of masses and angular momenta for which one spherical
+hole and two distinct rings have the same charges.
+\citet{ps} found a ring with two independent angular momenta.
+
+What additional measurement distinguishes these solutions?
+Consider all points obtained from one another by a time translation and the
+two rotations as a single point.
+The resulting space of orbits has a boundary divided into intervals.
+On each axis interval a particular circle of rotations fixes every point
+above it.
+One can record that circle, the order of the intervals and their lengths.
+\citet{harmark} described such interval diagrams for explicit solutions.
+\citet{hy07} proved a uniqueness theorem using the diagram and the asymptotic
+charges.
+They showed that a horizon section must be a sphere, a ring, or a lens space
+(a finite cyclic quotient of $S^3$).
+For the rotating case, the later theorem of \citet[Theorem~5]{hy09} uses the
+interval data and the two angular momenta.
+Uniqueness answers what happens when these measurements agree.
+It leaves open which measurements a smooth vacuum metric can realize.
+
+\citet{lt} reduced this existence question to constraints on the metric along
+the intervals.
+For a proposed lens with one finite axis, \citet{lens} proved that two singly
+spinning configurations develop a conical singularity and gave numerical
+evidence for the general two-spin case.
+One can detect a conical singularity by measuring small circles.
+On a regular axis the ratio of the orbit circumference to its proper radius
+tends to $2\pi$.
+Even excluding that particular diagram would leave a further possibility.
+Extra axis intervals farther from the horizon could change the exterior while
+preserving the topology of its horizon section.
+
+We take the intervals in arbitrary finite number on either side of the horizon.
+Our first result, \cref{thm:rods}, shows that the endpoint conditions allow
+only a spherical diagram with no finite axis or a ring diagram with one.
+Our second result, \cref{thm:exteriors}, identifies the exterior in each case
+up to isometry, a diffeomorphism preserving the spacetime metric.
+It uses the boundary data of the actual spacetime and the measured parameters
+of the comparison solutions, as specified in
+\cref{hyp:geometry,hyp:comparison}.
+The single-spin black ring and the static spherical hole are included.
+
+\section{Preliminaries}\label{sec:geometry}
+
+\input{spacetimes}
+\input{orbits}
+
+\input{boundary}
+\input{chains}
+\input{exteriors}
+\bibliography{references}
+\end{document}
